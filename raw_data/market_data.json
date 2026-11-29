@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-28T03:08:44.991037",
+  "updated": "2026-11-29T01:58:10.499402",
   "quotes": {
     "EUR/USD": {
       "name": "EUR/USD",
       "type": "currency",
-      "price": 1.0946,
+      "price": 1.0945,
       "change_pct": 0
     },
     "GBP/USD": {
       "name": "GBP/USD",
       "type": "currency",
-      "price": 1.3105,
+      "price": 1.3104,
       "change_pct": 0
     },
     "USD/JPY": {
@@ -22,7 +22,7 @@
     "USD/KRW": {
       "name": "USD/KRW",
       "type": "currency",
-      "price": 1335.09,
+      "price": 1335.52,
       "change_pct": 0
     },
     "USD/CNY": {
@@ -34,13 +34,13 @@
     "USD/INR": {
       "name": "USD/INR",
       "type": "currency",
-      "price": 92.98,
+      "price": 92.94,
       "change_pct": 0
     },
     "USD/BRL": {
       "name": "USD/BRL",
       "type": "currency",
-      "price": 5.58,
+      "price": 5.59,
       "change_pct": 0
     },
     "USD/SGD": {
@@ -64,7 +64,7 @@
     "USD/VND": {
       "name": "USD/VND",
       "type": "currency",
-      "price": 25839.82,
+      "price": 25831.46,
       "change_pct": 0
     },
     "USD/AUD": {

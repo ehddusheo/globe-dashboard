@@ -1,5 +1,5 @@
 // === GLOBAL INDUSTRY INTELLIGENCE DATABASE ===
-// Auto-generated: 2026-11-28 03:08:45
+// Auto-generated: 2026-11-29 01:58:10
 // Sources: World Bank, IMF, Yahoo Finance, ExchangeRate API
 // Countries: 149 | Industries: 12
 
@@ -108,7 +108,7 @@ const COUNTRIES = {
                 "rank": 128
             },
             "manufacturing": {
-                "size": 1.5,
+                "size": 2.1,
                 "growth": 2.7,
                 "potential": 56,
                 "oppo": [
@@ -121,7 +121,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 143
+                "rank": 136
             },
             "finance": {
                 "size": 1.2,
@@ -140,9 +140,9 @@ const COUNTRIES = {
                 "rank": 134
             },
             "healthcare": {
-                "size": 1,
+                "size": 2.1,
                 "growth": 4.8,
-                "potential": 60,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -153,7 +153,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 112
+                "rank": 95
             },
             "energy": {
                 "size": 1,
@@ -281,12 +281,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 93
+                "rank": 95
             }
         },
         "gdp_growth_pct": 1.9,
         "inflation_pct": -6.6,
-        "trade_pct_gdp": 83.8,
+        "unemployment_pct": 13.7,
         "internet_users_pct": 16.1,
         "renewable_energy_pct": 20
     },
@@ -319,9 +319,9 @@ const COUNTRIES = {
                 "rank": 72
             },
             "manufacturing": {
-                "size": 6.8,
+                "size": 12.4,
                 "growth": 4.0,
-                "potential": 72,
+                "potential": 73,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -332,7 +332,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 88
+                "rank": 71
             },
             "finance": {
                 "size": 7.2,
@@ -351,9 +351,9 @@ const COUNTRIES = {
                 "rank": 73
             },
             "healthcare": {
-                "size": 4.1,
+                "size": 2.1,
                 "growth": 6.1,
-                "potential": 76,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -364,7 +364,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 70
+                "rank": 96
             },
             "energy": {
                 "size": 4.1,
@@ -492,12 +492,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 78
+                "rank": 80
             }
         },
         "gdp_growth_pct": 5.0,
         "inflation_pct": 28.2,
-        "trade_pct_gdp": 49.8,
+        "unemployment_pct": 14.0,
         "internet_users_pct": 40.7,
         "renewable_energy_pct": 52.9
     },
@@ -530,9 +530,9 @@ const COUNTRIES = {
                 "rank": 111
             },
             "manufacturing": {
-                "size": 1.9,
+                "size": 3.6,
                 "growth": 3.1,
-                "potential": 75,
+                "potential": 76,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -543,7 +543,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 136
+                "rank": 111
             },
             "finance": {
                 "size": 2.3,
@@ -562,7 +562,7 @@ const COUNTRIES = {
                 "rank": 108
             },
             "healthcare": {
-                "size": 1.1,
+                "size": 1.5,
                 "growth": 5.2,
                 "potential": 79,
                 "oppo": [
@@ -575,7 +575,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 110
+                "rank": 109
             },
             "energy": {
                 "size": 1.2,
@@ -703,12 +703,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 94
+                "rank": 96
             }
         },
         "gdp_growth_pct": 4.0,
         "inflation_pct": 2.2,
-        "trade_pct_gdp": 79.5,
+        "unemployment_pct": 10.7,
         "internet_users_pct": 85.9,
         "renewable_energy_pct": 41.9
     },
@@ -754,7 +754,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 33
+                "rank": 32
             },
             "finance": {
                 "size": 38.7,
@@ -773,7 +773,7 @@ const COUNTRIES = {
                 "rank": 29
             },
             "healthcare": {
-                "size": 22.1,
+                "size": 22.0,
                 "growth": 5.2,
                 "potential": 86,
                 "oppo": [
@@ -786,7 +786,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 27
+                "rank": 37
             },
             "energy": {
                 "size": 22.1,
@@ -901,9 +901,9 @@ const COUNTRIES = {
                 "rank": 10
             },
             "education": {
-                "size": 11.0,
+                "size": 12.9,
                 "growth": 4.6,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -914,12 +914,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 32
+                "rank": 31
             }
         },
         "gdp_growth_pct": 4.0,
-        "trade_pct_gdp": 199.0,
-        "internet_users_pct": 100
+        "inflation_pct": 1.7,
+        "unemployment_pct": 2.2,
+        "internet_users_pct": 100,
+        "renewable_energy_pct": 1
     },
     "032": {
         "name": "아르헨티나",
@@ -950,7 +952,7 @@ const COUNTRIES = {
                 "rank": 27
             },
             "manufacturing": {
-                "size": 96.9,
+                "size": 76.6,
                 "growth": 1.5,
                 "potential": 77,
                 "oppo": [
@@ -963,7 +965,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 25
+                "rank": 30
             },
             "finance": {
                 "size": 44.7,
@@ -982,9 +984,9 @@ const COUNTRIES = {
                 "rank": 26
             },
             "healthcare": {
-                "size": 25.5,
+                "size": 52.4,
                 "growth": 3.6,
-                "potential": 79,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -995,7 +997,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 23
+                "rank": 22
             },
             "energy": {
                 "size": 25.5,
@@ -1123,12 +1125,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 23
+                "rank": 24
             }
         },
         "gdp_growth_pct": -1.3,
         "inflation_pct": 219.9,
-        "trade_pct_gdp": 27.9,
+        "unemployment_pct": 7.2,
         "internet_users_pct": 89.7,
         "renewable_energy_pct": 9.2
     },
@@ -1161,7 +1163,7 @@ const COUNTRIES = {
                 "rank": 112
             },
             "manufacturing": {
-                "size": 2.9,
+                "size": 3.4,
                 "growth": 3.9,
                 "potential": 77,
                 "oppo": [
@@ -1174,7 +1176,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 118
+                "rank": 112
             },
             "finance": {
                 "size": 2.2,
@@ -1193,9 +1195,9 @@ const COUNTRIES = {
                 "rank": 110
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.9,
                 "growth": 6.0,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1206,7 +1208,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 113
+                "rank": 100
             },
             "energy": {
                 "size": 1.1,
@@ -1334,12 +1336,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 95
+                "rank": 97
             }
         },
         "gdp_growth_pct": 5.9,
         "inflation_pct": 0.3,
-        "trade_pct_gdp": 150.1,
+        "unemployment_pct": 12.4,
         "internet_users_pct": 81.3,
         "renewable_energy_pct": 9.1
     },
@@ -1372,9 +1374,9 @@ const COUNTRIES = {
                 "rank": 10
             },
             "manufacturing": {
-                "size": 151.1,
+                "size": 337.3,
                 "growth": 2.0,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -1385,7 +1387,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 18
+                "rank": 9
             },
             "finance": {
                 "size": 123.0,
@@ -1404,9 +1406,9 @@ const COUNTRIES = {
                 "rank": 15
             },
             "healthcare": {
-                "size": 70.3,
+                "size": 146.2,
                 "growth": 4.1,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1417,7 +1419,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 14
+                "rank": 10
             },
             "energy": {
                 "size": 70.3,
@@ -1550,7 +1552,7 @@ const COUNTRIES = {
         },
         "gdp_growth_pct": 1.4,
         "inflation_pct": 3.2,
-        "trade_pct_gdp": 47.1,
+        "unemployment_pct": 3.9,
         "internet_users_pct": 96.1,
         "renewable_energy_pct": 12.3
     },
@@ -1583,7 +1585,7 @@ const COUNTRIES = {
                 "rank": 34
             },
             "manufacturing": {
-                "size": 89.0,
+                "size": 70.6,
                 "growth": 1.5,
                 "potential": 81,
                 "oppo": [
@@ -1596,7 +1598,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 27
+                "rank": 31
             },
             "finance": {
                 "size": 44.9,
@@ -1615,9 +1617,9 @@ const COUNTRIES = {
                 "rank": 25
             },
             "healthcare": {
-                "size": 21.4,
+                "size": 50.6,
                 "growth": 3.6,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1628,7 +1630,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 29
+                "rank": 23
             },
             "energy": {
                 "size": 23.5,
@@ -1756,12 +1758,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 24
+                "rank": 25
             }
         },
         "gdp_growth_pct": -0.7,
         "inflation_pct": 2.9,
-        "trade_pct_gdp": 108.8,
+        "unemployment_pct": 5.2,
         "internet_users_pct": 94.9,
         "renewable_energy_pct": 36
     },
@@ -1794,9 +1796,9 @@ const COUNTRIES = {
                 "rank": 85
             },
             "manufacturing": {
-                "size": 4.5,
+                "size": 9.8,
                 "growth": 3.2,
-                "potential": 76,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -1807,7 +1809,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 104
+                "rank": 83
             },
             "finance": {
                 "size": 6.2,
@@ -1826,7 +1828,7 @@ const COUNTRIES = {
                 "rank": 78
             },
             "healthcare": {
-                "size": 3.0,
+                "size": 2.5,
                 "growth": 5.3,
                 "potential": 80,
                 "oppo": [
@@ -1839,7 +1841,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 83
+                "rank": 89
             },
             "energy": {
                 "size": 3.3,
@@ -1967,12 +1969,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 79
+                "rank": 81
             }
         },
         "gdp_growth_pct": 4.2,
         "inflation_pct": 2.2,
-        "trade_pct_gdp": 82.6,
+        "unemployment_pct": 5.6,
         "internet_users_pct": 90.4,
         "renewable_energy_pct": 1.3
     },
@@ -2005,7 +2007,7 @@ const COUNTRIES = {
                 "rank": 26
             },
             "manufacturing": {
-                "size": 84.5,
+                "size": 88.6,
                 "growth": 1.9,
                 "potential": 82,
                 "oppo": [
@@ -2018,7 +2020,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 29
+                "rank": 25
             },
             "finance": {
                 "size": 56.4,
@@ -2037,9 +2039,9 @@ const COUNTRIES = {
                 "rank": 22
             },
             "healthcare": {
-                "size": 26.8,
+                "size": 58.0,
                 "growth": 4.0,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2050,7 +2052,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 22
+                "rank": 19
             },
             "energy": {
                 "size": 29.5,
@@ -2178,12 +2180,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 18
+                "rank": 20
             }
         },
         "gdp_growth_pct": 1.1,
         "inflation_pct": 3.1,
-        "trade_pct_gdp": 159.0,
+        "unemployment_pct": 5.7,
         "internet_users_pct": 95.8,
         "renewable_energy_pct": 11.7
     },
@@ -2216,7 +2218,7 @@ const COUNTRIES = {
                 "rank": 123
             },
             "manufacturing": {
-                "size": 2.2,
+                "size": 2.6,
                 "growth": 5.0,
                 "potential": 73,
                 "oppo": [
@@ -2229,7 +2231,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 133
+                "rank": 125
             },
             "finance": {
                 "size": 1.5,
@@ -2261,7 +2263,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 114
+                "rank": 120
             },
             "energy": {
                 "size": 1,
@@ -2389,12 +2391,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 96
+                "rank": 98
             }
         },
         "gdp_growth_pct": 7.5,
         "inflation_pct": 1.2,
-        "trade_pct_gdp": 40.6,
+        "unemployment_pct": 1.6,
         "internet_users_pct": 34.0,
         "renewable_energy_pct": 54.5
     },
@@ -2440,7 +2442,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 121
+                "rank": 122
             },
             "finance": {
                 "size": 1.6,
@@ -2459,7 +2461,7 @@ const COUNTRIES = {
                 "rank": 121
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.4,
                 "growth": 6.0,
                 "potential": 62,
                 "oppo": [
@@ -2472,7 +2474,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 115
+                "rank": 112
             },
             "energy": {
                 "size": 1,
@@ -2600,12 +2602,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 97
+                "rank": 99
             }
         },
         "gdp_growth_pct": 4.8,
-        "trade_pct_gdp": 60.5,
-        "internet_users_pct": 28.3
+        "inflation_pct": 4.2,
+        "unemployment_pct": 3.4,
+        "internet_users_pct": 28.3,
+        "renewable_energy_pct": 71.4
     },
     "050": {
         "name": "방글라데시",
@@ -2636,7 +2640,7 @@ const COUNTRIES = {
                 "rank": 31
             },
             "manufacturing": {
-                "size": 98.5,
+                "size": 54.0,
                 "growth": 3.7,
                 "potential": 75,
                 "oppo": [
@@ -2649,7 +2653,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 24
+                "rank": 37
             },
             "finance": {
                 "size": 31.5,
@@ -2668,9 +2672,9 @@ const COUNTRIES = {
                 "rank": 37
             },
             "healthcare": {
-                "size": 18.0,
+                "size": 7.8,
                 "growth": 5.8,
-                "potential": 77,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2681,7 +2685,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 35
+                "rank": 56
             },
             "energy": {
                 "size": 18.0,
@@ -2814,7 +2818,7 @@ const COUNTRIES = {
         },
         "gdp_growth_pct": 4.2,
         "inflation_pct": 10.5,
-        "trade_pct_gdp": 26.8,
+        "unemployment_pct": 3.6,
         "internet_users_pct": 53.4,
         "renewable_energy_pct": 25
     },
@@ -2860,7 +2864,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 63
+                "rank": 62
             },
             "finance": {
                 "size": 9.5,
@@ -2879,9 +2883,9 @@ const COUNTRIES = {
                 "rank": 62
             },
             "healthcare": {
-                "size": 4.5,
+                "size": 7.2,
                 "growth": 5.0,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2892,7 +2896,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 66
+                "rank": 60
             },
             "energy": {
                 "size": 5.0,
@@ -3020,12 +3024,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 59
+                "rank": 61
             }
         },
         "gdp_growth_pct": 3.4,
-        "trade_pct_gdp": 110.2,
-        "internet_users_pct": 82.4
+        "inflation_pct": 2.4,
+        "unemployment_pct": 4.2,
+        "internet_users_pct": 82.4,
+        "renewable_energy_pct": 20.4
     },
     "048": {
         "name": "바레인",
@@ -3056,7 +3062,7 @@ const COUNTRIES = {
                 "rank": 95
             },
             "manufacturing": {
-                "size": 9.4,
+                "size": 5.7,
                 "growth": 2.7,
                 "potential": 80,
                 "oppo": [
@@ -3069,7 +3075,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 84
+                "rank": 98
             },
             "finance": {
                 "size": 3.3,
@@ -3088,7 +3094,7 @@ const COUNTRIES = {
                 "rank": 97
             },
             "healthcare": {
-                "size": 1.9,
+                "size": 1.5,
                 "growth": 4.8,
                 "potential": 82,
                 "oppo": [
@@ -3101,7 +3107,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 93
+                "rank": 110
             },
             "energy": {
                 "size": 1.9,
@@ -3229,12 +3235,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 98
+                "rank": 100
             }
         },
         "gdp_growth_pct": 2.9,
         "inflation_pct": 0.9,
-        "trade_pct_gdp": 157.5,
+        "unemployment_pct": 1.1,
         "internet_users_pct": 100,
         "renewable_energy_pct": 0
     },
@@ -3299,9 +3305,9 @@ const COUNTRIES = {
                 "rank": 106
             },
             "healthcare": {
-                "size": 1.2,
+                "size": 2.1,
                 "growth": 4.9,
-                "potential": 78,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3312,7 +3318,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 108
+                "rank": 97
             },
             "energy": {
                 "size": 1.3,
@@ -3440,12 +3446,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 99
+                "rank": 101
             }
         },
         "gdp_growth_pct": 3.2,
-        "trade_pct_gdp": 94.8,
-        "internet_users_pct": 86.1
+        "inflation_pct": 1.7,
+        "unemployment_pct": 10.7,
+        "internet_users_pct": 86.1,
+        "renewable_energy_pct": 36.6
     },
     "112": {
         "name": "Belarus",
@@ -3476,9 +3484,9 @@ const COUNTRIES = {
                 "rank": 83
             },
             "manufacturing": {
-                "size": 18.1,
+                "size": 10.4,
                 "growth": 3.2,
-                "potential": 78,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -3489,7 +3497,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 60
+                "rank": 79
             },
             "finance": {
                 "size": 6.6,
@@ -3508,9 +3516,9 @@ const COUNTRIES = {
                 "rank": 77
             },
             "healthcare": {
-                "size": 3.1,
+                "size": 4.5,
                 "growth": 5.3,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3521,7 +3529,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 82
+                "rank": 72
             },
             "energy": {
                 "size": 3.5,
@@ -3649,12 +3657,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 67
+                "rank": 68
             }
         },
         "gdp_growth_pct": 4.3,
         "inflation_pct": 5.8,
-        "trade_pct_gdp": 128.2,
+        "unemployment_pct": 3.5,
         "internet_users_pct": 94.3,
         "renewable_energy_pct": 8.2
     },
@@ -3719,9 +3727,9 @@ const COUNTRIES = {
                 "rank": 88
             },
             "healthcare": {
-                "size": 2.2,
+                "size": 3.0,
                 "growth": 4.1,
-                "potential": 71,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3732,7 +3740,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 88
+                "rank": 80
             },
             "energy": {
                 "size": 2.2,
@@ -3860,12 +3868,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 66
+                "rank": 67
             }
         },
         "gdp_growth_pct": -1.1,
-        "trade_pct_gdp": 47.0,
-        "internet_users_pct": 79.7
+        "inflation_pct": 5.1,
+        "unemployment_pct": 3.3,
+        "internet_users_pct": 79.7,
+        "renewable_energy_pct": 12.8
     },
     "076": {
         "name": "브라질",
@@ -3909,7 +3919,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 12
+                "rank": 13
             },
             "finance": {
                 "size": 153.0,
@@ -3928,9 +3938,9 @@ const COUNTRIES = {
                 "rank": 11
             },
             "healthcare": {
-                "size": 87.4,
+                "size": 170.2,
                 "growth": 5.0,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3941,7 +3951,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 11
+                "rank": 8
             },
             "energy": {
                 "size": 87.4,
@@ -4073,8 +4083,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 3.4,
-        "trade_pct_gdp": 35.6,
-        "internet_users_pct": 84.5
+        "inflation_pct": 4.4,
+        "unemployment_pct": 6.8,
+        "internet_users_pct": 84.5,
+        "renewable_energy_pct": 46.5
     },
     "096": {
         "name": "Brunei Darussalam",
@@ -4118,7 +4130,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 119
+                "rank": 120
             },
             "finance": {
                 "size": 1.1,
@@ -4150,7 +4162,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 116
+                "rank": 121
             },
             "energy": {
                 "size": 1,
@@ -4278,12 +4290,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 100
+                "rank": 102
             }
         },
         "gdp_growth_pct": 4.1,
-        "trade_pct_gdp": 132.6,
-        "internet_users_pct": 96.3
+        "inflation_pct": -0.4,
+        "unemployment_pct": 5.2,
+        "internet_users_pct": 96.3,
+        "renewable_energy_pct": 0
     },
     "072": {
         "name": "Botswana",
@@ -4327,7 +4341,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 132
+                "rank": 134
             },
             "finance": {
                 "size": 1.4,
@@ -4359,7 +4373,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 117
+                "rank": 122
             },
             "energy": {
                 "size": 1,
@@ -4487,12 +4501,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 101
+                "rank": 103
             }
         },
         "gdp_growth_pct": -2.8,
-        "trade_pct_gdp": 69.4,
-        "internet_users_pct": 57.5
+        "inflation_pct": 2.8,
+        "unemployment_pct": 23.8,
+        "internet_users_pct": 57.5,
+        "renewable_energy_pct": 27.4
     },
     "124": {
         "name": "캐나다",
@@ -4536,7 +4552,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 13
+                "rank": 14
             },
             "finance": {
                 "size": 238.4,
@@ -4555,9 +4571,9 @@ const COUNTRIES = {
                 "rank": 8
             },
             "healthcare": {
-                "size": 145.3,
+                "size": 328.6,
                 "growth": 4.4,
-                "potential": 87,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4568,7 +4584,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 7
+                "rank": 6
             },
             "energy": {
                 "size": 90.8,
@@ -4700,8 +4716,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 2.0,
-        "trade_pct_gdp": 65.1,
-        "internet_users_pct": 94.4
+        "inflation_pct": 2.4,
+        "unemployment_pct": 6.4,
+        "internet_users_pct": 94.4,
+        "renewable_energy_pct": 23.8
     },
     "756": {
         "name": "스위스",
@@ -4764,9 +4782,9 @@ const COUNTRIES = {
                 "rank": 20
             },
             "healthcare": {
-                "size": 38.8,
+                "size": 90.7,
                 "growth": 4.2,
-                "potential": 85,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4777,7 +4795,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 20
+                "rank": 16
             },
             "energy": {
                 "size": 42.7,
@@ -4892,9 +4910,9 @@ const COUNTRIES = {
                 "rank": 22
             },
             "education": {
-                "size": 19.4,
+                "size": 28.3,
                 "growth": 3.6,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4905,12 +4923,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 21
+                "rank": 18
             }
         },
         "gdp_growth_pct": 1.4,
-        "trade_pct_gdp": 130.4,
-        "internet_users_pct": 97.3
+        "inflation_pct": 1.1,
+        "unemployment_pct": 4.3,
+        "internet_users_pct": 97.3,
+        "renewable_energy_pct": 27.7
     },
     "152": {
         "name": "칠레",
@@ -4973,9 +4993,9 @@ const COUNTRIES = {
                 "rank": 47
             },
             "healthcare": {
-                "size": 13.2,
+                "size": 27.7,
                 "growth": 4.7,
-                "potential": 85,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4986,7 +5006,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 44
+                "rank": 31
             },
             "energy": {
                 "size": 13.2,
@@ -5114,12 +5134,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 37
+                "rank": 36
             }
         },
         "gdp_growth_pct": 2.8,
-        "trade_pct_gdp": 64.0,
-        "internet_users_pct": 95.6
+        "inflation_pct": 4.3,
+        "unemployment_pct": 8.7,
+        "internet_users_pct": 95.6,
+        "renewable_energy_pct": 24.2
     },
     "156": {
         "name": "중국",
@@ -5182,7 +5204,7 @@ const COUNTRIES = {
                 "rank": 2
             },
             "healthcare": {
-                "size": 749.2,
+                "size": 890.6,
                 "growth": 5.6,
                 "potential": 88,
                 "oppo": [
@@ -5327,8 +5349,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 38.0,
-        "internet_users_pct": 92
+        "inflation_pct": 0.2,
+        "unemployment_pct": 4.6,
+        "internet_users_pct": 92,
+        "renewable_energy_pct": 15.2
     },
     "384": {
         "name": "Cote d'Ivoire",
@@ -5391,9 +5415,9 @@ const COUNTRIES = {
                 "rank": 79
             },
             "healthcare": {
-                "size": 3.5,
+                "size": 2.4,
                 "growth": 6.5,
-                "potential": 77,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5404,7 +5428,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 76
+                "rank": 90
             },
             "energy": {
                 "size": 3.5,
@@ -5532,12 +5556,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 76
+                "rank": 78
             }
         },
         "gdp_growth_pct": 6.0,
-        "trade_pct_gdp": 51.3,
-        "internet_users_pct": 41.4
+        "inflation_pct": 3.5,
+        "unemployment_pct": 2.3,
+        "internet_users_pct": 41.4,
+        "renewable_energy_pct": 58.2
     },
     "120": {
         "name": "Cameroon",
@@ -5600,7 +5626,7 @@ const COUNTRIES = {
                 "rank": 90
             },
             "healthcare": {
-                "size": 2.1,
+                "size": 1.9,
                 "growth": 5.5,
                 "potential": 74,
                 "oppo": [
@@ -5613,7 +5639,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 90
+                "rank": 101
             },
             "energy": {
                 "size": 2.1,
@@ -5741,12 +5767,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 102
+                "rank": 104
             }
         },
         "gdp_growth_pct": 3.5,
-        "trade_pct_gdp": 34.4,
-        "internet_users_pct": 46.3
+        "inflation_pct": 4.5,
+        "unemployment_pct": 3.6,
+        "internet_users_pct": 46.3,
+        "renewable_energy_pct": 79.2
     },
     "180": {
         "name": "Congo, Dem. Rep.",
@@ -5790,7 +5818,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 85
+                "rank": 86
             },
             "finance": {
                 "size": 5.3,
@@ -5809,7 +5837,7 @@ const COUNTRIES = {
                 "rank": 85
             },
             "healthcare": {
-                "size": 3.0,
+                "size": 2.2,
                 "growth": 6.5,
                 "potential": 64,
                 "oppo": [
@@ -5822,7 +5850,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 84
+                "rank": 94
             },
             "energy": {
                 "size": 3.0,
@@ -5954,8 +5982,9 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 6.1,
-        "trade_pct_gdp": 94.2,
-        "internet_users_pct": 19.7
+        "unemployment_pct": 4.4,
+        "internet_users_pct": 19.7,
+        "renewable_energy_pct": 96.3
     },
     "178": {
         "name": "Congo, Rep.",
@@ -5999,7 +6028,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 137
+                "rank": 138
             },
             "finance": {
                 "size": 1.1,
@@ -6031,7 +6060,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 118
+                "rank": 123
             },
             "energy": {
                 "size": 1,
@@ -6159,12 +6188,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 103
+                "rank": 105
             }
         },
         "gdp_growth_pct": 2.1,
-        "trade_pct_gdp": 93.2,
-        "internet_users_pct": 47.3
+        "inflation_pct": 3.1,
+        "unemployment_pct": 19.9,
+        "internet_users_pct": 47.3,
+        "renewable_energy_pct": 71.4
     },
     "170": {
         "name": "콜롬비아",
@@ -6227,9 +6258,9 @@ const COUNTRIES = {
                 "rank": 39
             },
             "healthcare": {
-                "size": 16.8,
+                "size": 27.4,
                 "growth": 4.2,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6240,7 +6271,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 38
+                "rank": 32
             },
             "energy": {
                 "size": 16.8,
@@ -6368,12 +6399,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 28
+                "rank": 30
             }
         },
         "gdp_growth_pct": 1.5,
-        "trade_pct_gdp": 36.3,
-        "internet_users_pct": 79.3
+        "inflation_pct": 6.6,
+        "unemployment_pct": 9.6,
+        "internet_users_pct": 79.3,
+        "renewable_energy_pct": 29.7
     },
     "188": {
         "name": "Costa Rica",
@@ -6436,9 +6469,9 @@ const COUNTRIES = {
                 "rank": 76
             },
             "healthcare": {
-                "size": 3.9,
+                "size": 5.3,
                 "growth": 5.2,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6449,7 +6482,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 72
+                "rank": 68
             },
             "energy": {
                 "size": 3.9,
@@ -6577,12 +6610,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 60
+                "rank": 62
             }
         },
         "gdp_growth_pct": 4.1,
-        "trade_pct_gdp": 69.9,
-        "internet_users_pct": 87.2
+        "inflation_pct": -0.4,
+        "unemployment_pct": 6.9,
+        "internet_users_pct": 87.2,
+        "renewable_energy_pct": 34.2
     },
     "192": {
         "name": "Cuba",
@@ -6626,7 +6661,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 70
+                "rank": 69
             },
             "finance": {
                 "size": 7.5,
@@ -6645,9 +6680,9 @@ const COUNTRIES = {
                 "rank": 71
             },
             "healthcare": {
-                "size": 4.3,
+                "size": 8.1,
                 "growth": 3.6,
-                "potential": 77,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6658,7 +6693,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 68
+                "rank": 55
             },
             "energy": {
                 "size": 4.3,
@@ -6786,12 +6821,13 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 53
+                "rank": 54
             }
         },
         "gdp_growth_pct": -1.1,
-        "trade_pct_gdp": 124.9,
-        "internet_users_pct": 70.5
+        "unemployment_pct": 1.8,
+        "internet_users_pct": 70.5,
+        "renewable_energy_pct": 20.9
     },
     "196": {
         "name": "Cyprus",
@@ -6835,7 +6871,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 101
+                "rank": 102
             },
             "finance": {
                 "size": 3.2,
@@ -6854,9 +6890,9 @@ const COUNTRIES = {
                 "rank": 98
             },
             "healthcare": {
-                "size": 1.5,
+                "size": 2.4,
                 "growth": 5.2,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6867,7 +6903,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 102
+                "rank": 91
             },
             "energy": {
                 "size": 1.7,
@@ -6995,12 +7031,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 88
+                "rank": 90
             }
         },
         "gdp_growth_pct": 3.9,
-        "trade_pct_gdp": 190.4,
-        "internet_users_pct": 89.6
+        "inflation_pct": 1.8,
+        "unemployment_pct": 4.9,
+        "internet_users_pct": 89.6,
+        "renewable_energy_pct": 15.6
     },
     "203": {
         "name": "체코",
@@ -7063,7 +7101,7 @@ const COUNTRIES = {
                 "rank": 40
             },
             "healthcare": {
-                "size": 13.9,
+                "size": 23.6,
                 "growth": 4.1,
                 "potential": 84,
                 "oppo": [
@@ -7076,7 +7114,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 43
+                "rank": 35
             },
             "energy": {
                 "size": 15.3,
@@ -7204,12 +7242,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 39
+                "rank": 37
             }
         },
         "gdp_growth_pct": 1.3,
-        "trade_pct_gdp": 131.5,
-        "internet_users_pct": 87.7
+        "inflation_pct": 2.4,
+        "unemployment_pct": 2.6,
+        "internet_users_pct": 87.7,
+        "renewable_energy_pct": 17.2
     },
     "276": {
         "name": "독일",
@@ -7272,9 +7312,9 @@ const COUNTRIES = {
                 "rank": 3
             },
             "healthcare": {
-                "size": 187.4,
+                "size": 459.8,
                 "growth": 3.6,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7417,8 +7457,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": -0.5,
-        "trade_pct_gdp": 79.1,
-        "internet_users_pct": 93.5
+        "inflation_pct": 2.3,
+        "unemployment_pct": 3.4,
+        "internet_users_pct": 93.5,
+        "renewable_energy_pct": 17.6
     },
     "208": {
         "name": "덴마크",
@@ -7462,7 +7504,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 37
+                "rank": 36
             },
             "finance": {
                 "size": 35.7,
@@ -7481,9 +7523,9 @@ const COUNTRIES = {
                 "rank": 32
             },
             "healthcare": {
-                "size": 17.0,
+                "size": 31.9,
                 "growth": 5.0,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7494,7 +7536,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 36
+                "rank": 27
             },
             "energy": {
                 "size": 18.7,
@@ -7622,12 +7664,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 26
+                "rank": 27
             }
         },
         "gdp_growth_pct": 3.5,
-        "trade_pct_gdp": 131.8,
-        "internet_users_pct": 99.8
+        "inflation_pct": 1.4,
+        "unemployment_pct": 5.4,
+        "internet_users_pct": 99.8,
+        "renewable_energy_pct": 39.5
     },
     "214": {
         "name": "Dominican Republic",
@@ -7671,7 +7715,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 64
+                "rank": 63
             },
             "finance": {
                 "size": 8.7,
@@ -7690,7 +7734,7 @@ const COUNTRIES = {
                 "rank": 63
             },
             "healthcare": {
-                "size": 5.0,
+                "size": 4.6,
                 "growth": 5.6,
                 "potential": 81,
                 "oppo": [
@@ -7703,7 +7747,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 61
+                "rank": 71
             },
             "energy": {
                 "size": 5.0,
@@ -7831,12 +7875,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 62
+                "rank": 64
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 51.8,
-        "internet_users_pct": 91.0
+        "inflation_pct": 3.3,
+        "unemployment_pct": 5.3,
+        "internet_users_pct": 91.0,
+        "renewable_energy_pct": 14.8
     },
     "012": {
         "name": "Algeria",
@@ -7867,9 +7913,9 @@ const COUNTRIES = {
                 "rank": 51
             },
             "manufacturing": {
-                "size": 25.5,
+                "size": 32.3,
                 "growth": 3.0,
-                "potential": 78,
+                "potential": 79,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -7880,7 +7926,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 55
+                "rank": 52
             },
             "finance": {
                 "size": 18.9,
@@ -7899,7 +7945,7 @@ const COUNTRIES = {
                 "rank": 51
             },
             "healthcare": {
-                "size": 10.8,
+                "size": 9.4,
                 "growth": 5.1,
                 "potential": 81,
                 "oppo": [
@@ -7912,7 +7958,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 50
+                "rank": 51
             },
             "energy": {
                 "size": 10.8,
@@ -8040,12 +8086,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 27
+                "rank": 28
             }
         },
         "gdp_growth_pct": 3.7,
         "inflation_pct": 4.0,
-        "trade_pct_gdp": 40.1,
+        "unemployment_pct": 11.7,
         "internet_users_pct": 77.4,
         "renewable_energy_pct": 0.1
     },
@@ -8091,7 +8137,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 65
+                "rank": 64
             },
             "finance": {
                 "size": 8.7,
@@ -8110,9 +8156,9 @@ const COUNTRIES = {
                 "rank": 64
             },
             "healthcare": {
-                "size": 5.0,
+                "size": 7.5,
                 "growth": 3.6,
-                "potential": 77,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8123,7 +8169,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 62
+                "rank": 58
             },
             "energy": {
                 "size": 5.0,
@@ -8251,12 +8297,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 65
+                "rank": 66
             }
         },
         "gdp_growth_pct": -1.9,
-        "trade_pct_gdp": 57.4,
-        "internet_users_pct": 77.2
+        "inflation_pct": 1.5,
+        "unemployment_pct": 3.5,
+        "internet_users_pct": 77.2,
+        "renewable_energy_pct": 18.9
     },
     "818": {
         "name": "이집트",
@@ -8319,7 +8367,7 @@ const COUNTRIES = {
                 "rank": 42
             },
             "healthcare": {
-                "size": 15.6,
+                "size": 15.2,
                 "growth": 5.1,
                 "potential": 76,
                 "oppo": [
@@ -8332,7 +8380,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 40
+                "rank": 45
             },
             "energy": {
                 "size": 15.6,
@@ -8460,12 +8508,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 46
+                "rank": 45
             }
         },
         "gdp_growth_pct": 2.4,
-        "trade_pct_gdp": 39.6,
-        "internet_users_pct": 74.6
+        "inflation_pct": 28.3,
+        "unemployment_pct": 6.8,
+        "internet_users_pct": 74.6,
+        "renewable_energy_pct": 6.1
     },
     "724": {
         "name": "스페인",
@@ -8509,7 +8559,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 14
+                "rank": 15
             },
             "finance": {
                 "size": 145.0,
@@ -8528,7 +8578,7 @@ const COUNTRIES = {
                 "rank": 12
             },
             "healthcare": {
-                "size": 69.0,
+                "size": 127.3,
                 "growth": 5.0,
                 "potential": 88,
                 "oppo": [
@@ -8541,7 +8591,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 15
+                "rank": 12
             },
             "energy": {
                 "size": 75.9,
@@ -8656,9 +8706,9 @@ const COUNTRIES = {
                 "rank": 7
             },
             "education": {
-                "size": 34.5,
+                "size": 47.5,
                 "growth": 4.4,
-                "potential": 85,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8669,12 +8719,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 16
+                "rank": 14
             }
         },
         "gdp_growth_pct": 3.5,
-        "trade_pct_gdp": 70.0,
-        "internet_users_pct": 95.8
+        "inflation_pct": 2.8,
+        "unemployment_pct": 11.4,
+        "internet_users_pct": 95.8,
+        "renewable_energy_pct": 19
     },
     "233": {
         "name": "Estonia",
@@ -8718,7 +8770,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 98
+                "rank": 99
             },
             "finance": {
                 "size": 3.6,
@@ -8737,7 +8789,7 @@ const COUNTRIES = {
                 "rank": 93
             },
             "healthcare": {
-                "size": 1.7,
+                "size": 2.7,
                 "growth": 3.6,
                 "potential": 80,
                 "oppo": [
@@ -8750,7 +8802,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 99
+                "rank": 85
             },
             "energy": {
                 "size": 1.9,
@@ -8882,8 +8934,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": -0.1,
-        "trade_pct_gdp": 151.0,
-        "internet_users_pct": 92.2
+        "inflation_pct": 3.5,
+        "unemployment_pct": 7.6,
+        "internet_users_pct": 92.2,
+        "renewable_energy_pct": 38
     },
     "231": {
         "name": "에티오피아",
@@ -8927,7 +8981,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 61
+                "rank": 60
             },
             "finance": {
                 "size": 10.5,
@@ -8946,9 +9000,9 @@ const COUNTRIES = {
                 "rank": 60
             },
             "healthcare": {
-                "size": 6.0,
+                "size": 3.4,
                 "growth": 7.1,
-                "potential": 67,
+                "potential": 66,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -8959,7 +9013,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 59
+                "rank": 78
             },
             "energy": {
                 "size": 6.0,
@@ -9087,12 +9141,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 73
+                "rank": 74
             }
         },
         "gdp_growth_pct": 7.6,
-        "trade_pct_gdp": 17.4,
-        "internet_users_pct": 21.9
+        "inflation_pct": 21.0,
+        "unemployment_pct": 3.4,
+        "internet_users_pct": 21.9,
+        "renewable_energy_pct": 90.6
     },
     "246": {
         "name": "핀란드",
@@ -9155,9 +9211,9 @@ const COUNTRIES = {
                 "rank": 45
             },
             "healthcare": {
-                "size": 11.9,
+                "size": 25.0,
                 "growth": 3.7,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9168,7 +9224,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 46
+                "rank": 34
             },
             "energy": {
                 "size": 13.1,
@@ -9296,12 +9352,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 31
+                "rank": 32
             }
         },
         "gdp_growth_pct": 0.4,
-        "trade_pct_gdp": 83.5,
-        "internet_users_pct": 93.7
+        "inflation_pct": 1.6,
+        "unemployment_pct": 8.4,
+        "internet_users_pct": 93.7,
+        "renewable_energy_pct": 50.2
     },
     "250": {
         "name": "프랑스",
@@ -9364,9 +9422,9 @@ const COUNTRIES = {
                 "rank": 6
             },
             "healthcare": {
-                "size": 126.4,
+                "size": 291.6,
                 "growth": 4.1,
-                "potential": 87,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9377,7 +9435,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 8
+                "rank": 7
             },
             "energy": {
                 "size": 139.1,
@@ -9505,12 +9563,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 5
+                "rank": 6
             }
         },
         "gdp_growth_pct": 1.2,
-        "trade_pct_gdp": 68.1,
-        "internet_users_pct": 88.7
+        "inflation_pct": 2.0,
+        "unemployment_pct": 7.4,
+        "internet_users_pct": 88.7,
+        "renewable_energy_pct": 16.2
     },
     "266": {
         "name": "Gabon",
@@ -9554,7 +9614,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 126
+                "rank": 128
             },
             "finance": {
                 "size": 1.5,
@@ -9586,7 +9646,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 119
+                "rank": 124
             },
             "energy": {
                 "size": 1,
@@ -9714,12 +9774,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 104
+                "rank": 106
             }
         },
         "gdp_growth_pct": 3.4,
-        "trade_pct_gdp": 92.0,
-        "internet_users_pct": 68.7
+        "inflation_pct": 1.2,
+        "unemployment_pct": 20.1,
+        "internet_users_pct": 68.7,
+        "renewable_energy_pct": 91.3
     },
     "826": {
         "name": "영국",
@@ -9782,9 +9844,9 @@ const COUNTRIES = {
                 "rank": 4
             },
             "healthcare": {
-                "size": 147.8,
+                "size": 329.1,
                 "growth": 4.0,
-                "potential": 87,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9795,7 +9857,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 6
+                "rank": 5
             },
             "energy": {
                 "size": 162.6,
@@ -9910,9 +9972,9 @@ const COUNTRIES = {
                 "rank": 3
             },
             "education": {
-                "size": 73.9,
+                "size": 131.0,
                 "growth": 3.4,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9923,12 +9985,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 7
+                "rank": 4
             }
         },
         "gdp_growth_pct": 1.1,
-        "trade_pct_gdp": 62.8,
-        "internet_users_pct": 95.5
+        "inflation_pct": 3.3,
+        "unemployment_pct": 4.4,
+        "internet_users_pct": 95.5,
+        "renewable_energy_pct": 12.2
     },
     "268": {
         "name": "Georgia",
@@ -9991,9 +10055,9 @@ const COUNTRIES = {
                 "rank": 102
             },
             "healthcare": {
-                "size": 1.4,
+                "size": 1.9,
                 "growth": 7.5,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10004,7 +10068,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 104
+                "rank": 102
             },
             "energy": {
                 "size": 1.5,
@@ -10132,12 +10196,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 105
+                "rank": 107
             }
         },
         "gdp_growth_pct": 9.7,
-        "trade_pct_gdp": 103.5,
-        "internet_users_pct": 83.8
+        "inflation_pct": 1.1,
+        "unemployment_pct": 11.6,
+        "internet_users_pct": 83.8,
+        "renewable_energy_pct": 25.2
     },
     "288": {
         "name": "가나",
@@ -10181,7 +10247,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 80
+                "rank": 81
             },
             "finance": {
                 "size": 5.8,
@@ -10200,7 +10266,7 @@ const COUNTRIES = {
                 "rank": 82
             },
             "healthcare": {
-                "size": 3.3,
+                "size": 2.0,
                 "growth": 6.4,
                 "potential": 76,
                 "oppo": [
@@ -10213,7 +10279,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 79
+                "rank": 99
             },
             "energy": {
                 "size": 3.3,
@@ -10345,8 +10411,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 5.8,
-        "trade_pct_gdp": 69.0,
-        "internet_users_pct": 72.2
+        "inflation_pct": 22.8,
+        "unemployment_pct": 2.8,
+        "internet_users_pct": 72.2,
+        "renewable_energy_pct": 39
     },
     "324": {
         "name": "Guinea",
@@ -10390,7 +10458,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 115
+                "rank": 117
             },
             "finance": {
                 "size": 1.8,
@@ -10422,7 +10490,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 120
+                "rank": 125
             },
             "energy": {
                 "size": 1,
@@ -10550,12 +10618,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 106
+                "rank": 108
             }
         },
         "gdp_growth_pct": 5.4,
-        "trade_pct_gdp": 97.8,
-        "internet_users_pct": 33.3
+        "inflation_pct": 8.1,
+        "unemployment_pct": 5.1,
+        "internet_users_pct": 33.3,
+        "renewable_energy_pct": 66.6
     },
     "226": {
         "name": "Equatorial Guinea",
@@ -10599,7 +10669,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 141
+                "rank": 142
             },
             "finance": {
                 "size": 1,
@@ -10631,7 +10701,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 121
+                "rank": 126
             },
             "energy": {
                 "size": 1,
@@ -10759,12 +10829,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 107
+                "rank": 109
             }
         },
         "gdp_growth_pct": 0.4,
-        "trade_pct_gdp": 74.3,
-        "internet_users_pct": 63.3
+        "inflation_pct": 2.9,
+        "unemployment_pct": 8.3,
+        "internet_users_pct": 63.3,
+        "renewable_energy_pct": 4.2
     },
     "300": {
         "name": "그리스",
@@ -10827,9 +10899,9 @@ const COUNTRIES = {
                 "rank": 48
             },
             "healthcare": {
-                "size": 10.2,
+                "size": 17.2,
                 "growth": 4.4,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10840,7 +10912,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 52
+                "rank": 44
             },
             "energy": {
                 "size": 11.3,
@@ -10968,12 +11040,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 54
+                "rank": 55
             }
         },
         "gdp_growth_pct": 2.1,
-        "trade_pct_gdp": 89.8,
-        "internet_users_pct": 86.3
+        "inflation_pct": 2.7,
+        "unemployment_pct": 10.0,
+        "internet_users_pct": 86.3,
+        "renewable_energy_pct": 21.5
     },
     "320": {
         "name": "Guatemala",
@@ -11017,7 +11091,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 69
+                "rank": 68
             },
             "finance": {
                 "size": 7.9,
@@ -11036,9 +11110,9 @@ const COUNTRIES = {
                 "rank": 67
             },
             "healthcare": {
-                "size": 4.5,
+                "size": 6.2,
                 "growth": 5.1,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11049,7 +11123,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 67
+                "rank": 63
             },
             "energy": {
                 "size": 4.5,
@@ -11177,12 +11251,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 74
+                "rank": 75
             }
         },
         "gdp_growth_pct": 3.7,
-        "trade_pct_gdp": 47.3,
-        "internet_users_pct": 60.2
+        "inflation_pct": 2.9,
+        "unemployment_pct": 2.6,
+        "internet_users_pct": 60.2,
+        "renewable_energy_pct": 62.1
     },
     "328": {
         "name": "Guyana",
@@ -11226,7 +11302,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 116
+                "rank": 118
             },
             "finance": {
                 "size": 1.7,
@@ -11258,7 +11334,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 122
+                "rank": 127
             },
             "energy": {
                 "size": 1,
@@ -11386,11 +11462,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 108
+                "rank": 110
             }
         },
         "gdp_growth_pct": 43.8,
-        "internet_users_pct": 83.0
+        "inflation_pct": 2.9,
+        "unemployment_pct": 11.9,
+        "internet_users_pct": 83.0,
+        "renewable_energy_pct": 12.1
     },
     "340": {
         "name": "Honduras",
@@ -11453,7 +11532,7 @@ const COUNTRIES = {
                 "rank": 105
             },
             "healthcare": {
-                "size": 1.5,
+                "size": 2.3,
                 "growth": 5.6,
                 "potential": 74,
                 "oppo": [
@@ -11466,7 +11545,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 103
+                "rank": 93
             },
             "energy": {
                 "size": 1.5,
@@ -11594,12 +11673,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 109
+                "rank": 111
             }
         },
         "gdp_growth_pct": 3.6,
-        "trade_pct_gdp": 91.7,
-        "internet_users_pct": 58.6
+        "inflation_pct": 4.6,
+        "unemployment_pct": 4.9,
+        "internet_users_pct": 58.6,
+        "renewable_energy_pct": 45.9
     },
     "191": {
         "name": "Croatia",
@@ -11662,7 +11743,7 @@ const COUNTRIES = {
                 "rank": 68
             },
             "healthcare": {
-                "size": 3.7,
+                "size": 5.3,
                 "growth": 5.1,
                 "potential": 84,
                 "oppo": [
@@ -11675,7 +11756,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 73
+                "rank": 69
             },
             "energy": {
                 "size": 4.1,
@@ -11807,8 +11888,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 3.8,
-        "trade_pct_gdp": 104.9,
-        "internet_users_pct": 83.6
+        "inflation_pct": 3.0,
+        "unemployment_pct": 5,
+        "internet_users_pct": 83.6,
+        "renewable_energy_pct": 34.1
     },
     "332": {
         "name": "Haiti",
@@ -11852,7 +11935,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 120
+                "rank": 121
             },
             "finance": {
                 "size": 1.7,
@@ -11884,7 +11967,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 123
+                "rank": 128
             },
             "energy": {
                 "size": 1,
@@ -12012,12 +12095,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 110
+                "rank": 112
             }
         },
         "gdp_growth_pct": -4.2,
-        "trade_pct_gdp": 18.7,
-        "internet_users_pct": 47.9
+        "inflation_pct": 26.9,
+        "unemployment_pct": 14.6,
+        "internet_users_pct": 47.9,
+        "renewable_energy_pct": 76.7
     },
     "348": {
         "name": "헝가리",
@@ -12061,7 +12146,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 53
+                "rank": 54
             },
             "finance": {
                 "size": 18.7,
@@ -12080,7 +12165,7 @@ const COUNTRIES = {
                 "rank": 52
             },
             "healthcare": {
-                "size": 8.9,
+                "size": 11.4,
                 "growth": 3.9,
                 "potential": 83,
                 "oppo": [
@@ -12093,7 +12178,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 54
+                "rank": 50
             },
             "energy": {
                 "size": 9.8,
@@ -12221,12 +12306,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 55
+                "rank": 56
             }
         },
         "gdp_growth_pct": 0.7,
-        "trade_pct_gdp": 147.9,
-        "internet_users_pct": 93.8
+        "inflation_pct": 3.7,
+        "unemployment_pct": 4.5,
+        "internet_users_pct": 93.8,
+        "renewable_energy_pct": 15.3
     },
     "360": {
         "name": "인도네시아",
@@ -12270,7 +12357,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 11
+                "rank": 12
             },
             "finance": {
                 "size": 97.7,
@@ -12289,7 +12376,7 @@ const COUNTRIES = {
                 "rank": 18
             },
             "healthcare": {
-                "size": 55.9,
+                "size": 30.2,
                 "growth": 5.6,
                 "potential": 84,
                 "oppo": [
@@ -12302,7 +12389,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 16
+                "rank": 29
             },
             "energy": {
                 "size": 55.9,
@@ -12434,8 +12521,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 42.8,
-        "internet_users_pct": 72.8
+        "inflation_pct": 2.2,
+        "unemployment_pct": 3.3,
+        "internet_users_pct": 72.8,
+        "renewable_energy_pct": 20.2
     },
     "356": {
         "name": "인도",
@@ -12498,7 +12587,7 @@ const COUNTRIES = {
                 "rank": 7
             },
             "healthcare": {
-                "size": 150.4,
+                "size": 100.5,
                 "growth": 6.9,
                 "potential": 82,
                 "oppo": [
@@ -12511,7 +12600,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 5
+                "rank": 14
             },
             "energy": {
                 "size": 150.4,
@@ -12639,12 +12728,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 4
+                "rank": 5
             }
         },
         "gdp_growth_pct": 7.1,
-        "trade_pct_gdp": 45.9,
-        "internet_users_pct": 64.9
+        "inflation_pct": 5.0,
+        "unemployment_pct": 4.2,
+        "internet_users_pct": 64.9,
+        "renewable_energy_pct": 34.9
     },
     "372": {
         "name": "아일랜드",
@@ -12688,7 +12779,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 31
+                "rank": 28
             },
             "finance": {
                 "size": 51.2,
@@ -12707,9 +12798,9 @@ const COUNTRIES = {
                 "rank": 23
             },
             "healthcare": {
-                "size": 24.4,
+                "size": 33.4,
                 "growth": 4.6,
-                "potential": 85,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12720,7 +12811,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 24
+                "rank": 26
             },
             "energy": {
                 "size": 26.8,
@@ -12852,8 +12943,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 2.6,
-        "trade_pct_gdp": 246.2,
-        "internet_users_pct": 97.2
+        "inflation_pct": 2.1,
+        "unemployment_pct": 4.3,
+        "internet_users_pct": 97.2,
+        "renewable_energy_pct": 12.7
     },
     "364": {
         "name": "Iran, Islamic Rep.",
@@ -12897,7 +12990,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 36
+                "rank": 35
             },
             "finance": {
                 "size": 33.3,
@@ -12916,7 +13009,7 @@ const COUNTRIES = {
                 "rank": 33
             },
             "healthcare": {
-                "size": 19.0,
+                "size": 22.9,
                 "growth": 5.1,
                 "potential": 82,
                 "oppo": [
@@ -12929,7 +13022,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 33
+                "rank": 36
             },
             "energy": {
                 "size": 19.0,
@@ -13057,12 +13150,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 44
+                "rank": 43
             }
         },
         "gdp_growth_pct": 3.7,
-        "trade_pct_gdp": 52.1,
-        "internet_users_pct": 85.3
+        "inflation_pct": 32.5,
+        "unemployment_pct": 8.1,
+        "internet_users_pct": 85.3,
+        "renewable_energy_pct": 0.9
     },
     "368": {
         "name": "이라크",
@@ -13125,7 +13220,7 @@ const COUNTRIES = {
                 "rank": 50
             },
             "healthcare": {
-                "size": 11.2,
+                "size": 12.4,
                 "growth": 3.6,
                 "potential": 78,
                 "oppo": [
@@ -13266,12 +13361,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 52
+                "rank": 53
             }
         },
         "gdp_growth_pct": -1.5,
-        "trade_pct_gdp": 77.1,
-        "internet_users_pct": 81.5
+        "inflation_pct": 2.6,
+        "unemployment_pct": 15.3,
+        "internet_users_pct": 81.5,
+        "renewable_energy_pct": 1.1
     },
     "352": {
         "name": "Iceland",
@@ -13334,7 +13431,7 @@ const COUNTRIES = {
                 "rank": 104
             },
             "healthcare": {
-                "size": 1.3,
+                "size": 2.4,
                 "growth": 3.6,
                 "potential": 80,
                 "oppo": [
@@ -13347,7 +13444,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 106
+                "rank": 92
             },
             "energy": {
                 "size": 1.5,
@@ -13479,8 +13576,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": -1.3,
-        "trade_pct_gdp": 86.2,
-        "internet_users_pct": 98.2
+        "inflation_pct": 5.9,
+        "unemployment_pct": 3.6,
+        "internet_users_pct": 98.2,
+        "renewable_energy_pct": 82.4
     },
     "376": {
         "name": "이스라엘",
@@ -13524,7 +13623,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 35
+                "rank": 34
             },
             "finance": {
                 "size": 38.0,
@@ -13543,7 +13642,7 @@ const COUNTRIES = {
                 "rank": 30
             },
             "healthcare": {
-                "size": 21.7,
+                "size": 30.8,
                 "growth": 4.0,
                 "potential": 84,
                 "oppo": [
@@ -13684,12 +13783,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 22
+                "rank": 23
             }
         },
         "gdp_growth_pct": 1.0,
-        "trade_pct_gdp": 54.4,
-        "internet_users_pct": 88.2
+        "inflation_pct": 3.1,
+        "unemployment_pct": 3.6,
+        "internet_users_pct": 88.2,
+        "renewable_energy_pct": 6.2
     },
     "380": {
         "name": "이탈리아",
@@ -13733,7 +13834,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 9
+                "rank": 10
             },
             "finance": {
                 "size": 200.2,
@@ -13752,7 +13853,7 @@ const COUNTRIES = {
                 "rank": 9
             },
             "healthcare": {
-                "size": 95.3,
+                "size": 161.0,
                 "growth": 3.9,
                 "potential": 86,
                 "oppo": [
@@ -13897,8 +13998,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 0.8,
-        "trade_pct_gdp": 62.6,
-        "internet_users_pct": 89.2
+        "inflation_pct": 1.0,
+        "unemployment_pct": 6.5,
+        "internet_users_pct": 89.2,
+        "renewable_energy_pct": 17.5
     },
     "388": {
         "name": "Jamaica",
@@ -13942,7 +14045,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 124
+                "rank": 126
             },
             "finance": {
                 "size": 1.5,
@@ -13961,9 +14064,9 @@ const COUNTRIES = {
                 "rank": 125
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.3,
                 "growth": 3.6,
-                "potential": 75,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13974,7 +14077,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 124
+                "rank": 113
             },
             "energy": {
                 "size": 1,
@@ -14102,11 +14205,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 111
+                "rank": 113
             }
         },
         "gdp_growth_pct": -0.5,
-        "internet_users_pct": 90.1
+        "inflation_pct": 5.4,
+        "unemployment_pct": 3.2,
+        "internet_users_pct": 90.1,
+        "renewable_energy_pct": 10.5
     },
     "400": {
         "name": "요르단",
@@ -14150,7 +14256,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 87
+                "rank": 88
             },
             "finance": {
                 "size": 4.1,
@@ -14169,9 +14275,9 @@ const COUNTRIES = {
                 "rank": 87
             },
             "healthcare": {
-                "size": 2.3,
+                "size": 3.6,
                 "growth": 4.6,
-                "potential": 78,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14182,7 +14288,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 87
+                "rank": 76
             },
             "energy": {
                 "size": 2.3,
@@ -14310,11 +14416,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 89
+                "rank": 91
             }
         },
         "gdp_growth_pct": 2.6,
-        "internet_users_pct": 95.6
+        "inflation_pct": 1.6,
+        "unemployment_pct": 16.7,
+        "internet_users_pct": 95.6,
+        "renewable_energy_pct": 11.5
     },
     "392": {
         "name": "일본",
@@ -14377,9 +14486,9 @@ const COUNTRIES = {
                 "rank": 5
             },
             "healthcare": {
-                "size": 167.6,
+                "size": 360.0,
                 "growth": 3.6,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14518,12 +14627,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 6
+                "rank": 7
             }
         },
         "gdp_growth_pct": -0.2,
-        "trade_pct_gdp": 44.9,
-        "internet_users_pct": 85.5
+        "inflation_pct": 2.7,
+        "unemployment_pct": 2.5,
+        "internet_users_pct": 85.5,
+        "renewable_energy_pct": 8.8
     },
     "398": {
         "name": "카자흐스탄",
@@ -14586,7 +14697,7 @@ const COUNTRIES = {
                 "rank": 46
             },
             "healthcare": {
-                "size": 11.7,
+                "size": 8.8,
                 "growth": 5.6,
                 "potential": 82,
                 "oppo": [
@@ -14599,7 +14710,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 47
+                "rank": 52
             },
             "energy": {
                 "size": 12.8,
@@ -14727,12 +14838,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 42
+                "rank": 40
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 57.2,
-        "internet_users_pct": 93.4
+        "inflation_pct": 8.7,
+        "unemployment_pct": 4.8,
+        "internet_users_pct": 93.4,
+        "renewable_energy_pct": 2
     },
     "404": {
         "name": "케냐",
@@ -14776,7 +14889,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 67
+                "rank": 66
             },
             "finance": {
                 "size": 8.4,
@@ -14795,7 +14908,7 @@ const COUNTRIES = {
                 "rank": 65
             },
             "healthcare": {
-                "size": 4.8,
+                "size": 4.2,
                 "growth": 6.0,
                 "potential": 76,
                 "oppo": [
@@ -14808,7 +14921,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 64
+                "rank": 75
             },
             "energy": {
                 "size": 4.8,
@@ -14936,12 +15049,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 61
+                "rank": 63
             }
         },
         "gdp_growth_pct": 4.7,
-        "trade_pct_gdp": 40.0,
-        "internet_users_pct": 35.0
+        "inflation_pct": 4.5,
+        "unemployment_pct": 5.5,
+        "internet_users_pct": 35.0,
+        "renewable_energy_pct": 67.7
     },
     "417": {
         "name": "Kyrgyz Republic",
@@ -14985,7 +15100,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 127
+                "rank": 129
             },
             "finance": {
                 "size": 1.5,
@@ -15017,7 +15132,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 125
+                "rank": 129
             },
             "energy": {
                 "size": 1,
@@ -15145,12 +15260,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 112
+                "rank": 114
             }
         },
         "gdp_growth_pct": 11.5,
-        "trade_pct_gdp": 130.1,
-        "internet_users_pct": 92.0
+        "inflation_pct": 5.0,
+        "unemployment_pct": 3.5,
+        "internet_users_pct": 92.0,
+        "renewable_energy_pct": 27.6
     },
     "116": {
         "name": "Cambodia",
@@ -15194,7 +15311,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 86
+                "rank": 87
             },
             "finance": {
                 "size": 3.2,
@@ -15213,7 +15330,7 @@ const COUNTRIES = {
                 "rank": 99
             },
             "healthcare": {
-                "size": 1.9,
+                "size": 1.7,
                 "growth": 6.5,
                 "potential": 76,
                 "oppo": [
@@ -15226,7 +15343,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 94
+                "rank": 106
             },
             "energy": {
                 "size": 1.9,
@@ -15354,12 +15471,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 113
+                "rank": 115
             }
         },
         "gdp_growth_pct": 6.0,
-        "trade_pct_gdp": 143.4,
-        "internet_users_pct": 68.5
+        "inflation_pct": 0.8,
+        "unemployment_pct": 0.3,
+        "internet_users_pct": 68.5,
+        "renewable_energy_pct": 52.4
     },
     "410": {
         "name": "한국",
@@ -15422,9 +15541,9 @@ const COUNTRIES = {
                 "rank": 13
             },
             "healthcare": {
-                "size": 75.0,
+                "size": 130.2,
                 "growth": 4.4,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15435,7 +15554,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 12
+                "rank": 11
             },
             "energy": {
                 "size": 75.0,
@@ -15567,8 +15686,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 2.0,
-        "trade_pct_gdp": 84.6,
-        "internet_users_pct": 97.9
+        "inflation_pct": 2.3,
+        "unemployment_pct": 2.8,
+        "internet_users_pct": 97.9,
+        "renewable_energy_pct": 3.6
     },
     "414": {
         "name": "쿠웨이트",
@@ -15644,7 +15765,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 57
+                "rank": 62
             },
             "energy": {
                 "size": 6.4,
@@ -15776,8 +15897,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": -1.5,
-        "trade_pct_gdp": 94.0,
-        "internet_users_pct": 99.7
+        "inflation_pct": 2.9,
+        "unemployment_pct": 2.2,
+        "internet_users_pct": 99.7,
+        "renewable_energy_pct": 0.1
     },
     "418": {
         "name": "Lao PDR",
@@ -15821,7 +15944,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 111
+                "rank": 113
             },
             "finance": {
                 "size": 1.2,
@@ -15853,7 +15976,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 126
+                "rank": 130
             },
             "energy": {
                 "size": 1,
@@ -15981,11 +16104,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 114
+                "rank": 116
             }
         },
         "gdp_growth_pct": 4.1,
-        "internet_users_pct": 65.6
+        "inflation_pct": 23.1,
+        "unemployment_pct": 1.2,
+        "internet_users_pct": 65.6,
+        "renewable_energy_pct": 49.2
     },
     "422": {
         "name": "Lebanon",
@@ -16029,7 +16155,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 113
+                "rank": 115
             },
             "finance": {
                 "size": 1.8,
@@ -16048,7 +16174,7 @@ const COUNTRIES = {
                 "rank": 114
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.2,
                 "growth": 4.1,
                 "potential": 70,
                 "oppo": [
@@ -16061,7 +16187,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 127
+                "rank": 115
             },
             "energy": {
                 "size": 1,
@@ -16189,12 +16315,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 115
+                "rank": 117
             }
         },
         "gdp_growth_pct": -7.1,
-        "trade_pct_gdp": 82.2,
-        "internet_users_pct": 80.6
+        "inflation_pct": 45.2,
+        "unemployment_pct": 11.0,
+        "internet_users_pct": 80.6,
+        "renewable_energy_pct": 6.8
     },
     "434": {
         "name": "Libya",
@@ -16257,7 +16385,7 @@ const COUNTRIES = {
                 "rank": 96
             },
             "healthcare": {
-                "size": 1.9,
+                "size": 3.0,
                 "growth": 4.4,
                 "potential": 78,
                 "oppo": [
@@ -16270,7 +16398,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 95
+                "rank": 81
             },
             "energy": {
                 "size": 1.9,
@@ -16398,12 +16526,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 116
+                "rank": 118
             }
         },
         "gdp_growth_pct": 1.9,
-        "trade_pct_gdp": 137.5,
-        "internet_users_pct": 82.0
+        "inflation_pct": 2.1,
+        "unemployment_pct": 19.1,
+        "internet_users_pct": 82.0,
+        "renewable_energy_pct": 3.1
     },
     "144": {
         "name": "스리랑카",
@@ -16466,7 +16596,7 @@ const COUNTRIES = {
                 "rank": 75
             },
             "healthcare": {
-                "size": 4.0,
+                "size": 2.9,
                 "growth": 5.6,
                 "potential": 81,
                 "oppo": [
@@ -16479,7 +16609,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 71
+                "rank": 84
             },
             "energy": {
                 "size": 4.0,
@@ -16594,9 +16724,9 @@ const COUNTRIES = {
                 "rank": 79
             },
             "education": {
-                "size": 2.4,
+                "size": 1.3,
                 "growth": 5.0,
-                "potential": 79,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16607,12 +16737,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 68
+                "rank": 87
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 42.1,
-        "internet_users_pct": 54.6
+        "inflation_pct": -0.4,
+        "unemployment_pct": 4.2,
+        "internet_users_pct": 54.6,
+        "renewable_energy_pct": 48.8
     },
     "440": {
         "name": "Lithuania",
@@ -16675,9 +16807,9 @@ const COUNTRIES = {
                 "rank": 74
             },
             "healthcare": {
-                "size": 3.4,
+                "size": 5.2,
                 "growth": 4.8,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -16688,7 +16820,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 78
+                "rank": 70
             },
             "energy": {
                 "size": 3.8,
@@ -16816,12 +16948,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 72
+                "rank": 73
             }
         },
         "gdp_growth_pct": 3.0,
-        "trade_pct_gdp": 142.4,
-        "internet_users_pct": 89.2
+        "inflation_pct": 0.7,
+        "unemployment_pct": 6.9,
+        "internet_users_pct": 89.2,
+        "renewable_energy_pct": 33.2
     },
     "442": {
         "name": "Luxembourg",
@@ -16884,7 +17018,7 @@ const COUNTRIES = {
                 "rank": 69
             },
             "healthcare": {
-                "size": 3.7,
+                "size": 4.4,
                 "growth": 3.7,
                 "potential": 81,
                 "oppo": [
@@ -16897,7 +17031,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 74
+                "rank": 73
             },
             "energy": {
                 "size": 4.1,
@@ -17025,12 +17159,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 75
+                "rank": 76
             }
         },
         "gdp_growth_pct": 0.4,
-        "trade_pct_gdp": 351.3,
-        "internet_users_pct": 98.8
+        "inflation_pct": 2.1,
+        "unemployment_pct": 6.4,
+        "internet_users_pct": 98.8,
+        "renewable_energy_pct": 20.5
     },
     "428": {
         "name": "Latvia",
@@ -17093,7 +17229,7 @@ const COUNTRIES = {
                 "rank": 91
             },
             "healthcare": {
-                "size": 1.8,
+                "size": 2.6,
                 "growth": 3.6,
                 "potential": 80,
                 "oppo": [
@@ -17106,7 +17242,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 96
+                "rank": 86
             },
             "energy": {
                 "size": 1.9,
@@ -17234,12 +17370,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 90
+                "rank": 92
             }
         },
         "gdp_growth_pct": -0.0,
-        "trade_pct_gdp": 131.3,
-        "internet_users_pct": 92.7
+        "inflation_pct": 1.3,
+        "unemployment_pct": 6.9,
+        "internet_users_pct": 92.7,
+        "renewable_energy_pct": 44
     },
     "504": {
         "name": "모로코",
@@ -17302,7 +17440,7 @@ const COUNTRIES = {
                 "rank": 59
             },
             "healthcare": {
-                "size": 6.4,
+                "size": 7.8,
                 "growth": 5.6,
                 "potential": 76,
                 "oppo": [
@@ -17315,7 +17453,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 58
+                "rank": 57
             },
             "energy": {
                 "size": 6.4,
@@ -17443,12 +17581,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 51
+                "rank": 52
             }
         },
         "gdp_growth_pct": 3.8,
-        "trade_pct_gdp": 92.2,
-        "internet_users_pct": 91.2
+        "inflation_pct": 1.0,
+        "unemployment_pct": 9.1,
+        "internet_users_pct": 91.2,
+        "renewable_energy_pct": 10.9
     },
     "498": {
         "name": "Moldova",
@@ -17492,7 +17632,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 128
+                "rank": 130
             },
             "finance": {
                 "size": 1.5,
@@ -17524,7 +17664,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 128
+                "rank": 131
             },
             "energy": {
                 "size": 1,
@@ -17652,12 +17792,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 117
+                "rank": 119
             }
         },
         "gdp_growth_pct": 0.3,
-        "trade_pct_gdp": 88.9,
-        "internet_users_pct": 77.4
+        "inflation_pct": 4.7,
+        "unemployment_pct": 1.4,
+        "internet_users_pct": 77.4,
+        "renewable_energy_pct": 21.4
     },
     "450": {
         "name": "Madagascar",
@@ -17701,7 +17843,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 135
+                "rank": 137
             },
             "finance": {
                 "size": 1.2,
@@ -17733,7 +17875,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 129
+                "rank": 132
             },
             "energy": {
                 "size": 1,
@@ -17861,12 +18003,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 118
+                "rank": 120
             }
         },
         "gdp_growth_pct": 4.3,
-        "trade_pct_gdp": 57.5,
-        "internet_users_pct": 18.7
+        "inflation_pct": 7.6,
+        "unemployment_pct": 3.1,
+        "internet_users_pct": 18.7,
+        "renewable_energy_pct": 83.1
     },
     "484": {
         "name": "멕시코",
@@ -17910,7 +18054,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 15
+                "rank": 16
             },
             "finance": {
                 "size": 128.1,
@@ -17929,7 +18073,7 @@ const COUNTRIES = {
                 "rank": 14
             },
             "healthcare": {
-                "size": 73.2,
+                "size": 80.6,
                 "growth": 4.1,
                 "potential": 82,
                 "oppo": [
@@ -17942,7 +18086,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 13
+                "rank": 17
             },
             "energy": {
                 "size": 73.2,
@@ -18070,12 +18214,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 14
+                "rank": 15
             }
         },
         "gdp_growth_pct": 1.4,
-        "trade_pct_gdp": 75.4,
-        "internet_users_pct": 83.1
+        "inflation_pct": 4.7,
+        "unemployment_pct": 2.7,
+        "internet_users_pct": 83.1,
+        "renewable_energy_pct": 13
     },
     "807": {
         "name": "North Macedonia",
@@ -18119,7 +18265,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 134
+                "rank": 135
             },
             "finance": {
                 "size": 1.4,
@@ -18151,7 +18297,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 130
+                "rank": 133
             },
             "energy": {
                 "size": 1,
@@ -18279,12 +18425,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 119
+                "rank": 121
             }
         },
         "gdp_growth_pct": 3.0,
-        "trade_pct_gdp": 136.3,
-        "internet_users_pct": 93.6
+        "inflation_pct": 3.5,
+        "unemployment_pct": 12.3,
+        "internet_users_pct": 93.6,
+        "renewable_energy_pct": 19.5
     },
     "466": {
         "name": "Mali",
@@ -18328,7 +18476,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 112
+                "rank": 114
             },
             "finance": {
                 "size": 1.9,
@@ -18347,7 +18495,7 @@ const COUNTRIES = {
                 "rank": 112
             },
             "healthcare": {
-                "size": 1.1,
+                "size": 1,
                 "growth": 6.1,
                 "potential": 62,
                 "oppo": [
@@ -18360,7 +18508,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 111
+                "rank": 134
             },
             "energy": {
                 "size": 1.1,
@@ -18488,12 +18636,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 120
+                "rank": 122
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 49.8,
-        "internet_users_pct": 36.8
+        "inflation_pct": 3.2,
+        "unemployment_pct": 2.9,
+        "internet_users_pct": 36.8,
+        "renewable_energy_pct": 71.1
     },
     "104": {
         "name": "미얀마",
@@ -18537,7 +18687,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 68
+                "rank": 67
             },
             "finance": {
                 "size": 5.2,
@@ -18556,9 +18706,9 @@ const COUNTRIES = {
                 "rank": 86
             },
             "healthcare": {
-                "size": 3.0,
+                "size": 2.6,
                 "growth": 4.1,
-                "potential": 72,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18569,7 +18719,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 85
+                "rank": 87
             },
             "energy": {
                 "size": 3.0,
@@ -18697,11 +18847,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 121
+                "rank": 123
             }
         },
         "gdp_growth_pct": -1.0,
-        "internet_users_pct": 45.4
+        "inflation_pct": 8.8,
+        "unemployment_pct": 2.9,
+        "internet_users_pct": 45.4,
+        "renewable_energy_pct": 62.9
     },
     "499": {
         "name": "Montenegro",
@@ -18777,7 +18930,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 131
+                "rank": 135
             },
             "energy": {
                 "size": 1,
@@ -18905,12 +19058,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 122
+                "rank": 124
             }
         },
         "gdp_growth_pct": 3.2,
-        "trade_pct_gdp": 109.9,
-        "internet_users_pct": 88.9
+        "inflation_pct": 3.3,
+        "unemployment_pct": 13.2,
+        "internet_users_pct": 88.9,
+        "renewable_energy_pct": 39.6
     },
     "496": {
         "name": "Mongolia",
@@ -18954,7 +19109,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 103
+                "rank": 104
             },
             "finance": {
                 "size": 1.7,
@@ -18973,7 +19128,7 @@ const COUNTRIES = {
                 "rank": 119
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.2,
                 "growth": 5.6,
                 "potential": 79,
                 "oppo": [
@@ -18986,7 +19141,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 132
+                "rank": 116
             },
             "energy": {
                 "size": 1,
@@ -19114,12 +19269,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 123
+                "rank": 125
             }
         },
         "gdp_growth_pct": 5.1,
-        "trade_pct_gdp": 138.4,
-        "internet_users_pct": 85.1
+        "inflation_pct": 6.2,
+        "unemployment_pct": 5.2,
+        "internet_users_pct": 85.1,
+        "renewable_energy_pct": 3
     },
     "508": {
         "name": "Mozambique",
@@ -19163,7 +19320,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 123
+                "rank": 124
             },
             "finance": {
                 "size": 1.6,
@@ -19182,9 +19339,9 @@ const COUNTRIES = {
                 "rank": 122
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.6,
                 "growth": 5.0,
-                "potential": 60,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19195,7 +19352,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 133
+                "rank": 108
             },
             "energy": {
                 "size": 1,
@@ -19323,12 +19480,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 124
+                "rank": 126
             }
         },
         "gdp_growth_pct": 2.1,
-        "trade_pct_gdp": 95.6,
-        "internet_users_pct": 20.5
+        "inflation_pct": 4.1,
+        "unemployment_pct": 6.7,
+        "internet_users_pct": 20.5,
+        "renewable_energy_pct": 76.9
     },
     "478": {
         "name": "Mauritania",
@@ -19404,7 +19563,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 134
+                "rank": 136
             },
             "energy": {
                 "size": 1,
@@ -19532,12 +19691,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 125
+                "rank": 127
             }
         },
         "gdp_growth_pct": 6.3,
-        "trade_pct_gdp": 93.6,
-        "internet_users_pct": 45.8
+        "inflation_pct": 2.5,
+        "unemployment_pct": 10.3,
+        "internet_users_pct": 45.8,
+        "renewable_energy_pct": 19.6
     },
     "480": {
         "name": "Mauritius",
@@ -19581,7 +19742,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 139
+                "rank": 140
             },
             "finance": {
                 "size": 1,
@@ -19613,7 +19774,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 135
+                "rank": 137
             },
             "energy": {
                 "size": 1,
@@ -19741,12 +19902,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 126
+                "rank": 128
             }
         },
         "gdp_growth_pct": 4.9,
-        "trade_pct_gdp": 145.4,
-        "internet_users_pct": 73.3
+        "inflation_pct": 3.6,
+        "unemployment_pct": 5.5,
+        "internet_users_pct": 73.3,
+        "renewable_energy_pct": 8.6
     },
     "454": {
         "name": "Malawi",
@@ -19822,7 +19985,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 136
+                "rank": 138
             },
             "energy": {
                 "size": 1,
@@ -19950,12 +20113,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 127
+                "rank": 129
             }
         },
         "gdp_growth_pct": 1.7,
-        "trade_pct_gdp": 41.9,
-        "internet_users_pct": 19.0
+        "inflation_pct": 32.2,
+        "unemployment_pct": 5.1,
+        "internet_users_pct": 19.0,
+        "renewable_energy_pct": 62.9
     },
     "458": {
         "name": "말레이시아",
@@ -19999,7 +20164,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 30
+                "rank": 27
             },
             "finance": {
                 "size": 29.6,
@@ -20018,7 +20183,7 @@ const COUNTRIES = {
                 "rank": 38
             },
             "healthcare": {
-                "size": 16.9,
+                "size": 13.4,
                 "growth": 5.6,
                 "potential": 83,
                 "oppo": [
@@ -20031,7 +20196,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 37
+                "rank": 46
             },
             "energy": {
                 "size": 16.9,
@@ -20159,12 +20324,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 40
+                "rank": 38
             }
         },
         "gdp_growth_pct": 5.1,
-        "trade_pct_gdp": 137.4,
-        "internet_users_pct": 98.0
+        "inflation_pct": 1.8,
+        "unemployment_pct": 3.8,
+        "internet_users_pct": 98.0,
+        "renewable_energy_pct": 7.5
     },
     "516": {
         "name": "Namibia",
@@ -20208,7 +20375,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 142
+                "rank": 143
             },
             "finance": {
                 "size": 1,
@@ -20240,7 +20407,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 137
+                "rank": 139
             },
             "energy": {
                 "size": 1,
@@ -20368,12 +20535,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 128
+                "rank": 130
             }
         },
         "gdp_growth_pct": 3.8,
-        "trade_pct_gdp": 108.0,
-        "internet_users_pct": 64.9
+        "inflation_pct": 4.2,
+        "unemployment_pct": 19.2,
+        "internet_users_pct": 64.9,
+        "renewable_energy_pct": 30
     },
     "562": {
         "name": "Niger",
@@ -20417,7 +20586,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 129
+                "rank": 131
             },
             "finance": {
                 "size": 1.4,
@@ -20449,7 +20618,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 138
+                "rank": 140
             },
             "energy": {
                 "size": 1,
@@ -20577,12 +20746,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 129
+                "rank": 131
             }
         },
         "gdp_growth_pct": 8.3,
-        "trade_pct_gdp": 24.4,
-        "internet_users_pct": 15.6
+        "inflation_pct": 9.1,
+        "unemployment_pct": 0.4,
+        "internet_users_pct": 15.6,
+        "renewable_energy_pct": 79.6
     },
     "566": {
         "name": "나이지리아",
@@ -20626,7 +20797,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 52
+                "rank": 53
             },
             "finance": {
                 "size": 17.7,
@@ -20645,7 +20816,7 @@ const COUNTRIES = {
                 "rank": 54
             },
             "healthcare": {
-                "size": 10.1,
+                "size": 8.5,
                 "growth": 5.7,
                 "potential": 76,
                 "oppo": [
@@ -20786,11 +20957,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 130
+                "rank": 132
             }
         },
         "gdp_growth_pct": 4.1,
-        "internet_users_pct": 41.2
+        "inflation_pct": 33.2,
+        "unemployment_pct": 3.0,
+        "internet_users_pct": 41.2,
+        "renewable_energy_pct": 80.3
     },
     "558": {
         "name": "Nicaragua",
@@ -20834,7 +21008,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 130
+                "rank": 132
             },
             "finance": {
                 "size": 1.4,
@@ -20853,7 +21027,7 @@ const COUNTRIES = {
                 "rank": 132
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.3,
                 "growth": 5.5,
                 "potential": 73,
                 "oppo": [
@@ -20866,7 +21040,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 139
+                "rank": 114
             },
             "energy": {
                 "size": 1,
@@ -20994,12 +21168,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 131
+                "rank": 133
             }
         },
         "gdp_growth_pct": 3.6,
-        "trade_pct_gdp": 99.1,
-        "internet_users_pct": 61.4
+        "inflation_pct": 4.6,
+        "unemployment_pct": 5.0,
+        "internet_users_pct": 61.4,
+        "renewable_energy_pct": 50.4
     },
     "528": {
         "name": "네덜란드",
@@ -21043,7 +21219,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 17
+                "rank": 18
             },
             "finance": {
                 "size": 102.0,
@@ -21062,9 +21238,9 @@ const COUNTRIES = {
                 "rank": 17
             },
             "healthcare": {
-                "size": 48.6,
+                "size": 97.2,
                 "growth": 4.0,
-                "potential": 85,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21075,7 +21251,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 19
+                "rank": 15
             },
             "energy": {
                 "size": 53.4,
@@ -21203,12 +21379,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 15
+                "rank": 16
             }
         },
         "gdp_growth_pct": 1.1,
-        "trade_pct_gdp": 154.0,
-        "internet_users_pct": 97.0
+        "inflation_pct": 3.3,
+        "unemployment_pct": 3.7,
+        "internet_users_pct": 97.0,
+        "renewable_energy_pct": 12.2
     },
     "578": {
         "name": "노르웨이",
@@ -21252,7 +21430,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 34
+                "rank": 33
             },
             "finance": {
                 "size": 42.1,
@@ -21271,9 +21449,9 @@ const COUNTRIES = {
                 "rank": 27
             },
             "healthcare": {
-                "size": 20.0,
+                "size": 37.8,
                 "growth": 4.2,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21284,7 +21462,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 31
+                "rank": 25
             },
             "energy": {
                 "size": 22.0,
@@ -21412,12 +21590,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 25
+                "rank": 26
             }
         },
         "gdp_growth_pct": 1.4,
-        "trade_pct_gdp": 79.6,
-        "internet_users_pct": 99
+        "inflation_pct": 3.2,
+        "unemployment_pct": 4,
+        "internet_users_pct": 99,
+        "renewable_energy_pct": 61.4
     },
     "524": {
         "name": "Nepal",
@@ -21461,7 +21641,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 100
+                "rank": 101
             },
             "finance": {
                 "size": 3.0,
@@ -21480,7 +21660,7 @@ const COUNTRIES = {
                 "rank": 101
             },
             "healthcare": {
-                "size": 1.7,
+                "size": 2.1,
                 "growth": 5.6,
                 "potential": 74,
                 "oppo": [
@@ -21493,7 +21673,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 100
+                "rank": 98
             },
             "energy": {
                 "size": 1.7,
@@ -21621,12 +21801,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 91
+                "rank": 93
             }
         },
         "gdp_growth_pct": 3.7,
-        "trade_pct_gdp": 40.2,
-        "internet_users_pct": 46.3
+        "inflation_pct": 4.7,
+        "unemployment_pct": 10.5,
+        "internet_users_pct": 46.3,
+        "renewable_energy_pct": 73.7
     },
     "554": {
         "name": "뉴질랜드",
@@ -21689,9 +21871,9 @@ const COUNTRIES = {
                 "rank": 53
             },
             "healthcare": {
-                "size": 10.5,
+                "size": 21.0,
                 "growth": 3.6,
-                "potential": 82,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21702,7 +21884,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 51
+                "rank": 38
             },
             "energy": {
                 "size": 10.5,
@@ -21830,12 +22012,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 43
+                "rank": 42
             }
         },
         "gdp_growth_pct": -0.9,
-        "trade_pct_gdp": 50.7,
-        "internet_users_pct": 93.5
+        "inflation_pct": 2.9,
+        "unemployment_pct": 4.7,
+        "internet_users_pct": 93.5,
+        "renewable_energy_pct": 28.9
     },
     "512": {
         "name": "오만",
@@ -21879,7 +22063,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 71
+                "rank": 70
             },
             "finance": {
                 "size": 7.5,
@@ -21898,9 +22082,9 @@ const COUNTRIES = {
                 "rank": 72
             },
             "healthcare": {
-                "size": 4.3,
+                "size": 3.0,
                 "growth": 4.3,
-                "potential": 83,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21911,7 +22095,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 69
+                "rank": 82
             },
             "energy": {
                 "size": 4.3,
@@ -22039,12 +22223,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 63
+                "rank": 65
             }
         },
         "gdp_growth_pct": 1.6,
-        "trade_pct_gdp": 114.9,
-        "internet_users_pct": 95.3
+        "inflation_pct": 0.6,
+        "unemployment_pct": 3.2,
+        "internet_users_pct": 95.3,
+        "renewable_energy_pct": 0.1
     },
     "586": {
         "name": "파키스탄",
@@ -22107,9 +22293,9 @@ const COUNTRIES = {
                 "rank": 44
             },
             "healthcare": {
-                "size": 14.9,
+                "size": 7.5,
                 "growth": 5.3,
-                "potential": 76,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -22120,7 +22306,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 42
+                "rank": 59
             },
             "energy": {
                 "size": 14.9,
@@ -22248,12 +22434,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 56
+                "rank": 57
             }
         },
         "gdp_growth_pct": 3.1,
-        "trade_pct_gdp": 27.6,
-        "internet_users_pct": 57.3
+        "inflation_pct": 12.6,
+        "unemployment_pct": 5.5,
+        "internet_users_pct": 57.3,
+        "renewable_energy_pct": 41.6
     },
     "591": {
         "name": "파나마",
@@ -22297,7 +22485,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 79
+                "rank": 80
             },
             "finance": {
                 "size": 6.1,
@@ -22316,9 +22504,9 @@ const COUNTRIES = {
                 "rank": 80
             },
             "healthcare": {
-                "size": 3.5,
+                "size": 5.8,
                 "growth": 4.7,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22329,7 +22517,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 77
+                "rank": 65
             },
             "energy": {
                 "size": 3.5,
@@ -22457,12 +22645,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 87
+                "rank": 88
             }
         },
         "gdp_growth_pct": 2.7,
-        "trade_pct_gdp": 83.7,
-        "internet_users_pct": 72.8
+        "inflation_pct": 0.7,
+        "unemployment_pct": 8.5,
+        "internet_users_pct": 72.8,
+        "renewable_energy_pct": 28
     },
     "604": {
         "name": "페루",
@@ -22525,7 +22715,7 @@ const COUNTRIES = {
                 "rank": 49
             },
             "healthcare": {
-                "size": 11.7,
+                "size": 13.2,
                 "growth": 5.0,
                 "potential": 81,
                 "oppo": [
@@ -22538,7 +22728,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 48
+                "rank": 47
             },
             "energy": {
                 "size": 11.7,
@@ -22666,12 +22856,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 47
+                "rank": 46
             }
         },
         "gdp_growth_pct": 3.5,
-        "trade_pct_gdp": 51.7,
-        "internet_users_pct": 82.0
+        "inflation_pct": 2.0,
+        "unemployment_pct": 5.2,
+        "internet_users_pct": 82.0,
+        "renewable_energy_pct": 30.6
     },
     "608": {
         "name": "필리핀",
@@ -22715,7 +22907,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 28
+                "rank": 26
             },
             "finance": {
                 "size": 32.3,
@@ -22734,7 +22926,7 @@ const COUNTRIES = {
                 "rank": 35
             },
             "healthcare": {
-                "size": 18.5,
+                "size": 18.8,
                 "growth": 5.9,
                 "potential": 84,
                 "oppo": [
@@ -22747,7 +22939,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 34
+                "rank": 41
             },
             "energy": {
                 "size": 18.5,
@@ -22879,8 +23071,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 5.7,
-        "trade_pct_gdp": 65.9,
-        "internet_users_pct": 67.3
+        "inflation_pct": 3.2,
+        "unemployment_pct": 2.2,
+        "internet_users_pct": 67.3,
+        "renewable_energy_pct": 28
     },
     "598": {
         "name": "Papua New Guinea",
@@ -22943,9 +23137,9 @@ const COUNTRIES = {
                 "rank": 111
             },
             "healthcare": {
-                "size": 1.2,
+                "size": 1,
                 "growth": 5.7,
-                "potential": 74,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -22956,7 +23150,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 109
+                "rank": 141
             },
             "energy": {
                 "size": 1.2,
@@ -23084,11 +23278,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 132
+                "rank": 134
             }
         },
         "gdp_growth_pct": 3.9,
-        "internet_users_pct": 18.8
+        "inflation_pct": 0.6,
+        "unemployment_pct": 2.6,
+        "internet_users_pct": 18.8,
+        "renewable_energy_pct": 54.6
     },
     "616": {
         "name": "폴란드",
@@ -23151,9 +23348,9 @@ const COUNTRIES = {
                 "rank": 21
             },
             "healthcare": {
-                "size": 36.7,
+                "size": 59.2,
                 "growth": 4.8,
-                "potential": 86,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23164,7 +23361,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 21
+                "rank": 18
             },
             "energy": {
                 "size": 40.4,
@@ -23292,12 +23489,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 20
+                "rank": 22
             }
         },
         "gdp_growth_pct": 3.0,
-        "trade_pct_gdp": 100.4,
-        "internet_users_pct": 88.6
+        "inflation_pct": 3.8,
+        "unemployment_pct": 2.8,
+        "internet_users_pct": 88.6,
+        "renewable_energy_pct": 15.2
     },
     "620": {
         "name": "포르투갈",
@@ -23360,9 +23559,9 @@ const COUNTRIES = {
                 "rank": 43
             },
             "healthcare": {
-                "size": 12.5,
+                "size": 25.7,
                 "growth": 4.5,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23373,7 +23572,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 45
+                "rank": 33
             },
             "energy": {
                 "size": 13.8,
@@ -23501,12 +23700,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 41
+                "rank": 39
             }
         },
         "gdp_growth_pct": 2.2,
-        "trade_pct_gdp": 89.7,
-        "internet_users_pct": 88.5
+        "inflation_pct": 2.4,
+        "unemployment_pct": 6.5,
+        "internet_users_pct": 88.5,
+        "renewable_energy_pct": 32.3
     },
     "600": {
         "name": "Paraguay",
@@ -23550,7 +23751,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 99
+                "rank": 100
             },
             "finance": {
                 "size": 3.1,
@@ -23569,7 +23770,7 @@ const COUNTRIES = {
                 "rank": 100
             },
             "healthcare": {
-                "size": 1.8,
+                "size": 3.0,
                 "growth": 5.5,
                 "potential": 80,
                 "oppo": [
@@ -23582,7 +23783,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 97
+                "rank": 83
             },
             "energy": {
                 "size": 1.8,
@@ -23710,12 +23911,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 133
+                "rank": 135
             }
         },
         "gdp_growth_pct": 4.7,
-        "trade_pct_gdp": 77.1,
-        "internet_users_pct": 81.6
+        "inflation_pct": 3.8,
+        "unemployment_pct": 5.7,
+        "internet_users_pct": 81.6,
+        "renewable_energy_pct": 58.8
     },
     "634": {
         "name": "카타르",
@@ -23759,7 +23962,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 54
+                "rank": 55
             },
             "finance": {
                 "size": 15.1,
@@ -23778,7 +23981,7 @@ const COUNTRIES = {
                 "rank": 56
             },
             "healthcare": {
-                "size": 8.7,
+                "size": 4.4,
                 "growth": 4.8,
                 "potential": 84,
                 "oppo": [
@@ -23791,7 +23994,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 55
+                "rank": 74
             },
             "energy": {
                 "size": 8.7,
@@ -23919,12 +24122,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 57
+                "rank": 58
             }
         },
         "gdp_growth_pct": 3.1,
-        "trade_pct_gdp": 100.2,
-        "internet_users_pct": 98.1
+        "inflation_pct": 1.3,
+        "unemployment_pct": 0.1,
+        "internet_users_pct": 98.1,
+        "renewable_energy_pct": 0
     },
     "642": {
         "name": "루마니아",
@@ -23987,7 +24192,7 @@ const COUNTRIES = {
                 "rank": 36
             },
             "healthcare": {
-                "size": 15.3,
+                "size": 17.5,
                 "growth": 4.0,
                 "potential": 84,
                 "oppo": [
@@ -24000,7 +24205,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 41
+                "rank": 42
             },
             "energy": {
                 "size": 16.8,
@@ -24128,12 +24333,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 48
+                "rank": 47
             }
         },
         "gdp_growth_pct": 0.9,
-        "trade_pct_gdp": 77.2,
-        "internet_users_pct": 91.3
+        "inflation_pct": 5.7,
+        "unemployment_pct": 5.4,
+        "internet_users_pct": 91.3,
+        "renewable_energy_pct": 23.6
     },
     "643": {
         "name": "러시아",
@@ -24177,7 +24384,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 10
+                "rank": 11
             },
             "finance": {
                 "size": 183.7,
@@ -24196,7 +24403,7 @@ const COUNTRIES = {
                 "rank": 10
             },
             "healthcare": {
-                "size": 87.5,
+                "size": 123.2,
                 "growth": 5.6,
                 "potential": 89,
                 "oppo": [
@@ -24209,7 +24416,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 10
+                "rank": 13
             },
             "energy": {
                 "size": 96.2,
@@ -24341,8 +24548,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 4.9,
-        "trade_pct_gdp": 39.4,
-        "internet_users_pct": 94.4
+        "inflation_pct": 8.4,
+        "unemployment_pct": 2.4,
+        "internet_users_pct": 94.4,
+        "renewable_energy_pct": 3.5
     },
     "646": {
         "name": "Rwanda",
@@ -24386,7 +24595,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 140
+                "rank": 141
             },
             "finance": {
                 "size": 1.1,
@@ -24418,7 +24627,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 140
+                "rank": 142
             },
             "energy": {
                 "size": 1,
@@ -24546,12 +24755,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 134
+                "rank": 136
             }
         },
         "gdp_growth_pct": 7.2,
-        "trade_pct_gdp": 71.7,
-        "internet_users_pct": 31.7
+        "inflation_pct": 1.8,
+        "unemployment_pct": 11.3,
+        "internet_users_pct": 31.7,
+        "renewable_energy_pct": 79.9
     },
     "682": {
         "name": "사우디아라비아",
@@ -24614,7 +24825,7 @@ const COUNTRIES = {
                 "rank": 19
             },
             "healthcare": {
-                "size": 50.2,
+                "size": 57.1,
                 "growth": 4.7,
                 "potential": 87,
                 "oppo": [
@@ -24627,7 +24838,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 18
+                "rank": 20
             },
             "energy": {
                 "size": 50.2,
@@ -24742,9 +24953,9 @@ const COUNTRIES = {
                 "rank": 34
             },
             "education": {
-                "size": 25.1,
+                "size": 33.7,
                 "growth": 4.1,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24755,12 +24966,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 19
+                "rank": 17
             }
         },
         "gdp_growth_pct": 2.6,
-        "trade_pct_gdp": 56.4,
-        "internet_users_pct": 100
+        "inflation_pct": 1.5,
+        "unemployment_pct": 3.5,
+        "internet_users_pct": 100,
+        "renewable_energy_pct": 0.1
     },
     "729": {
         "name": "Sudan",
@@ -24823,9 +25036,9 @@ const COUNTRIES = {
                 "rank": 95
             },
             "healthcare": {
-                "size": 2.0,
+                "size": 1.1,
                 "growth": 4.1,
-                "potential": 59,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24836,7 +25049,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 92
+                "rank": 118
             },
             "energy": {
                 "size": 2.0,
@@ -24964,11 +25177,13 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 135
+                "rank": 137
             }
         },
         "gdp_growth_pct": -14.0,
-        "trade_pct_gdp": 2.0
+        "inflation_pct": 138.8,
+        "unemployment_pct": 7.5,
+        "renewable_energy_pct": 61
     },
     "686": {
         "name": "Senegal",
@@ -25031,7 +25246,7 @@ const COUNTRIES = {
                 "rank": 109
             },
             "healthcare": {
-                "size": 1.3,
+                "size": 1.1,
                 "growth": 6.7,
                 "potential": 76,
                 "oppo": [
@@ -25044,7 +25259,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 107
+                "rank": 119
             },
             "energy": {
                 "size": 1.3,
@@ -25159,7 +25374,7 @@ const COUNTRIES = {
                 "rank": 135
             },
             "education": {
-                "size": 1,
+                "size": 1.2,
                 "growth": 6.1,
                 "potential": 74,
                 "oppo": [
@@ -25172,12 +25387,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 136
+                "rank": 89
             }
         },
         "gdp_growth_pct": 6.5,
-        "trade_pct_gdp": 68.2,
-        "internet_users_pct": 60.1
+        "inflation_pct": 0.8,
+        "unemployment_pct": 2.8,
+        "internet_users_pct": 60.1,
+        "renewable_energy_pct": 35.4
     },
     "702": {
         "name": "싱가포르",
@@ -25240,7 +25457,7 @@ const COUNTRIES = {
                 "rank": 28
             },
             "healthcare": {
-                "size": 22.9,
+                "size": 20.6,
                 "growth": 5.7,
                 "potential": 87,
                 "oppo": [
@@ -25253,7 +25470,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 26
+                "rank": 39
             },
             "energy": {
                 "size": 22.9,
@@ -25368,7 +25585,7 @@ const COUNTRIES = {
                 "rank": 12
             },
             "education": {
-                "size": 11.5,
+                "size": 7.5,
                 "growth": 5.1,
                 "potential": 85,
                 "oppo": [
@@ -25381,12 +25598,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 30
+                "rank": 48
             }
         },
         "gdp_growth_pct": 5.3,
-        "trade_pct_gdp": 313.3,
-        "internet_users_pct": 94.4
+        "inflation_pct": 2.4,
+        "unemployment_pct": 2.7,
+        "internet_users_pct": 94.4,
+        "renewable_energy_pct": 1.1
     },
     "694": {
         "name": "Sierra Leone",
@@ -25462,7 +25681,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 141
+                "rank": 143
             },
             "energy": {
                 "size": 1,
@@ -25590,12 +25809,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 137
+                "rank": 138
             }
         },
         "gdp_growth_pct": 4.3,
-        "trade_pct_gdp": 40.5,
-        "internet_users_pct": 25.1
+        "inflation_pct": 28.6,
+        "unemployment_pct": 3.1,
+        "internet_users_pct": 25.1,
+        "renewable_energy_pct": 71.6
     },
     "222": {
         "name": "El Salvador",
@@ -25658,7 +25879,7 @@ const COUNTRIES = {
                 "rank": 107
             },
             "healthcare": {
-                "size": 1.4,
+                "size": 2.6,
                 "growth": 4.6,
                 "potential": 78,
                 "oppo": [
@@ -25671,7 +25892,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 105
+                "rank": 88
             },
             "energy": {
                 "size": 1.4,
@@ -25799,12 +26020,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 138
+                "rank": 139
             }
         },
         "gdp_growth_pct": 2.6,
-        "trade_pct_gdp": 85.7,
-        "internet_users_pct": 66.5
+        "inflation_pct": 0.9,
+        "unemployment_pct": 3.3,
+        "internet_users_pct": 66.5,
+        "renewable_energy_pct": 21.9
     },
     "706": {
         "name": "Somalia, Fed. Rep.",
@@ -25880,7 +26103,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 142
+                "rank": 144
             },
             "energy": {
                 "size": 1,
@@ -26008,12 +26231,13 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 139
+                "rank": 140
             }
         },
         "gdp_growth_pct": 4.1,
-        "trade_pct_gdp": 130.3,
-        "internet_users_pct": 27.9
+        "unemployment_pct": 18.9,
+        "internet_users_pct": 27.9,
+        "renewable_energy_pct": 95.4
     },
     "688": {
         "name": "Serbia",
@@ -26076,9 +26300,9 @@ const COUNTRIES = {
                 "rank": 70
             },
             "healthcare": {
-                "size": 3.6,
+                "size": 5.8,
                 "growth": 5.2,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26089,7 +26313,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 75
+                "rank": 66
             },
             "energy": {
                 "size": 4.0,
@@ -26217,12 +26441,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 77
+                "rank": 79
             }
         },
         "gdp_growth_pct": 3.9,
-        "trade_pct_gdp": 111.7,
-        "internet_users_pct": 87.7
+        "inflation_pct": 4.7,
+        "unemployment_pct": 7.2,
+        "internet_users_pct": 87.7,
+        "renewable_energy_pct": 27.2
     },
     "703": {
         "name": "Slovak Republic",
@@ -26285,9 +26511,9 @@ const COUNTRIES = {
                 "rank": 57
             },
             "healthcare": {
-                "size": 5.6,
+                "size": 8.3,
                 "growth": 4.4,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26298,7 +26524,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 60
+                "rank": 54
             },
             "energy": {
                 "size": 6.2,
@@ -26413,7 +26639,7 @@ const COUNTRIES = {
                 "rank": 67
             },
             "education": {
-                "size": 2.8,
+                "size": 3.9,
                 "growth": 3.8,
                 "potential": 81,
                 "oppo": [
@@ -26426,12 +26652,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 64
+                "rank": 60
             }
         },
         "gdp_growth_pct": 1.9,
-        "trade_pct_gdp": 171.2,
-        "internet_users_pct": 89.8
+        "inflation_pct": 2.8,
+        "unemployment_pct": 5.3,
+        "internet_users_pct": 89.8,
+        "renewable_energy_pct": 17.9
     },
     "705": {
         "name": "Slovenia",
@@ -26475,7 +26703,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 82
+                "rank": 84
             },
             "finance": {
                 "size": 6.1,
@@ -26494,9 +26722,9 @@ const COUNTRIES = {
                 "rank": 81
             },
             "healthcare": {
-                "size": 2.9,
+                "size": 5.8,
                 "growth": 4.3,
-                "potential": 82,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26507,7 +26735,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 86
+                "rank": 67
             },
             "energy": {
                 "size": 3.2,
@@ -26622,7 +26850,7 @@ const COUNTRIES = {
                 "rank": 65
             },
             "education": {
-                "size": 1.5,
+                "size": 2.3,
                 "growth": 3.7,
                 "potential": 80,
                 "oppo": [
@@ -26635,12 +26863,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 84
+                "rank": 72
             }
         },
         "gdp_growth_pct": 1.7,
-        "trade_pct_gdp": 155.7,
-        "internet_users_pct": 90.8
+        "inflation_pct": 2.0,
+        "unemployment_pct": 3.7,
+        "internet_users_pct": 90.8,
+        "renewable_energy_pct": 23.4
     },
     "752": {
         "name": "스웨덴",
@@ -26684,7 +26914,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 32
+                "rank": 29
             },
             "finance": {
                 "size": 50.8,
@@ -26703,9 +26933,9 @@ const COUNTRIES = {
                 "rank": 24
             },
             "healthcare": {
-                "size": 24.2,
+                "size": 54.3,
                 "growth": 4.0,
-                "potential": 84,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26716,7 +26946,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 25
+                "rank": 21
             },
             "energy": {
                 "size": 26.6,
@@ -26831,9 +27061,9 @@ const COUNTRIES = {
                 "rank": 16
             },
             "education": {
-                "size": 12.1,
+                "size": 26.6,
                 "growth": 3.4,
-                "potential": 82,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26844,12 +27074,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 29
+                "rank": 19
             }
         },
         "gdp_growth_pct": 1.0,
-        "trade_pct_gdp": 106.0,
-        "internet_users_pct": 95.5
+        "inflation_pct": 2.8,
+        "unemployment_pct": 8.4,
+        "internet_users_pct": 95.5,
+        "renewable_energy_pct": 57.9
     },
     "760": {
         "name": "Syrian Arab Republic",
@@ -26893,7 +27125,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 122
+                "rank": 123
             },
             "finance": {
                 "size": 1.7,
@@ -26925,7 +27157,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 143
+                "rank": 145
             },
             "energy": {
                 "size": 1,
@@ -27053,12 +27285,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 140
+                "rank": 141
             }
         },
         "gdp_growth_pct": -0.2,
-        "trade_pct_gdp": 35.4,
-        "internet_users_pct": 33.8
+        "inflation_pct": 13.4,
+        "unemployment_pct": 13.4,
+        "internet_users_pct": 33.8,
+        "renewable_energy_pct": 1.1
     },
     "148": {
         "name": "Chad",
@@ -27102,7 +27336,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 131
+                "rank": 133
             },
             "finance": {
                 "size": 1.4,
@@ -27134,7 +27368,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 144
+                "rank": 146
             },
             "energy": {
                 "size": 1,
@@ -27262,12 +27496,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 141
+                "rank": 142
             }
         },
         "gdp_growth_pct": 5.0,
-        "trade_pct_gdp": 44.6,
-        "internet_users_pct": 12.6
+        "inflation_pct": 8.9,
+        "unemployment_pct": 1.1,
+        "internet_users_pct": 12.6,
+        "renewable_energy_pct": 70
     },
     "768": {
         "name": "Togo",
@@ -27343,7 +27579,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 145
+                "rank": 147
             },
             "energy": {
                 "size": 1,
@@ -27471,12 +27707,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 142
+                "rank": 143
             }
         },
         "gdp_growth_pct": 6.5,
-        "trade_pct_gdp": 59.9,
-        "internet_users_pct": 39.5
+        "inflation_pct": 2.9,
+        "unemployment_pct": 1.9,
+        "internet_users_pct": 39.5,
+        "renewable_energy_pct": 75.1
     },
     "764": {
         "name": "태국",
@@ -27539,9 +27777,9 @@ const COUNTRIES = {
                 "rank": 31
             },
             "healthcare": {
-                "size": 21.2,
+                "size": 19.2,
                 "growth": 4.8,
-                "potential": 82,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -27552,7 +27790,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 30
+                "rank": 40
             },
             "energy": {
                 "size": 21.2,
@@ -27667,7 +27905,7 @@ const COUNTRIES = {
                 "rank": 17
             },
             "education": {
-                "size": 10.6,
+                "size": 8.0,
                 "growth": 4.2,
                 "potential": 79,
                 "oppo": [
@@ -27680,12 +27918,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 36
+                "rank": 44
             }
         },
         "gdp_growth_pct": 2.9,
-        "trade_pct_gdp": 135.7,
-        "internet_users_pct": 90.9
+        "inflation_pct": 0.4,
+        "unemployment_pct": 0.8,
+        "internet_users_pct": 90.9,
+        "renewable_energy_pct": 19
     },
     "762": {
         "name": "Tajikistan",
@@ -27729,7 +27969,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 138
+                "rank": 139
             },
             "finance": {
                 "size": 1.2,
@@ -27761,7 +28001,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 146
+                "rank": 148
             },
             "energy": {
                 "size": 1,
@@ -27889,12 +28129,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 143
+                "rank": 144
             }
         },
         "gdp_growth_pct": 8.4,
-        "trade_pct_gdp": 59.1,
-        "internet_users_pct": 55.8
+        "inflation_pct": 3.5,
+        "unemployment_pct": 7.0,
+        "internet_users_pct": 55.8,
+        "renewable_energy_pct": 34.9
     },
     "795": {
         "name": "Turkmenistan",
@@ -27957,7 +28199,7 @@ const COUNTRIES = {
                 "rank": 92
             },
             "healthcare": {
-                "size": 1.8,
+                "size": 1.9,
                 "growth": 6.1,
                 "potential": 81,
                 "oppo": [
@@ -27970,7 +28212,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 98
+                "rank": 103
             },
             "energy": {
                 "size": 1.9,
@@ -28085,7 +28327,7 @@ const COUNTRIES = {
                 "rank": 81
             },
             "education": {
-                "size": 1,
+                "size": 1.1,
                 "growth": 5.5,
                 "potential": 79,
                 "oppo": [
@@ -28098,11 +28340,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 144
+                "rank": 94
             }
         },
         "gdp_growth_pct": 6.3,
-        "trade_pct_gdp": 28.7
+        "unemployment_pct": 4.0,
+        "renewable_energy_pct": 0.1
     },
     "780": {
         "name": "Trinidad and Tobago",
@@ -28146,7 +28389,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 114
+                "rank": 116
             },
             "finance": {
                 "size": 1.8,
@@ -28165,9 +28408,9 @@ const COUNTRIES = {
                 "rank": 115
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.5,
                 "growth": 4.6,
-                "potential": 81,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -28178,7 +28421,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 147
+                "rank": 111
             },
             "energy": {
                 "size": 1,
@@ -28310,7 +28553,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 2.5,
-        "internet_users_pct": 82.2
+        "inflation_pct": 0.5,
+        "unemployment_pct": 3.3,
+        "internet_users_pct": 82.2,
+        "renewable_energy_pct": 0.5
     },
     "788": {
         "name": "Tunisia",
@@ -28373,9 +28619,9 @@ const COUNTRIES = {
                 "rank": 94
             },
             "healthcare": {
-                "size": 2.1,
+                "size": 3.3,
                 "growth": 4.7,
-                "potential": 72,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28386,7 +28632,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 91
+                "rank": 79
             },
             "energy": {
                 "size": 2.1,
@@ -28501,9 +28747,9 @@ const COUNTRIES = {
                 "rank": 144
             },
             "education": {
-                "size": 1,
+                "size": 2.1,
                 "growth": 4.1,
-                "potential": 70,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28514,12 +28760,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 146
+                "rank": 77
             }
         },
         "gdp_growth_pct": 1.6,
-        "trade_pct_gdp": 106.3,
-        "internet_users_pct": 76.5
+        "inflation_pct": 7.2,
+        "unemployment_pct": 15.3,
+        "internet_users_pct": 76.5,
+        "renewable_energy_pct": 11.6
     },
     "792": {
         "name": "터키",
@@ -28563,7 +28811,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 16
+                "rank": 17
             },
             "finance": {
                 "size": 114.2,
@@ -28582,7 +28830,7 @@ const COUNTRIES = {
                 "rank": 16
             },
             "healthcare": {
-                "size": 54.4,
+                "size": 46.5,
                 "growth": 4.9,
                 "potential": 83,
                 "oppo": [
@@ -28595,7 +28843,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 17
+                "rank": 24
             },
             "energy": {
                 "size": 59.8,
@@ -28710,7 +28958,7 @@ const COUNTRIES = {
                 "rank": 15
             },
             "education": {
-                "size": 27.2,
+                "size": 25.2,
                 "growth": 4.3,
                 "potential": 81,
                 "oppo": [
@@ -28723,12 +28971,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 17
+                "rank": 21
             }
         },
         "gdp_growth_pct": 3.3,
-        "trade_pct_gdp": 54.6,
-        "internet_users_pct": 87.3
+        "inflation_pct": 58.5,
+        "unemployment_pct": 8.8,
+        "internet_users_pct": 87.3,
+        "renewable_energy_pct": 12
     },
     "834": {
         "name": "탄자니아",
@@ -28772,7 +29022,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 83
+                "rank": 85
             },
             "finance": {
                 "size": 5.5,
@@ -28791,9 +29041,9 @@ const COUNTRIES = {
                 "rank": 84
             },
             "healthcare": {
-                "size": 3.2,
+                "size": 1.9,
                 "growth": 6.3,
-                "potential": 76,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28804,7 +29054,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 81
+                "rank": 104
             },
             "energy": {
                 "size": 3.2,
@@ -28919,7 +29169,7 @@ const COUNTRIES = {
                 "rank": 49
             },
             "education": {
-                "size": 1.6,
+                "size": 1.5,
                 "growth": 5.7,
                 "potential": 74,
                 "oppo": [
@@ -28932,12 +29182,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 80
+                "rank": 84
             }
         },
         "gdp_growth_pct": 5.5,
-        "trade_pct_gdp": 41.3,
-        "internet_users_pct": 31.2
+        "inflation_pct": 3.1,
+        "unemployment_pct": 1.6,
+        "internet_users_pct": 31.2,
+        "renewable_energy_pct": 78.3
     },
     "800": {
         "name": "Uganda",
@@ -29000,7 +29252,7 @@ const COUNTRIES = {
                 "rank": 89
             },
             "healthcare": {
-                "size": 2.2,
+                "size": 1.8,
                 "growth": 6.5,
                 "potential": 64,
                 "oppo": [
@@ -29013,7 +29265,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 89
+                "rank": 105
             },
             "energy": {
                 "size": 2.2,
@@ -29128,7 +29380,7 @@ const COUNTRIES = {
                 "rank": 145
             },
             "education": {
-                "size": 1.1,
+                "size": 1,
                 "growth": 5.9,
                 "potential": 62,
                 "oppo": [
@@ -29141,12 +29393,14 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 92
+                "rank": 146
             }
         },
         "gdp_growth_pct": 6.1,
-        "trade_pct_gdp": 42.7,
-        "internet_users_pct": 8.9
+        "inflation_pct": 3.3,
+        "unemployment_pct": 2.7,
+        "internet_users_pct": 8.9,
+        "renewable_energy_pct": 90.9
     },
     "804": {
         "name": "우크라이나",
@@ -29209,9 +29463,9 @@ const COUNTRIES = {
                 "rank": 55
             },
             "healthcare": {
-                "size": 7.6,
+                "size": 12.5,
                 "growth": 4.9,
-                "potential": 80,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29222,7 +29476,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 56
+                "rank": 48
             },
             "energy": {
                 "size": 8.4,
@@ -29337,9 +29591,9 @@ const COUNTRIES = {
                 "rank": 76
             },
             "education": {
-                "size": 3.8,
+                "size": 5.9,
                 "growth": 4.3,
-                "potential": 78,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29350,12 +29604,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 58
+                "rank": 51
             }
         },
         "gdp_growth_pct": 3.2,
-        "trade_pct_gdp": 79.7,
-        "internet_users_pct": 82.5
+        "inflation_pct": 6.5,
+        "unemployment_pct": 9.8,
+        "internet_users_pct": 82.5,
+        "renewable_energy_pct": 8.9
     },
     "858": {
         "name": "Uruguay",
@@ -29399,7 +29655,7 @@ const COUNTRIES = {
                     "환경 규제 강화",
                     "공급망 리스크"
                 ],
-                "rank": 81
+                "rank": 82
             },
             "finance": {
                 "size": 5.8,
@@ -29418,9 +29674,9 @@ const COUNTRIES = {
                 "rank": 83
             },
             "healthcare": {
-                "size": 3.3,
+                "size": 5.9,
                 "growth": 4.9,
-                "potential": 83,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -29431,7 +29687,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 80
+                "rank": 64
             },
             "energy": {
                 "size": 3.3,
@@ -29546,9 +29802,9 @@ const COUNTRIES = {
                 "rank": 82
             },
             "education": {
-                "size": 1.6,
+                "size": 2.4,
                 "growth": 4.3,
-                "potential": 81,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -29559,12 +29815,14 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 81
+                "rank": 69
             }
         },
         "gdp_growth_pct": 3.3,
-        "trade_pct_gdp": 51.5,
-        "internet_users_pct": 92.0
+        "inflation_pct": 4.8,
+        "unemployment_pct": 8.2,
+        "internet_users_pct": 92.0,
+        "renewable_energy_pct": 57.8
     },
     "840": {
         "name": "미국",
@@ -29627,9 +29885,9 @@ const COUNTRIES = {
                 "rank": 1
             },
             "healthcare": {
-                "size": 1875.1,
+                "size": 6260.5,
                 "growth": 4.7,
-                "potential": 91,
+                "potential": 93,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -29755,7 +30013,7 @@ const COUNTRIES = {
                 "rank": 2
             },
             "education": {
-                "size": 586.0,
+                "size": 952.8,
                 "growth": 4.1,
                 "potential": 89,
                 "oppo": [
@@ -29772,8 +30030,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 2.8,
-        "trade_pct_gdp": 25.0,
-        "internet_users_pct": 94.7
+        "inflation_pct": 2.9,
+        "unemployment_pct": 4.0,
+        "internet_users_pct": 94.7,
+        "renewable_energy_pct": 10.9
     },
     "860": {
         "name": "우즈베키스탄",
@@ -29817,7 +30077,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 62
+                "rank": 61
             },
             "finance": {
                 "size": 10.2,
@@ -29836,7 +30096,7 @@ const COUNTRIES = {
                 "rank": 61
             },
             "healthcare": {
-                "size": 4.9,
+                "size": 6.5,
                 "growth": 6.8,
                 "potential": 78,
                 "oppo": [
@@ -29849,7 +30109,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 63
+                "rank": 61
             },
             "energy": {
                 "size": 5.3,
@@ -29964,7 +30224,7 @@ const COUNTRIES = {
                 "rank": 146
             },
             "education": {
-                "size": 2.4,
+                "size": 4.0,
                 "growth": 6.2,
                 "potential": 76,
                 "oppo": [
@@ -29977,12 +30237,14 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 69
+                "rank": 59
             }
         },
         "gdp_growth_pct": 6.7,
-        "trade_pct_gdp": 57.5,
-        "internet_users_pct": 89.5
+        "inflation_pct": 9.6,
+        "unemployment_pct": 4.4,
+        "internet_users_pct": 89.5,
+        "renewable_energy_pct": 1
     },
     "862": {
         "name": "Venezuela, RB",
@@ -30026,7 +30288,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 66
+                "rank": 65
             },
             "finance": {
                 "size": 8.4,
@@ -30045,9 +30307,9 @@ const COUNTRIES = {
                 "rank": 66
             },
             "healthcare": {
-                "size": 4.8,
+                "size": 3.6,
                 "growth": 6.3,
-                "potential": 77,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30058,7 +30320,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 65
+                "rank": 77
             },
             "energy": {
                 "size": 4.8,
@@ -30190,8 +30452,9 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 5.5,
-        "trade_pct_gdp": 26.2,
-        "internet_users_pct": 76.7
+        "unemployment_pct": 5.3,
+        "internet_users_pct": 76.7,
+        "renewable_energy_pct": 33.7
     },
     "704": {
         "name": "베트남",
@@ -30235,7 +30498,7 @@ const COUNTRIES = {
                     "기술 전환 비용",
                     "노동 규제"
                 ],
-                "rank": 26
+                "rank": 24
             },
             "finance": {
                 "size": 33.3,
@@ -30254,7 +30517,7 @@ const COUNTRIES = {
                 "rank": 34
             },
             "healthcare": {
-                "size": 19.1,
+                "size": 17.4,
                 "growth": 6.4,
                 "potential": 85,
                 "oppo": [
@@ -30267,7 +30530,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 32
+                "rank": 43
             },
             "energy": {
                 "size": 19.1,
@@ -30382,9 +30645,9 @@ const COUNTRIES = {
                 "rank": 45
             },
             "education": {
-                "size": 9.5,
+                "size": 8.3,
                 "growth": 5.8,
-                "potential": 83,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30395,12 +30658,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 38
+                "rank": 41
             }
         },
         "gdp_growth_pct": 7.0,
-        "trade_pct_gdp": 173.9,
-        "internet_users_pct": 84.2
+        "inflation_pct": 3.6,
+        "unemployment_pct": 1.6,
+        "internet_users_pct": 84.2,
+        "renewable_energy_pct": 24.2
     },
     "887": {
         "name": "Yemen, Rep.",
@@ -30444,7 +30709,7 @@ const COUNTRIES = {
                     "운송 인프라 미비",
                     "자본 부족"
                 ],
-                "rank": 125
+                "rank": 127
             },
             "finance": {
                 "size": 1.5,
@@ -30463,7 +30728,7 @@ const COUNTRIES = {
                 "rank": 128
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.7,
                 "growth": 4.4,
                 "potential": 59,
                 "oppo": [
@@ -30476,7 +30741,7 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 148
+                "rank": 107
             },
             "energy": {
                 "size": 1,
@@ -30608,8 +30873,9 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 0.8,
-        "trade_pct_gdp": 56.1,
-        "internet_users_pct": 17.5
+        "unemployment_pct": 17.0,
+        "internet_users_pct": 17.5,
+        "renewable_energy_pct": 3.7
     },
     "710": {
         "name": "남아프리카",
@@ -30672,9 +30938,9 @@ const COUNTRIES = {
                 "rank": 41
             },
             "healthcare": {
-                "size": 16.0,
+                "size": 28.6,
                 "growth": 3.8,
-                "potential": 79,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30685,7 +30951,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 39
+                "rank": 30
             },
             "energy": {
                 "size": 16.0,
@@ -30800,9 +31066,9 @@ const COUNTRIES = {
                 "rank": 48
             },
             "education": {
-                "size": 8.0,
+                "size": 14.5,
                 "growth": 3.2,
-                "potential": 77,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30813,12 +31079,14 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 45
+                "rank": 29
             }
         },
         "gdp_growth_pct": 0.5,
-        "trade_pct_gdp": 61.6,
-        "internet_users_pct": 78.4
+        "inflation_pct": 4.4,
+        "unemployment_pct": 32.3,
+        "internet_users_pct": 78.4,
+        "renewable_energy_pct": 9.7
     },
     "894": {
         "name": "Zambia",
@@ -30862,7 +31130,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 117
+                "rank": 119
             },
             "finance": {
                 "size": 1.8,
@@ -30881,7 +31149,7 @@ const COUNTRIES = {
                 "rank": 116
             },
             "healthcare": {
-                "size": 1,
+                "size": 1.2,
                 "growth": 5.6,
                 "potential": 73,
                 "oppo": [
@@ -30894,7 +31162,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 149
+                "rank": 117
             },
             "energy": {
                 "size": 1,
@@ -31026,8 +31294,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 3.8,
-        "trade_pct_gdp": 62.5,
-        "internet_users_pct": 17.1
+        "inflation_pct": 15.0,
+        "unemployment_pct": 5.9,
+        "internet_users_pct": 17.1,
+        "renewable_energy_pct": 83
     },
     "716": {
         "name": "Zimbabwe",
@@ -31071,7 +31341,7 @@ const COUNTRIES = {
                     "기술력 한계",
                     "물류 비용"
                 ],
-                "rank": 102
+                "rank": 103
             },
             "finance": {
                 "size": 2.9,
@@ -31090,7 +31360,7 @@ const COUNTRIES = {
                 "rank": 103
             },
             "healthcare": {
-                "size": 1.7,
+                "size": 1,
                 "growth": 4.8,
                 "potential": 72,
                 "oppo": [
@@ -31103,7 +31373,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 101
+                "rank": 149
             },
             "energy": {
                 "size": 1.7,
@@ -31235,8 +31505,10 @@ const COUNTRIES = {
             }
         },
         "gdp_growth_pct": 1.7,
-        "trade_pct_gdp": 41.5,
-        "internet_users_pct": 41.6
+        "inflation_pct": 104.7,
+        "unemployment_pct": 9.4,
+        "internet_users_pct": 41.6,
+        "renewable_energy_pct": 82.4
     }
 };
 
@@ -31411,7 +31683,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/KRW",
-        "value": "1,335",
+        "value": "1,336",
         "dir": "neutral"
     },
     {
@@ -31421,12 +31693,12 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/INR",
-        "value": "92.98",
+        "value": "92.94",
         "dir": "neutral"
     },
     {
         "label": "USD/BRL",
-        "value": "5.58",
+        "value": "5.59",
         "dir": "neutral"
     },
     {
@@ -31446,7 +31718,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/VND",
-        "value": "25,840",
+        "value": "25,831",
         "dir": "neutral"
     },
     {
