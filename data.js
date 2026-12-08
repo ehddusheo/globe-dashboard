@@ -1,5 +1,5 @@
 // === GLOBAL INDUSTRY INTELLIGENCE DATABASE ===
-// Auto-generated: 2026-12-07 02:19:49
+// Auto-generated: 2026-12-08 07:00:53
 // Sources: World Bank, IMF, Yahoo Finance, ExchangeRate API
 // Countries: 149 | Industries: 12
 
@@ -31809,7 +31809,7 @@ const TRADE_ROUTES = [
 const TICKER_DATA = [
     {
         "label": "EUR/USD",
-        "value": "1.08",
+        "value": "1.09",
         "dir": "neutral"
     },
     {
@@ -31819,32 +31819,32 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/JPY",
-        "value": "161",
+        "value": "160",
         "dir": "neutral"
     },
     {
         "label": "USD/KRW",
-        "value": "1,318",
+        "value": "1,313",
         "dir": "neutral"
     },
     {
         "label": "USD/CNY",
-        "value": "6.67",
+        "value": "6.68",
         "dir": "neutral"
     },
     {
         "label": "USD/INR",
-        "value": "93.16",
+        "value": "92.82",
         "dir": "neutral"
     },
     {
         "label": "USD/BRL",
-        "value": "5.70",
+        "value": "5.69",
         "dir": "neutral"
     },
     {
         "label": "USD/SGD",
-        "value": "1.30",
+        "value": "1.29",
         "dir": "neutral"
     },
     {
@@ -31859,7 +31859,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/VND",
-        "value": "26,063",
+        "value": "26,003",
         "dir": "neutral"
     },
     {
