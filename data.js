@@ -1,5 +1,5 @@
 // === GLOBAL INDUSTRY INTELLIGENCE DATABASE ===
-// Auto-generated: 2026-12-08 07:00:53
+// Auto-generated: 2026-12-09 05:24:15
 // Sources: World Bank, IMF, Yahoo Finance, ExchangeRate API
 // Countries: 149 | Industries: 12
 
@@ -87,7 +87,7 @@ const COUNTRIES = {
         "lat": 34.5228,
         "lng": 69.1761,
         "gdp": 17.8,
-        "pop": 42.6,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Low income",
         "industries": {
@@ -299,7 +299,7 @@ const COUNTRIES = {
         "lat": -8.81155,
         "lng": 13.242,
         "gdp": 103.1,
-        "pop": 37.9,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -511,7 +511,7 @@ const COUNTRIES = {
         "lat": 41.3317,
         "lng": 19.8172,
         "gdp": 27.0,
-        "pop": 2.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -723,7 +723,7 @@ const COUNTRIES = {
         "lat": 24.4764,
         "lng": 54.3705,
         "gdp": 552.3,
-        "pop": 11.0,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -935,7 +935,7 @@ const COUNTRIES = {
         "lat": -34.6118,
         "lng": -58.4173,
         "gdp": 638.4,
-        "pop": 45.7,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -1147,7 +1147,7 @@ const COUNTRIES = {
         "lat": 40.1596,
         "lng": 44.509,
         "gdp": 26.0,
-        "pop": 3.0,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -1359,7 +1359,7 @@ const COUNTRIES = {
         "lat": -35.282,
         "lng": 149.129,
         "gdp": 1757.0,
-        "pop": 27.2,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -1571,7 +1571,7 @@ const COUNTRIES = {
         "lat": 48.2201,
         "lng": 16.3798,
         "gdp": 534.8,
-        "pop": 9.2,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -1783,7 +1783,7 @@ const COUNTRIES = {
         "lat": 40.3834,
         "lng": 49.8932,
         "gdp": 74.4,
-        "pop": 10.2,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -1995,7 +1995,7 @@ const COUNTRIES = {
         "lat": 50.8371,
         "lng": 4.36761,
         "gdp": 671.0,
-        "pop": 11.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -2207,7 +2207,7 @@ const COUNTRIES = {
         "lat": 6.4779,
         "lng": 2.6323,
         "gdp": 21.5,
-        "pop": 14.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -2419,7 +2419,7 @@ const COUNTRIES = {
         "lat": 12.3605,
         "lng": -1.53395,
         "gdp": 23.1,
-        "pop": 23.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -2631,7 +2631,7 @@ const COUNTRIES = {
         "lat": 23.7055,
         "lng": 90.4113,
         "gdp": 450.1,
-        "pop": 173.6,
+        "pop": 0,
         "region": "South Asia",
         "income": "Lower middle income",
         "industries": {
@@ -2843,7 +2843,7 @@ const COUNTRIES = {
         "lat": 42.7105,
         "lng": 23.3238,
         "gdp": 113.3,
-        "pop": 6.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -3055,7 +3055,7 @@ const COUNTRIES = {
         "lat": 26.1921,
         "lng": 50.5354,
         "gdp": 47.2,
-        "pop": 1.6,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -3267,7 +3267,7 @@ const COUNTRIES = {
         "lat": 43.8607,
         "lng": 18.4214,
         "gdp": 29.7,
-        "pop": 3.2,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -3479,7 +3479,7 @@ const COUNTRIES = {
         "lat": 53.9678,
         "lng": 27.5766,
         "gdp": 78.6,
-        "pop": 9.1,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -3691,7 +3691,7 @@ const COUNTRIES = {
         "lat": -13.9908,
         "lng": -66.1936,
         "gdp": 54.9,
-        "pop": 12.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Lower middle income",
         "industries": {
@@ -3903,7 +3903,7 @@ const COUNTRIES = {
         "lat": -15.7801,
         "lng": -47.9292,
         "gdp": 2185.8,
-        "pop": 212.0,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -4115,7 +4115,7 @@ const COUNTRIES = {
         "lat": 4.94199,
         "lng": 114.946,
         "gdp": 15.3,
-        "pop": 0.5,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -4327,7 +4327,7 @@ const COUNTRIES = {
         "lat": -24.6544,
         "lng": 25.9201,
         "gdp": 19.3,
-        "pop": 2.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Upper middle income",
         "industries": {
@@ -4539,7 +4539,7 @@ const COUNTRIES = {
         "lat": 45.4215,
         "lng": -75.6919,
         "gdp": 2270.1,
-        "pop": 41.3,
+        "pop": 0,
         "region": "North America",
         "income": "High income",
         "industries": {
@@ -4751,7 +4751,7 @@ const COUNTRIES = {
         "lat": 46.948,
         "lng": 7.44821,
         "gdp": 969.9,
-        "pop": 9.0,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -4963,7 +4963,7 @@ const COUNTRIES = {
         "lat": -33.475,
         "lng": -70.6475,
         "gdp": 329.3,
-        "pop": 19.8,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -5175,7 +5175,7 @@ const COUNTRIES = {
         "lat": 40.0495,
         "lng": 116.286,
         "gdp": 18729.7,
-        "pop": 1409.0,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -5387,7 +5387,7 @@ const COUNTRIES = {
         "lat": 5.332,
         "lng": -4.0305,
         "gdp": 87.1,
-        "pop": 31.9,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -5599,7 +5599,7 @@ const COUNTRIES = {
         "lat": 3.8721,
         "lng": 11.5174,
         "gdp": 53.3,
-        "pop": 29.1,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -5811,7 +5811,7 @@ const COUNTRIES = {
         "lat": -4.325,
         "lng": 15.3222,
         "gdp": 75.7,
-        "pop": 109.3,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -6022,7 +6022,7 @@ const COUNTRIES = {
         "lat": -4.2767,
         "lng": 15.2662,
         "gdp": 15.7,
-        "pop": 6.3,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -6234,7 +6234,7 @@ const COUNTRIES = {
         "lat": 4.60987,
         "lng": -74.082,
         "gdp": 420.5,
-        "pop": 52.9,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -6446,7 +6446,7 @@ const COUNTRIES = {
         "lat": 9.63701,
         "lng": -84.0089,
         "gdp": 96.7,
-        "pop": 5.1,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -6658,7 +6658,7 @@ const COUNTRIES = {
         "lat": 23.1333,
         "lng": -82.3667,
         "gdp": 107.4,
-        "pop": 11.0,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -6869,7 +6869,7 @@ const COUNTRIES = {
         "lat": 35.1676,
         "lng": 33.3736,
         "gdp": 37.6,
-        "pop": 1.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -7081,7 +7081,7 @@ const COUNTRIES = {
         "lat": 50.0878,
         "lng": 14.4205,
         "gdp": 347.1,
-        "pop": 10.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -7293,7 +7293,7 @@ const COUNTRIES = {
         "lat": 52.5235,
         "lng": 13.4115,
         "gdp": 4685.6,
-        "pop": 83.5,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -7505,7 +7505,7 @@ const COUNTRIES = {
         "lat": 55.6763,
         "lng": 12.5681,
         "gdp": 424.5,
-        "pop": 6.0,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -7717,7 +7717,7 @@ const COUNTRIES = {
         "lat": 18.479,
         "lng": -69.8908,
         "gdp": 124.3,
-        "pop": 11.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -7929,7 +7929,7 @@ const COUNTRIES = {
         "lat": 36.7397,
         "lng": 3.05097,
         "gdp": 269.3,
-        "pop": 46.8,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Upper middle income",
         "industries": {
@@ -8141,7 +8141,7 @@ const COUNTRIES = {
         "lat": -0.229498,
         "lng": -78.5243,
         "gdp": 123.8,
-        "pop": 18.1,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -8353,7 +8353,7 @@ const COUNTRIES = {
         "lat": 30.0982,
         "lng": 31.2461,
         "gdp": 389.1,
-        "pop": 116.5,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Lower middle income",
         "industries": {
@@ -8565,7 +8565,7 @@ const COUNTRIES = {
         "lat": 40.4167,
         "lng": -3.70327,
         "gdp": 1725.7,
-        "pop": 48.8,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -8777,7 +8777,7 @@ const COUNTRIES = {
         "lat": 59.4392,
         "lng": 24.7586,
         "gdp": 43.1,
-        "pop": 1.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -8989,7 +8989,7 @@ const COUNTRIES = {
         "lat": 9.02274,
         "lng": 38.7468,
         "gdp": 149.7,
-        "pop": 132.1,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -9201,7 +9201,7 @@ const COUNTRIES = {
         "lat": 60.1608,
         "lng": 24.9525,
         "gdp": 298.7,
-        "pop": 5.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -9413,7 +9413,7 @@ const COUNTRIES = {
         "lat": 48.8566,
         "lng": 2.35097,
         "gdp": 3160.4,
-        "pop": 68.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -9625,7 +9625,7 @@ const COUNTRIES = {
         "lat": 0.38832,
         "lng": 9.45162,
         "gdp": 20.9,
-        "pop": 2.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Upper middle income",
         "industries": {
@@ -9837,7 +9837,7 @@ const COUNTRIES = {
         "lat": 51.5002,
         "lng": -0.126236,
         "gdp": 3695.5,
-        "pop": 69.3,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -10049,7 +10049,7 @@ const COUNTRIES = {
         "lat": 41.71,
         "lng": 44.793,
         "gdp": 34.2,
-        "pop": 3.8,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -10261,7 +10261,7 @@ const COUNTRIES = {
         "lat": 5.57045,
         "lng": -0.20795,
         "gdp": 83.3,
-        "pop": 34.4,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -10473,7 +10473,7 @@ const COUNTRIES = {
         "lat": 9.51667,
         "lng": -13.7,
         "gdp": 25.0,
-        "pop": 14.8,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -10685,7 +10685,7 @@ const COUNTRIES = {
         "lat": 3.7523,
         "lng": 8.7741,
         "gdp": 13.3,
-        "pop": 1.9,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Upper middle income",
         "industries": {
@@ -10897,7 +10897,7 @@ const COUNTRIES = {
         "lat": 37.9792,
         "lng": 23.7166,
         "gdp": 256.2,
-        "pop": 10.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -11109,7 +11109,7 @@ const COUNTRIES = {
         "lat": 14.6248,
         "lng": -90.5328,
         "gdp": 113.2,
-        "pop": 18.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -11321,7 +11321,7 @@ const COUNTRIES = {
         "lat": 6.80461,
         "lng": -58.1548,
         "gdp": 24.7,
-        "pop": 0.8,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -11532,7 +11532,7 @@ const COUNTRIES = {
         "lat": 15.1333,
         "lng": -87.4667,
         "gdp": 37.0,
-        "pop": 10.8,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Lower middle income",
         "industries": {
@@ -11744,7 +11744,7 @@ const COUNTRIES = {
         "lat": 45.8069,
         "lng": 15.9614,
         "gdp": 93.0,
-        "pop": 3.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -11956,7 +11956,7 @@ const COUNTRIES = {
         "lat": 18.5392,
         "lng": -72.3288,
         "gdp": 24.3,
-        "pop": 11.8,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Lower middle income",
         "industries": {
@@ -12168,7 +12168,7 @@ const COUNTRIES = {
         "lat": 47.4984,
         "lng": 19.0408,
         "gdp": 222.8,
-        "pop": 9.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -12380,7 +12380,7 @@ const COUNTRIES = {
         "lat": -6.19752,
         "lng": 106.83,
         "gdp": 1396.3,
-        "pop": 283.5,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -12592,7 +12592,7 @@ const COUNTRIES = {
         "lat": 28.6353,
         "lng": 77.225,
         "gdp": 3760.8,
-        "pop": 1450.9,
+        "pop": 0,
         "region": "South Asia",
         "income": "Lower middle income",
         "industries": {
@@ -12804,7 +12804,7 @@ const COUNTRIES = {
         "lat": 53.3441,
         "lng": -6.26749,
         "gdp": 609.2,
-        "pop": 5.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -13016,7 +13016,7 @@ const COUNTRIES = {
         "lat": 35.6878,
         "lng": 51.4447,
         "gdp": 475.3,
-        "pop": 91.6,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Upper middle income",
         "industries": {
@@ -13228,7 +13228,7 @@ const COUNTRIES = {
         "lat": 33.3302,
         "lng": 44.394,
         "gdp": 279.6,
-        "pop": 46.0,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Upper middle income",
         "industries": {
@@ -13440,7 +13440,7 @@ const COUNTRIES = {
         "lat": 64.1353,
         "lng": -21.8952,
         "gdp": 33.2,
-        "pop": 0.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -13652,7 +13652,7 @@ const COUNTRIES = {
         "lat": 31.7717,
         "lng": 35.2035,
         "gdp": 542.3,
-        "pop": 10.0,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -13864,7 +13864,7 @@ const COUNTRIES = {
         "lat": 41.8955,
         "lng": 12.4823,
         "gdp": 2383.4,
-        "pop": 59.0,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -14076,7 +14076,7 @@ const COUNTRIES = {
         "lat": 17.9927,
         "lng": -76.792,
         "gdp": 22.0,
-        "pop": 2.8,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -14287,7 +14287,7 @@ const COUNTRIES = {
         "lat": 31.9497,
         "lng": 35.9263,
         "gdp": 58.6,
-        "pop": 11.6,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Upper middle income",
         "industries": {
@@ -14498,7 +14498,7 @@ const COUNTRIES = {
         "lat": 35.67,
         "lng": 139.77,
         "gdp": 4190.0,
-        "pop": 124.0,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -14710,7 +14710,7 @@ const COUNTRIES = {
         "lat": 51.1879,
         "lng": 71.4382,
         "gdp": 291.5,
-        "pop": 20.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -14922,7 +14922,7 @@ const COUNTRIES = {
         "lat": -1.27975,
         "lng": 36.8126,
         "gdp": 120.4,
-        "pop": 56.4,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -15134,7 +15134,7 @@ const COUNTRIES = {
         "lat": 42.8851,
         "lng": 74.6057,
         "gdp": 18.2,
-        "pop": 7.2,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Lower middle income",
         "industries": {
@@ -15346,7 +15346,7 @@ const COUNTRIES = {
         "lat": 11.5556,
         "lng": 104.874,
         "gdp": 46.4,
-        "pop": 17.6,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Lower middle income",
         "industries": {
@@ -15558,7 +15558,7 @@ const COUNTRIES = {
         "lat": 37.5323,
         "lng": 126.957,
         "gdp": 1875.4,
-        "pop": 51.8,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -15770,7 +15770,7 @@ const COUNTRIES = {
         "lat": 29.3721,
         "lng": 47.9824,
         "gdp": 160.9,
-        "pop": 4.9,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -15982,7 +15982,7 @@ const COUNTRIES = {
         "lat": 18.5826,
         "lng": 102.177,
         "gdp": 16.5,
-        "pop": 7.8,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Lower middle income",
         "industries": {
@@ -16193,7 +16193,7 @@ const COUNTRIES = {
         "lat": 33.8872,
         "lng": 35.5134,
         "gdp": 26.0,
-        "pop": 5.8,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Lower middle income",
         "industries": {
@@ -16405,7 +16405,7 @@ const COUNTRIES = {
         "lat": 32.8578,
         "lng": 13.1072,
         "gdp": 48.5,
-        "pop": 7.4,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Upper middle income",
         "industries": {
@@ -16617,7 +16617,7 @@ const COUNTRIES = {
         "lat": 6.92148,
         "lng": 79.8528,
         "gdp": 99.6,
-        "pop": 21.9,
+        "pop": 0,
         "region": "South Asia",
         "income": "Upper middle income",
         "industries": {
@@ -16829,7 +16829,7 @@ const COUNTRIES = {
         "lat": 54.6896,
         "lng": 25.2799,
         "gdp": 85.5,
-        "pop": 2.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -17041,7 +17041,7 @@ const COUNTRIES = {
         "lat": 49.61,
         "lng": 6.1296,
         "gdp": 93.3,
-        "pop": 0.7,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -17253,7 +17253,7 @@ const COUNTRIES = {
         "lat": 56.9465,
         "lng": 24.1048,
         "gdp": 44.0,
-        "pop": 1.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -17465,7 +17465,7 @@ const COUNTRIES = {
         "lat": 33.9905,
         "lng": -6.8704,
         "gdp": 160.6,
-        "pop": 38.1,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Lower middle income",
         "industries": {
@@ -17677,7 +17677,7 @@ const COUNTRIES = {
         "lat": 47.0167,
         "lng": 28.8497,
         "gdp": 18.2,
-        "pop": 2.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -17889,7 +17889,7 @@ const COUNTRIES = {
         "lat": -20.4667,
         "lng": 45.7167,
         "gdp": 17.6,
-        "pop": 32.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -18101,7 +18101,7 @@ const COUNTRIES = {
         "lat": 19.427,
         "lng": -99.1276,
         "gdp": 1830.5,
-        "pop": 130.9,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -18313,7 +18313,7 @@ const COUNTRIES = {
         "lat": 42.0024,
         "lng": 21.4361,
         "gdp": 17.0,
-        "pop": 1.8,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -18525,7 +18525,7 @@ const COUNTRIES = {
         "lat": 13.5667,
         "lng": -7.50034,
         "gdp": 26.8,
-        "pop": 24.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -18737,7 +18737,7 @@ const COUNTRIES = {
         "lat": 21.914,
         "lng": 95.9562,
         "gdp": 74.1,
-        "pop": 54.5,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Lower middle income",
         "industries": {
@@ -18948,7 +18948,7 @@ const COUNTRIES = {
         "lat": 42.4602,
         "lng": 19.2595,
         "gdp": 8.3,
-        "pop": 0.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -19160,7 +19160,7 @@ const COUNTRIES = {
         "lat": 47.9129,
         "lng": 106.937,
         "gdp": 23.8,
-        "pop": 3.5,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -19372,7 +19372,7 @@ const COUNTRIES = {
         "lat": -25.9664,
         "lng": 32.5713,
         "gdp": 22.8,
-        "pop": 34.6,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -19584,7 +19584,7 @@ const COUNTRIES = {
         "lat": 18.2367,
         "lng": -15.9824,
         "gdp": 10.9,
-        "pop": 5.2,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -19796,7 +19796,7 @@ const COUNTRIES = {
         "lat": -20.1605,
         "lng": 57.4977,
         "gdp": 14.9,
-        "pop": 1.2,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Upper middle income",
         "industries": {
@@ -20008,7 +20008,7 @@ const COUNTRIES = {
         "lat": -13.9899,
         "lng": 33.7703,
         "gdp": 11.3,
-        "pop": 21.7,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -20220,7 +20220,7 @@ const COUNTRIES = {
         "lat": 3.12433,
         "lng": 101.684,
         "gdp": 422.2,
-        "pop": 35.6,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -20432,7 +20432,7 @@ const COUNTRIES = {
         "lat": -22.5648,
         "lng": 17.0931,
         "gdp": 13.6,
-        "pop": 3.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -20644,7 +20644,7 @@ const COUNTRIES = {
         "lat": 13.514,
         "lng": 2.1073,
         "gdp": 19.7,
-        "pop": 27.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -20856,7 +20856,7 @@ const COUNTRIES = {
         "lat": 9.05804,
         "lng": 7.48906,
         "gdp": 252.3,
-        "pop": 232.7,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -21067,7 +21067,7 @@ const COUNTRIES = {
         "lat": 12.1475,
         "lng": -86.2734,
         "gdp": 19.7,
-        "pop": 6.9,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Lower middle income",
         "industries": {
@@ -21279,7 +21279,7 @@ const COUNTRIES = {
         "lat": 52.3738,
         "lng": 4.89095,
         "gdp": 1213.9,
-        "pop": 18.0,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -21491,7 +21491,7 @@ const COUNTRIES = {
         "lat": 59.9138,
         "lng": 10.7387,
         "gdp": 500.9,
-        "pop": 5.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -21703,7 +21703,7 @@ const COUNTRIES = {
         "lat": 27.6939,
         "lng": 85.3157,
         "gdp": 43.3,
-        "pop": 29.7,
+        "pop": 0,
         "region": "South Asia",
         "income": "Lower middle income",
         "industries": {
@@ -21915,7 +21915,7 @@ const COUNTRIES = {
         "lat": -41.2865,
         "lng": 174.776,
         "gdp": 261.5,
-        "pop": 5.3,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -22127,7 +22127,7 @@ const COUNTRIES = {
         "lat": 23.6105,
         "lng": 58.5874,
         "gdp": 107.1,
-        "pop": 5.3,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -22339,7 +22339,7 @@ const COUNTRIES = {
         "lat": 30.5167,
         "lng": 72.8,
         "gdp": 371.7,
-        "pop": 251.3,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Lower middle income",
         "industries": {
@@ -22551,7 +22551,7 @@ const COUNTRIES = {
         "lat": 8.99427,
         "lng": -79.5188,
         "gdp": 86.5,
-        "pop": 4.5,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -22763,7 +22763,7 @@ const COUNTRIES = {
         "lat": -12.0931,
         "lng": -77.0465,
         "gdp": 291.8,
-        "pop": 34.2,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -22975,7 +22975,7 @@ const COUNTRIES = {
         "lat": 14.5515,
         "lng": 121.035,
         "gdp": 461.7,
-        "pop": 115.8,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -23187,7 +23187,7 @@ const COUNTRIES = {
         "lat": -9.47357,
         "lng": 147.194,
         "gdp": 30.8,
-        "pop": 10.6,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Lower middle income",
         "industries": {
@@ -23398,7 +23398,7 @@ const COUNTRIES = {
         "lat": 52.26,
         "lng": 21.02,
         "gdp": 917.8,
-        "pop": 36.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -23610,7 +23610,7 @@ const COUNTRIES = {
         "lat": 38.7072,
         "lng": -9.13552,
         "gdp": 313.7,
-        "pop": 10.7,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -23822,7 +23822,7 @@ const COUNTRIES = {
         "lat": -25.3005,
         "lng": -57.6362,
         "gdp": 44.7,
-        "pop": 6.9,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -24034,7 +24034,7 @@ const COUNTRIES = {
         "lat": 25.2948,
         "lng": 51.5082,
         "gdp": 216.3,
-        "pop": 2.9,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -24246,7 +24246,7 @@ const COUNTRIES = {
         "lat": 44.4479,
         "lng": 26.0979,
         "gdp": 382.6,
-        "pop": 19.1,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -24458,7 +24458,7 @@ const COUNTRIES = {
         "lat": 55.7558,
         "lng": 37.6176,
         "gdp": 2186.5,
-        "pop": 143.7,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -24670,7 +24670,7 @@ const COUNTRIES = {
         "lat": -1.95325,
         "lng": 30.0587,
         "gdp": 15.1,
-        "pop": 14.3,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -24882,7 +24882,7 @@ const COUNTRIES = {
         "lat": 24.6748,
         "lng": 46.6977,
         "gdp": 1254.1,
-        "pop": 35.3,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "High income",
         "industries": {
@@ -25094,7 +25094,7 @@ const COUNTRIES = {
         "lat": 15.5932,
         "lng": 32.5363,
         "gdp": 49.7,
-        "pop": 50.4,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -25305,7 +25305,7 @@ const COUNTRIES = {
         "lat": 14.7247,
         "lng": -17.4734,
         "gdp": 32.2,
-        "pop": 18.5,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -25517,7 +25517,7 @@ const COUNTRIES = {
         "lat": 1.28941,
         "lng": 103.85,
         "gdp": 572.9,
-        "pop": 6.0,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "High income",
         "industries": {
@@ -25729,7 +25729,7 @@ const COUNTRIES = {
         "lat": 8.4821,
         "lng": -13.2134,
         "gdp": 7.0,
-        "pop": 8.6,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -25941,7 +25941,7 @@ const COUNTRIES = {
         "lat": 13.7034,
         "lng": -89.2073,
         "gdp": 34.9,
-        "pop": 6.3,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Upper middle income",
         "industries": {
@@ -26153,7 +26153,7 @@ const COUNTRIES = {
         "lat": 2.07515,
         "lng": 45.3254,
         "gdp": 12.0,
-        "pop": 19.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -26364,7 +26364,7 @@ const COUNTRIES = {
         "lat": 44.8024,
         "lng": 20.4656,
         "gdp": 90.1,
-        "pop": 6.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -26576,7 +26576,7 @@ const COUNTRIES = {
         "lat": 48.1484,
         "lng": 17.1073,
         "gdp": 140.9,
-        "pop": 5.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -26788,7 +26788,7 @@ const COUNTRIES = {
         "lat": 46.0546,
         "lng": 14.5044,
         "gdp": 73.0,
-        "pop": 2.1,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -27000,7 +27000,7 @@ const COUNTRIES = {
         "lat": 59.3327,
         "lng": 18.0645,
         "gdp": 604.8,
-        "pop": 10.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "High income",
         "industries": {
@@ -27212,7 +27212,7 @@ const COUNTRIES = {
         "lat": 33.5146,
         "lng": 36.3119,
         "gdp": 23.7,
-        "pop": 24.7,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Low income",
         "industries": {
@@ -27424,7 +27424,7 @@ const COUNTRIES = {
         "lat": 12.1048,
         "lng": 15.0445,
         "gdp": 19.9,
-        "pop": 20.3,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -27636,7 +27636,7 @@ const COUNTRIES = {
         "lat": 6.1228,
         "lng": 1.2255,
         "gdp": 10.6,
-        "pop": 8.4,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -27848,7 +27848,7 @@ const COUNTRIES = {
         "lat": 13.7308,
         "lng": 100.521,
         "gdp": 529.4,
-        "pop": 71.7,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -28060,7 +28060,7 @@ const COUNTRIES = {
         "lat": 38.5878,
         "lng": 68.7864,
         "gdp": 14.4,
-        "pop": 10.6,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Lower middle income",
         "industries": {
@@ -28272,7 +28272,7 @@ const COUNTRIES = {
         "lat": 37.9509,
         "lng": 58.3794,
         "gdp": 44.2,
-        "pop": 7.5,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -28482,7 +28482,7 @@ const COUNTRIES = {
         "lat": 10.6596,
         "lng": -61.4789,
         "gdp": 25.6,
-        "pop": 1.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -28693,7 +28693,7 @@ const COUNTRIES = {
         "lat": 36.7899,
         "lng": 10.21,
         "gdp": 51.4,
-        "pop": 12.3,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Lower middle income",
         "industries": {
@@ -28905,7 +28905,7 @@ const COUNTRIES = {
         "lat": 39.7153,
         "lng": 32.3606,
         "gdp": 1359.1,
-        "pop": 85.5,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -29117,7 +29117,7 @@ const COUNTRIES = {
         "lat": -6.17486,
         "lng": 35.7382,
         "gdp": 79.2,
-        "pop": 68.6,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -29329,7 +29329,7 @@ const COUNTRIES = {
         "lat": 0.314269,
         "lng": 32.5729,
         "gdp": 53.9,
-        "pop": 50.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Low income",
         "industries": {
@@ -29541,7 +29541,7 @@ const COUNTRIES = {
         "lat": 50.4536,
         "lng": 30.5038,
         "gdp": 190.8,
-        "pop": 37.9,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Upper middle income",
         "industries": {
@@ -29753,7 +29753,7 @@ const COUNTRIES = {
         "lat": -34.8941,
         "lng": -56.0675,
         "gdp": 82.3,
-        "pop": 3.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "High income",
         "industries": {
@@ -29965,7 +29965,7 @@ const COUNTRIES = {
         "lat": 38.8895,
         "lng": -77.032,
         "gdp": 29298.0,
-        "pop": 340.0,
+        "pop": 0,
         "region": "North America",
         "income": "High income",
         "industries": {
@@ -30177,7 +30177,7 @@ const COUNTRIES = {
         "lat": 41.3052,
         "lng": 69.269,
         "gdp": 121.4,
-        "pop": 36.4,
+        "pop": 0,
         "region": "Europe & Central Asia",
         "income": "Lower middle income",
         "industries": {
@@ -30389,7 +30389,7 @@ const COUNTRIES = {
         "lat": 9.08165,
         "lng": -69.8371,
         "gdp": 120.6,
-        "pop": 28.4,
+        "pop": 0,
         "region": "Latin America & Caribbean ",
         "income": "Lower middle income",
         "industries": {
@@ -30600,7 +30600,7 @@ const COUNTRIES = {
         "lat": 21.0069,
         "lng": 105.825,
         "gdp": 476.3,
-        "pop": 101.0,
+        "pop": 0,
         "region": "East Asia & Pacific",
         "income": "Upper middle income",
         "industries": {
@@ -30812,7 +30812,7 @@ const COUNTRIES = {
         "lat": 15.352,
         "lng": 44.2075,
         "gdp": 21.6,
-        "pop": 40.6,
+        "pop": 0,
         "region": "Middle East, North Africa, Afghanistan & Pakistan",
         "income": "Low income",
         "industries": {
@@ -31023,7 +31023,7 @@ const COUNTRIES = {
         "lat": -25.746,
         "lng": 28.1871,
         "gdp": 401.1,
-        "pop": 64.0,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Upper middle income",
         "industries": {
@@ -31235,7 +31235,7 @@ const COUNTRIES = {
         "lat": -15.3982,
         "lng": 28.2937,
         "gdp": 25.3,
-        "pop": 21.3,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -31447,7 +31447,7 @@ const COUNTRIES = {
         "lat": -17.8312,
         "lng": 31.0672,
         "gdp": 41.5,
-        "pop": 16.6,
+        "pop": 0,
         "region": "Sub-Saharan Africa ",
         "income": "Lower middle income",
         "industries": {
@@ -31819,12 +31819,12 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/JPY",
-        "value": "160",
+        "value": "161",
         "dir": "neutral"
     },
     {
         "label": "USD/KRW",
-        "value": "1,313",
+        "value": "1,319",
         "dir": "neutral"
     },
     {
@@ -31834,12 +31834,12 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/INR",
-        "value": "92.82",
+        "value": "92.67",
         "dir": "neutral"
     },
     {
         "label": "USD/BRL",
-        "value": "5.69",
+        "value": "5.73",
         "dir": "neutral"
     },
     {
@@ -31859,7 +31859,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/VND",
-        "value": "26,003",
+        "value": "26,006",
         "dir": "neutral"
     },
     {
