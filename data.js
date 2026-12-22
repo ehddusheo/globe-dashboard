@@ -1,5 +1,5 @@
 // === GLOBAL INDUSTRY INTELLIGENCE DATABASE ===
-// Auto-generated: 2026-12-21 00:15:55
+// Auto-generated: 2026-12-22 02:36:32
 // Sources: World Bank, IMF, Yahoo Finance, ExchangeRate API
 // Countries: 150 | Industries: 12
 
@@ -93,8 +93,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.4,
-                "potential": 61,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -109,8 +109,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.5,
-                "growth": 2.7,
-                "potential": 56,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -125,8 +125,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.2,
-                "growth": 3.9,
-                "potential": 58,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -141,8 +141,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.1,
-                "growth": 4.8,
-                "potential": 61,
+                "growth": 5.3,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -157,8 +157,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -173,8 +173,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.1,
-                "growth": 2.4,
-                "potential": 57,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -189,8 +189,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -205,8 +205,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.1,
-                "growth": 4.2,
-                "potential": 59,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -221,8 +221,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.0,
-                "potential": 56,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -237,8 +237,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -253,8 +253,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -265,12 +265,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 83
+                "rank": 94
             },
             "education": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -284,7 +284,6 @@ const COUNTRIES = {
                 "rank": 94
             }
         },
-        "gdp_growth_pct": 1.9,
         "inflation_pct": -6.6,
         "unemployment_pct": 13.7,
         "trade_pct_gdp": 83.8,
@@ -305,8 +304,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.2,
-                "growth": 6.7,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -321,8 +320,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.8,
-                "growth": 4.0,
-                "potential": 72,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -337,8 +336,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.2,
-                "growth": 5.2,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -353,8 +352,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.1,
-                "growth": 6.1,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -369,8 +368,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.1,
-                "growth": 4.9,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -385,8 +384,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 22.2,
-                "growth": 3.7,
-                "potential": 73,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -401,8 +400,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.1,
-                "growth": 4.9,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -417,8 +416,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 6.2,
-                "growth": 5.5,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -433,8 +432,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.1,
-                "growth": 4.3,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -449,8 +448,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.1,
-                "growth": 4.9,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -464,8 +463,8 @@ const COUNTRIES = {
                 "rank": 68
             },
             "tourism": {
-                "size": 1,
-                "growth": 6.1,
+                "size": 2.1,
+                "growth": 5.3,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -477,12 +476,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 84
+                "rank": 72
             },
             "education": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -496,7 +495,6 @@ const COUNTRIES = {
                 "rank": 95
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 28.2,
         "unemployment_pct": 14.0,
         "trade_pct_gdp": 49.8,
@@ -517,8 +515,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.4,
-                "growth": 5.8,
-                "potential": 80,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -533,8 +531,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.1,
-                "growth": 3.1,
-                "potential": 75,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -549,8 +547,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.3,
-                "growth": 4.3,
-                "potential": 78,
+                "growth": 3.9,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -565,8 +563,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.5,
-                "growth": 5.2,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -581,8 +579,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.2,
-                "growth": 4.0,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -597,7 +595,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.1,
-                "growth": 2.8,
+                "growth": 2.4,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -613,8 +611,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.1,
-                "growth": 4.0,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -629,8 +627,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.6,
-                "growth": 4.6,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -645,8 +643,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.1,
-                "growth": 3.4,
-                "potential": 75,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -661,8 +659,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -676,9 +674,9 @@ const COUNTRIES = {
                 "rank": 93
             },
             "tourism": {
-                "size": 1.6,
-                "growth": 5.2,
-                "potential": 79,
+                "size": 1,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -689,12 +687,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 68
+                "rank": 95
             },
             "education": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -708,7 +706,6 @@ const COUNTRIES = {
                 "rank": 96
             }
         },
-        "gdp_growth_pct": 4.0,
         "inflation_pct": 2.2,
         "unemployment_pct": 10.7,
         "trade_pct_gdp": 79.5,
@@ -729,8 +726,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 29.1,
-                "growth": 6.8,
-                "potential": 90,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -745,8 +742,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 54.5,
-                "growth": 4.1,
-                "potential": 85,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -761,8 +758,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 40.7,
-                "growth": 5.3,
-                "potential": 87,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -777,8 +774,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 23.1,
-                "growth": 6.2,
-                "potential": 88,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -793,8 +790,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 23.2,
-                "growth": 5.0,
-                "potential": 86,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -809,8 +806,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.1,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -825,8 +822,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 17.4,
-                "growth": 5.0,
-                "potential": 86,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -841,8 +838,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 34.9,
-                "growth": 5.6,
-                "potential": 88,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -857,8 +854,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 23.2,
-                "growth": 4.4,
-                "potential": 85,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -873,8 +870,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 11.6,
-                "growth": 5.0,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -888,9 +885,9 @@ const COUNTRIES = {
                 "rank": 28
             },
             "tourism": {
-                "size": 24.6,
-                "growth": 6.2,
-                "potential": 89,
+                "size": 11.6,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -901,12 +898,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 10
+                "rank": 28
             },
             "education": {
                 "size": 13.3,
-                "growth": 5.6,
-                "potential": 87,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -920,7 +917,6 @@ const COUNTRIES = {
                 "rank": 31
             }
         },
-        "gdp_growth_pct": 6.6,
         "inflation_pct": 1.7,
         "unemployment_pct": 2.2,
         "trade_pct_gdp": 200.5,
@@ -941,8 +937,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 31.9,
-                "growth": 4.2,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -957,8 +953,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 96.5,
-                "growth": 1.5,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -973,8 +969,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 44.7,
-                "growth": 2.7,
-                "potential": 78,
+                "growth": 3.9,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -989,8 +985,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 52.5,
-                "growth": 3.6,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1005,8 +1001,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 25.6,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1021,8 +1017,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 36.9,
-                "growth": 1.2,
-                "potential": 75,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1037,8 +1033,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 19.2,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1053,8 +1049,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 38.3,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1069,8 +1065,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 25.6,
-                "growth": 1.8,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1085,8 +1081,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 12.8,
-                "growth": 2.4,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1100,9 +1096,9 @@ const COUNTRIES = {
                 "rank": 24
             },
             "tourism": {
-                "size": 3.2,
-                "growth": 3.6,
-                "potential": 77,
+                "size": 12.8,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1113,12 +1109,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 44
+                "rank": 27
             },
             "education": {
                 "size": 16.2,
-                "growth": 3.0,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1132,7 +1128,6 @@ const COUNTRIES = {
                 "rank": 27
             }
         },
-        "gdp_growth_pct": -1.4,
         "inflation_pct": 219.9,
         "unemployment_pct": 7.2,
         "trade_pct_gdp": 27.7,
@@ -1153,8 +1148,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.3,
-                "growth": 6.6,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1169,8 +1164,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.7,
-                "growth": 3.9,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -1185,8 +1180,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.2,
-                "growth": 5.1,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1201,8 +1196,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.9,
-                "growth": 6.0,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1217,8 +1212,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.1,
-                "growth": 4.8,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1233,8 +1228,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.0,
-                "growth": 3.6,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1249,8 +1244,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1265,8 +1260,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.6,
-                "growth": 5.4,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1281,8 +1276,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1297,8 +1292,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1313,8 +1308,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.0,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1325,12 +1320,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 85
+                "rank": 96
             },
             "education": {
                 "size": 1,
-                "growth": 5.4,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1344,7 +1339,6 @@ const COUNTRIES = {
                 "rank": 97
             }
         },
-        "gdp_growth_pct": 5.9,
         "inflation_pct": 0.3,
         "unemployment_pct": 12.4,
         "trade_pct_gdp": 151.1,
@@ -1365,8 +1359,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 131.9,
-                "growth": 4.7,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1381,8 +1375,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 150.4,
-                "growth": 2.0,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -1397,8 +1391,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 123.1,
-                "growth": 3.2,
-                "potential": 85,
+                "growth": 3.9,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1413,8 +1407,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 146.3,
-                "growth": 4.1,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1429,8 +1423,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 70.4,
-                "growth": 2.9,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1445,8 +1439,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 35.5,
-                "growth": 1.7,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1461,8 +1455,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 68.6,
-                "growth": 2.9,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1477,8 +1471,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 105.5,
-                "growth": 3.5,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1493,8 +1487,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 70.4,
-                "growth": 2.3,
-                "potential": 82,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1509,8 +1503,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 42.2,
-                "growth": 2.9,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1524,9 +1518,9 @@ const COUNTRIES = {
                 "rank": 13
             },
             "tourism": {
-                "size": 26.2,
-                "growth": 4.1,
-                "potential": 84,
+                "size": 35.2,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1537,12 +1531,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 9
+                "rank": 16
             },
             "education": {
                 "size": 52.0,
-                "growth": 3.5,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1556,7 +1550,6 @@ const COUNTRIES = {
                 "rank": 12
             }
         },
-        "gdp_growth_pct": 1.3,
         "inflation_pct": 3.2,
         "unemployment_pct": 3.9,
         "trade_pct_gdp": 47.6,
@@ -1577,8 +1570,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 27.1,
-                "growth": 4.2,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1593,8 +1586,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 89.5,
-                "growth": 1.5,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -1609,8 +1602,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 45.5,
-                "growth": 2.7,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1625,8 +1618,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 51.2,
-                "growth": 3.6,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1641,8 +1634,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 23.8,
-                "growth": 2.4,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1657,8 +1650,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.7,
-                "growth": 1.2,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1673,8 +1666,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 21.1,
-                "growth": 2.4,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1689,8 +1682,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 32.5,
-                "growth": 3.0,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1705,8 +1698,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 21.6,
-                "growth": 1.8,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1721,8 +1714,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 10.8,
-                "growth": 2.4,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1736,9 +1729,9 @@ const COUNTRIES = {
                 "rank": 31
             },
             "tourism": {
-                "size": 20.0,
-                "growth": 3.6,
-                "potential": 83,
+                "size": 14.1,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1749,12 +1742,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 13
+                "rank": 25
             },
             "education": {
                 "size": 17.3,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -1768,7 +1761,6 @@ const COUNTRIES = {
                 "rank": 25
             }
         },
-        "gdp_growth_pct": -0.3,
         "inflation_pct": 2.9,
         "unemployment_pct": 5.2,
         "trade_pct_gdp": 107.7,
@@ -1789,8 +1781,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 3.7,
-                "growth": 5.9,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1805,8 +1797,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.5,
-                "growth": 3.2,
-                "potential": 76,
+                "growth": 2.7,
+                "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -1821,8 +1813,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.2,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1837,8 +1829,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.5,
-                "growth": 5.3,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1853,8 +1845,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.3,
-                "growth": 4.1,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1869,8 +1861,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.2,
-                "growth": 2.9,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1885,8 +1877,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.9,
-                "growth": 4.1,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1901,8 +1893,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.5,
-                "growth": 4.7,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1917,8 +1909,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.0,
-                "growth": 3.5,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1933,8 +1925,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.5,
-                "growth": 4.1,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1948,9 +1940,9 @@ const COUNTRIES = {
                 "rank": 84
             },
             "tourism": {
-                "size": 1,
-                "growth": 5.3,
-                "potential": 79,
+                "size": 1.9,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1961,12 +1953,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 86
+                "rank": 77
             },
             "education": {
                 "size": 1.7,
-                "growth": 4.7,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -1980,7 +1972,6 @@ const COUNTRIES = {
                 "rank": 80
             }
         },
-        "gdp_growth_pct": 4.2,
         "inflation_pct": 2.2,
         "unemployment_pct": 5.6,
         "trade_pct_gdp": 82.6,
@@ -2001,8 +1992,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 33.6,
-                "growth": 4.6,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2017,8 +2008,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 84.5,
-                "growth": 1.9,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -2033,8 +2024,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 56.4,
-                "growth": 3.1,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2049,8 +2040,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 58.0,
-                "growth": 4.0,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2065,8 +2056,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 29.5,
-                "growth": 2.8,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2081,8 +2072,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.3,
-                "growth": 1.6,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2097,8 +2088,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 26.2,
-                "growth": 2.8,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2113,8 +2104,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 40.3,
-                "growth": 3.4,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2129,8 +2120,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 26.8,
-                "growth": 2.2,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2145,8 +2136,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 13.4,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2160,9 +2151,9 @@ const COUNTRIES = {
                 "rank": 23
             },
             "tourism": {
-                "size": 9.7,
-                "growth": 4.0,
-                "potential": 83,
+                "size": 17.4,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2173,12 +2164,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 29
+                "rank": 22
             },
             "education": {
                 "size": 25.4,
-                "growth": 3.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -2192,7 +2183,6 @@ const COUNTRIES = {
                 "rank": 21
             }
         },
-        "gdp_growth_pct": 1.1,
         "inflation_pct": 3.1,
         "unemployment_pct": 5.7,
         "trade_pct_gdp": 159.0,
@@ -2213,8 +2203,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.3,
-                "growth": 7.7,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2229,8 +2219,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.3,
-                "growth": 5.0,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -2245,8 +2235,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.8,
-                "growth": 6.2,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2261,8 +2251,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 7.1,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2277,8 +2267,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2293,8 +2283,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.6,
-                "growth": 4.7,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2309,8 +2299,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2325,8 +2315,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.5,
-                "growth": 6.5,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2341,8 +2331,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2357,8 +2347,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2373,8 +2363,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 7.1,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2385,12 +2375,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 87
+                "rank": 97
             },
             "education": {
                 "size": 1,
-                "growth": 6.5,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2404,7 +2394,6 @@ const COUNTRIES = {
                 "rank": 98
             }
         },
-        "gdp_growth_pct": 7.6,
         "inflation_pct": 1.2,
         "unemployment_pct": 1.6,
         "trade_pct_gdp": 55.5,
@@ -2425,8 +2414,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.2,
-                "growth": 6.6,
-                "potential": 63,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2441,8 +2430,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.2,
-                "growth": 3.9,
-                "potential": 59,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -2457,8 +2446,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.6,
-                "growth": 5.1,
-                "potential": 61,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2473,8 +2462,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.4,
-                "growth": 6.0,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2489,8 +2478,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2505,8 +2494,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.8,
-                "growth": 3.6,
-                "potential": 59,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2521,8 +2510,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2537,8 +2526,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.4,
-                "growth": 5.4,
-                "potential": 61,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2553,8 +2542,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 58,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2569,8 +2558,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2585,8 +2574,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.0,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2597,12 +2586,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 88
+                "rank": 98
             },
             "education": {
                 "size": 1,
-                "growth": 5.4,
-                "potential": 61,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -2616,7 +2605,6 @@ const COUNTRIES = {
                 "rank": 99
             }
         },
-        "gdp_growth_pct": 4.8,
         "inflation_pct": 4.2,
         "unemployment_pct": 3.4,
         "trade_pct_gdp": 60.5,
@@ -2637,8 +2625,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 29.3,
-                "growth": 6.4,
-                "potential": 79,
+                "growth": 5.9,
+                "potential": 78,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2653,8 +2641,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 98.5,
-                "growth": 3.7,
-                "potential": 75,
+                "growth": 3.2,
+                "potential": 74,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -2669,8 +2657,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 31.5,
-                "growth": 4.9,
-                "potential": 76,
+                "growth": 4.4,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2685,8 +2673,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 7.8,
-                "growth": 5.8,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2701,8 +2689,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 18.0,
-                "growth": 4.6,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2717,8 +2705,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 90.5,
-                "growth": 3.4,
-                "potential": 75,
+                "growth": 2.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2733,8 +2721,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 13.5,
-                "growth": 4.6,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2749,8 +2737,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 35.1,
-                "growth": 5.2,
-                "potential": 77,
+                "growth": 4.7,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2765,8 +2753,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 18.0,
-                "growth": 4.0,
-                "potential": 74,
+                "growth": 3.5,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2781,8 +2769,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 9.0,
-                "growth": 4.6,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2796,8 +2784,8 @@ const COUNTRIES = {
                 "rank": 36
             },
             "tourism": {
-                "size": 2.3,
-                "growth": 5.8,
+                "size": 9.0,
+                "growth": 5.3,
                 "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -2809,12 +2797,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 54
+                "rank": 37
             },
             "education": {
                 "size": 6.6,
-                "growth": 5.2,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -2828,7 +2816,6 @@ const COUNTRIES = {
                 "rank": 50
             }
         },
-        "gdp_growth_pct": 4.2,
         "inflation_pct": 10.5,
         "unemployment_pct": 3.6,
         "trade_pct_gdp": 26.8,
@@ -2849,7 +2836,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.7,
-                "growth": 5.5,
+                "growth": 5.4,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2865,7 +2852,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 15.0,
-                "growth": 2.8,
+                "growth": 2.7,
                 "potential": 81,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -2881,7 +2868,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 9.6,
-                "growth": 4.0,
+                "growth": 3.9,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2897,7 +2884,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 7.2,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2913,7 +2900,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 5.0,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2929,7 +2916,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.7,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2945,7 +2932,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 4.4,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2961,7 +2948,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 6.8,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2977,7 +2964,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.6,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -2993,7 +2980,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.3,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -3008,8 +2995,8 @@ const COUNTRIES = {
                 "rank": 66
             },
             "tourism": {
-                "size": 2.3,
-                "growth": 4.9,
+                "size": 3.0,
+                "growth": 4.8,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -3021,11 +3008,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 55
+                "rank": 61
             },
             "education": {
                 "size": 3.0,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -3040,7 +3027,6 @@ const COUNTRIES = {
                 "rank": 62
             }
         },
-        "gdp_growth_pct": 3.3,
         "inflation_pct": 2.4,
         "unemployment_pct": 4.2,
         "trade_pct_gdp": 110.2,
@@ -3233,7 +3219,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 89
+                "rank": 99
             },
             "education": {
                 "size": 1,
@@ -3252,7 +3238,6 @@ const COUNTRIES = {
                 "rank": 100
             }
         },
-        "gdp_growth_pct": 2.9,
         "inflation_pct": 0.9,
         "unemployment_pct": 1.1,
         "trade_pct_gdp": 157.5,
@@ -3273,8 +3258,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.5,
-                "growth": 5.5,
-                "potential": 80,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3289,7 +3274,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.1,
-                "growth": 2.8,
+                "growth": 2.7,
                 "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -3305,7 +3290,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.5,
-                "growth": 4.0,
+                "growth": 3.9,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3321,7 +3306,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.1,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3337,7 +3322,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.3,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3353,7 +3338,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.3,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3369,8 +3354,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.2,
-                "growth": 3.7,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3385,7 +3370,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.8,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3401,7 +3386,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.2,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3417,7 +3402,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3433,7 +3418,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3445,12 +3430,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 90
+                "rank": 100
             },
             "education": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3464,7 +3449,6 @@ const COUNTRIES = {
                 "rank": 101
             }
         },
-        "gdp_growth_pct": 3.2,
         "inflation_pct": 1.7,
         "unemployment_pct": 10.7,
         "trade_pct_gdp": 94.9,
@@ -3485,8 +3469,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 3.9,
-                "growth": 5.9,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3501,8 +3485,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 18.1,
-                "growth": 3.2,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -3517,8 +3501,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.6,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3533,8 +3517,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 4.5,
-                "growth": 5.3,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3549,8 +3533,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.5,
-                "growth": 4.1,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3565,8 +3549,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.5,
-                "growth": 2.9,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3581,8 +3565,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.1,
-                "growth": 4.1,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3597,8 +3581,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.7,
-                "growth": 4.7,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3613,8 +3597,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.1,
-                "growth": 3.5,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3629,8 +3613,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.6,
-                "growth": 4.1,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3644,8 +3628,8 @@ const COUNTRIES = {
                 "rank": 82
             },
             "tourism": {
-                "size": 1,
-                "growth": 5.3,
+                "size": 2.0,
+                "growth": 4.8,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3657,12 +3641,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 91
+                "rank": 75
             },
             "education": {
                 "size": 2.3,
-                "growth": 4.7,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3676,7 +3660,6 @@ const COUNTRIES = {
                 "rank": 69
             }
         },
-        "gdp_growth_pct": 4.3,
         "inflation_pct": 5.8,
         "unemployment_pct": 3.5,
         "trade_pct_gdp": 128.2,
@@ -3697,8 +3680,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.7,
-                "growth": 4.7,
-                "potential": 73,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3713,8 +3696,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 7.2,
-                "growth": 2.0,
-                "potential": 69,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -3729,8 +3712,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.8,
-                "growth": 3.2,
-                "potential": 70,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3745,8 +3728,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.0,
-                "growth": 4.1,
-                "potential": 72,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3761,8 +3744,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.2,
-                "growth": 2.9,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3777,8 +3760,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.8,
-                "growth": 1.7,
-                "potential": 67,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3793,8 +3776,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.6,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3809,8 +3792,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.3,
-                "growth": 3.5,
-                "potential": 71,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3825,8 +3808,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.2,
-                "growth": 2.3,
-                "potential": 68,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3841,8 +3824,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3856,9 +3839,9 @@ const COUNTRIES = {
                 "rank": 88
             },
             "tourism": {
-                "size": 1,
-                "growth": 4.1,
-                "potential": 70,
+                "size": 1.1,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3869,12 +3852,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 92
+                "rank": 89
             },
             "education": {
                 "size": 2.2,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -3888,7 +3871,6 @@ const COUNTRIES = {
                 "rank": 71
             }
         },
-        "gdp_growth_pct": -1.1,
         "inflation_pct": 5.1,
         "unemployment_pct": 3.3,
         "trade_pct_gdp": 47.0,
@@ -3909,7 +3891,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 109.3,
-                "growth": 5.6,
+                "growth": 5.4,
                 "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3925,7 +3907,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 264.7,
-                "growth": 2.9,
+                "growth": 2.7,
                 "potential": 81,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -3941,8 +3923,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 153.0,
-                "growth": 4.1,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3957,8 +3939,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 170.2,
-                "growth": 5.0,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -3973,7 +3955,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 87.4,
-                "growth": 3.8,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -3989,7 +3971,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 125.7,
-                "growth": 2.6,
+                "growth": 2.4,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -4005,7 +3987,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 65.6,
-                "growth": 3.8,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -4021,7 +4003,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 131.1,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -4037,7 +4019,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 87.4,
-                "growth": 3.2,
+                "growth": 3.0,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -4053,8 +4035,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 43.7,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4068,9 +4050,9 @@ const COUNTRIES = {
                 "rank": 11
             },
             "tourism": {
-                "size": 10.9,
-                "growth": 5.0,
-                "potential": 81,
+                "size": 43.7,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4081,11 +4063,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 27
+                "rank": 12
             },
             "education": {
                 "size": 74.5,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -4100,7 +4082,6 @@ const COUNTRIES = {
                 "rank": 8
             }
         },
-        "gdp_growth_pct": 3.4,
         "inflation_pct": 4.4,
         "unemployment_pct": 6.8,
         "trade_pct_gdp": 35.6,
@@ -4121,8 +4102,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.1,
-                "growth": 5.8,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4137,7 +4118,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.6,
-                "growth": 3.1,
+                "growth": 2.7,
                 "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -4153,8 +4134,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.1,
-                "growth": 4.3,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4169,7 +4150,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.2,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -4185,8 +4166,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4201,8 +4182,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.8,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4217,8 +4198,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4233,8 +4214,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4249,8 +4230,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.4,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4265,8 +4246,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4281,7 +4262,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.2,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -4293,12 +4274,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 93
+                "rank": 101
             },
             "education": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4312,7 +4293,6 @@ const COUNTRIES = {
                 "rank": 102
             }
         },
-        "gdp_growth_pct": 4.1,
         "inflation_pct": -0.4,
         "unemployment_pct": 5.2,
         "trade_pct_gdp": 132.6,
@@ -4333,8 +4313,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 76,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4349,8 +4329,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.1,
-                "growth": 1.5,
-                "potential": 71,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -4365,8 +4345,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.4,
-                "growth": 2.7,
-                "potential": 74,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4381,8 +4361,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 75,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4397,8 +4377,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4413,8 +4393,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 1.2,
-                "potential": 70,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4429,8 +4409,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4445,8 +4425,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.2,
-                "growth": 3.0,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4461,8 +4441,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 1.8,
-                "potential": 72,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4477,8 +4457,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4493,8 +4473,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 75,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4505,12 +4485,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 94
+                "rank": 102
             },
             "education": {
                 "size": 1,
-                "growth": 3.0,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -4524,7 +4504,6 @@ const COUNTRIES = {
                 "rank": 103
             }
         },
-        "gdp_growth_pct": -2.8,
         "inflation_pct": 2.8,
         "unemployment_pct": 23.8,
         "trade_pct_gdp": 69.4,
@@ -4545,8 +4524,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 204.3,
-                "growth": 5.0,
-                "potential": 89,
+                "growth": 5.4,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4561,8 +4540,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 190.5,
-                "growth": 2.3,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -4577,8 +4556,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 238.4,
-                "growth": 3.5,
-                "potential": 86,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4593,8 +4572,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 328.6,
-                "growth": 4.4,
-                "potential": 88,
+                "growth": 4.8,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4609,8 +4588,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 90.8,
-                "growth": 3.2,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4625,8 +4604,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 43.9,
-                "growth": 2.0,
-                "potential": 81,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4641,8 +4620,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 68.1,
-                "growth": 3.2,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4657,8 +4636,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 190.7,
-                "growth": 3.8,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4673,8 +4652,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 90.8,
-                "growth": 2.6,
-                "potential": 83,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4689,8 +4668,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 45.4,
-                "growth": 3.2,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4705,8 +4684,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 45.4,
-                "growth": 4.4,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4717,12 +4696,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 6
+                "rank": 10
             },
             "education": {
                 "size": 66.0,
-                "growth": 3.8,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4736,7 +4715,6 @@ const COUNTRIES = {
                 "rank": 9
             }
         },
-        "gdp_growth_pct": 2.0,
         "inflation_pct": 2.4,
         "unemployment_pct": 6.4,
         "trade_pct_gdp": 65.1,
@@ -4757,8 +4735,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 48.5,
-                "growth": 4.8,
-                "potential": 87,
+                "growth": 5.4,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4773,8 +4751,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 203.4,
-                "growth": 2.1,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -4789,8 +4767,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 81.5,
-                "growth": 3.3,
-                "potential": 84,
+                "growth": 3.9,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4805,8 +4783,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 90.7,
-                "growth": 4.2,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4821,8 +4799,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 42.7,
-                "growth": 3.0,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4837,8 +4815,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.9,
-                "growth": 1.8,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4853,8 +4831,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 37.8,
-                "growth": 3.0,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4869,8 +4847,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 58.2,
-                "growth": 3.6,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4885,8 +4863,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 38.8,
-                "growth": 2.4,
-                "potential": 82,
+                "growth": 3.0,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4901,8 +4879,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 19.4,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4916,9 +4894,9 @@ const COUNTRIES = {
                 "rank": 20
             },
             "tourism": {
-                "size": 13.0,
-                "growth": 4.2,
-                "potential": 84,
+                "size": 25.2,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4929,12 +4907,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 22
+                "rank": 19
             },
             "education": {
                 "size": 28.7,
-                "growth": 3.6,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -4948,7 +4926,6 @@ const COUNTRIES = {
                 "rank": 18
             }
         },
-        "gdp_growth_pct": 1.4,
         "inflation_pct": 1.1,
         "unemployment_pct": 4.3,
         "trade_pct_gdp": 130.4,
@@ -4969,7 +4946,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 16.5,
-                "growth": 5.3,
+                "growth": 5.4,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -4985,7 +4962,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 30.9,
-                "growth": 2.6,
+                "growth": 2.7,
                 "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -5001,7 +4978,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 23.1,
-                "growth": 3.8,
+                "growth": 3.9,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5017,7 +4994,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 27.7,
-                "growth": 4.7,
+                "growth": 4.8,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5033,8 +5010,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 13.2,
-                "growth": 3.5,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -5049,7 +5026,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 12.6,
-                "growth": 2.3,
+                "growth": 2.4,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5065,7 +5042,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 9.9,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5081,7 +5058,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 19.8,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5097,7 +5074,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 13.2,
-                "growth": 2.9,
+                "growth": 3.0,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5113,8 +5090,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 6.6,
-                "growth": 3.5,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -5128,9 +5105,9 @@ const COUNTRIES = {
                 "rank": 44
             },
             "tourism": {
-                "size": 1.6,
-                "growth": 4.7,
-                "potential": 82,
+                "size": 6.6,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -5141,11 +5118,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 69
+                "rank": 48
             },
             "education": {
                 "size": 10.2,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -5160,7 +5137,6 @@ const COUNTRIES = {
                 "rank": 36
             }
         },
-        "gdp_growth_pct": 2.8,
         "inflation_pct": 4.3,
         "unemployment_pct": 8.7,
         "trade_pct_gdp": 64.0,
@@ -5181,8 +5157,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1404.7,
-                "growth": 6.2,
-                "potential": 90,
+                "growth": 5.4,
+                "potential": 88,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5197,8 +5173,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 7444.4,
-                "growth": 3.5,
-                "potential": 87,
+                "growth": 2.7,
+                "potential": 85,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -5213,8 +5189,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1311.1,
-                "growth": 4.7,
-                "potential": 87,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5229,8 +5205,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 890.6,
-                "growth": 5.6,
-                "potential": 88,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5245,8 +5221,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 749.2,
-                "growth": 4.4,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5261,8 +5237,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1273.2,
-                "growth": 3.2,
-                "potential": 84,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5277,8 +5253,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 730.5,
-                "growth": 4.4,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5293,8 +5269,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1123.8,
-                "growth": 5.0,
-                "potential": 87,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5309,8 +5285,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 749.2,
-                "growth": 3.8,
-                "potential": 84,
+                "growth": 3.0,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5325,8 +5301,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 449.5,
-                "growth": 4.4,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5341,8 +5317,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 374.6,
-                "growth": 5.6,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5353,12 +5329,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 1
+                "rank": 2
             },
             "education": {
                 "size": 451.5,
-                "growth": 5.0,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -5372,7 +5348,6 @@ const COUNTRIES = {
                 "rank": 2
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 0.2,
         "unemployment_pct": 4.6,
         "trade_pct_gdp": 38.0,
@@ -5393,8 +5368,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.4,
-                "growth": 7.1,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5409,8 +5384,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 11.3,
-                "growth": 4.4,
-                "potential": 74,
+                "growth": 3.2,
+                "potential": 72,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -5425,8 +5400,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.1,
-                "growth": 5.6,
-                "potential": 76,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5441,8 +5416,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.4,
-                "growth": 6.5,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5457,8 +5432,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.5,
-                "growth": 5.3,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5473,8 +5448,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 13.8,
-                "growth": 4.1,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5489,8 +5464,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.6,
-                "growth": 5.3,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5505,8 +5480,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.2,
-                "growth": 5.9,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5521,8 +5496,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.5,
-                "growth": 4.7,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5537,8 +5512,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.7,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5552,9 +5527,9 @@ const COUNTRIES = {
                 "rank": 77
             },
             "tourism": {
-                "size": 1,
-                "growth": 6.5,
-                "potential": 75,
+                "size": 1.7,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5565,12 +5540,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 95
+                "rank": 80
             },
             "education": {
                 "size": 1.9,
-                "growth": 5.9,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5584,7 +5559,6 @@ const COUNTRIES = {
                 "rank": 78
             }
         },
-        "gdp_growth_pct": 6.0,
         "inflation_pct": 3.5,
         "unemployment_pct": 2.3,
         "trade_pct_gdp": 51.3,
@@ -5605,7 +5579,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.7,
-                "growth": 6.1,
+                "growth": 5.9,
                 "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5621,7 +5595,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.9,
-                "growth": 3.4,
+                "growth": 3.2,
                 "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
@@ -5637,7 +5611,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.7,
-                "growth": 4.6,
+                "growth": 4.4,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5653,8 +5627,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.9,
-                "growth": 5.5,
-                "potential": 74,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5669,8 +5643,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.1,
-                "growth": 4.3,
-                "potential": 72,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5685,7 +5659,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.8,
-                "growth": 3.1,
+                "growth": 2.9,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5701,7 +5675,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.6,
-                "growth": 4.3,
+                "growth": 4.1,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5717,7 +5691,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.2,
-                "growth": 4.9,
+                "growth": 4.7,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5733,7 +5707,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.1,
-                "growth": 3.7,
+                "growth": 3.5,
                 "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5749,8 +5723,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.1,
-                "growth": 4.3,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5764,8 +5738,8 @@ const COUNTRIES = {
                 "rank": 89
             },
             "tourism": {
-                "size": 1,
-                "growth": 5.5,
+                "size": 1.1,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -5777,12 +5751,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 96
+                "rank": 90
             },
             "education": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -5796,7 +5770,6 @@ const COUNTRIES = {
                 "rank": 104
             }
         },
-        "gdp_growth_pct": 3.5,
         "inflation_pct": 4.5,
         "unemployment_pct": 3.6,
         "trade_pct_gdp": 34.4,
@@ -5817,8 +5790,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 3.8,
-                "growth": 7.1,
-                "potential": 66,
+                "growth": 5.9,
+                "potential": 64,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5833,8 +5806,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.6,
-                "growth": 4.4,
-                "potential": 61,
+                "growth": 3.2,
+                "potential": 59,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -5849,8 +5822,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 5.4,
-                "growth": 5.6,
-                "potential": 63,
+                "growth": 4.4,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5865,8 +5838,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.3,
-                "growth": 6.5,
-                "potential": 64,
+                "growth": 5.3,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5881,8 +5854,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.1,
-                "growth": 5.3,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5897,8 +5870,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 7.8,
-                "growth": 4.1,
-                "potential": 61,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5913,8 +5886,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.3,
-                "growth": 5.3,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -5929,22 +5902,6 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.6,
-                "growth": 5.9,
-                "potential": 64,
-                "oppo": [
-                    "모바일 뱅킹 보급",
-                    "기본 인프라 디지털화",
-                    "기술 교육 확대"
-                ],
-                "risk": [
-                    "기본 인프라 부재",
-                    "자본 극심한 부족",
-                    "교육 시스템 미비"
-                ],
-                "rank": 83
-            },
-            "realestate": {
-                "size": 3.1,
                 "growth": 4.7,
                 "potential": 61,
                 "oppo": [
@@ -5959,7 +5916,39 @@ const COUNTRIES = {
                 ],
                 "rank": 83
             },
+            "realestate": {
+                "size": 3.1,
+                "growth": 3.5,
+                "potential": 58,
+                "oppo": [
+                    "모바일 뱅킹 보급",
+                    "기본 인프라 디지털화",
+                    "기술 교육 확대"
+                ],
+                "risk": [
+                    "기본 인프라 부재",
+                    "자본 극심한 부족",
+                    "교육 시스템 미비"
+                ],
+                "rank": 83
+            },
             "telecom": {
+                "size": 1.5,
+                "growth": 4.1,
+                "potential": 59,
+                "oppo": [
+                    "모바일 뱅킹 보급",
+                    "기본 인프라 디지털화",
+                    "기술 교육 확대"
+                ],
+                "risk": [
+                    "기본 인프라 부재",
+                    "자본 극심한 부족",
+                    "교육 시스템 미비"
+                ],
+                "rank": 85
+            },
+            "tourism": {
                 "size": 1.5,
                 "growth": 5.3,
                 "potential": 61,
@@ -5975,26 +5964,10 @@ const COUNTRIES = {
                 ],
                 "rank": 85
             },
-            "tourism": {
-                "size": 1,
-                "growth": 6.5,
-                "potential": 63,
-                "oppo": [
-                    "모바일 뱅킹 보급",
-                    "기본 인프라 디지털화",
-                    "기술 교육 확대"
-                ],
-                "risk": [
-                    "기본 인프라 부재",
-                    "자본 극심한 부족",
-                    "교육 시스템 미비"
-                ],
-                "rank": 97
-            },
             "education": {
                 "size": 1.2,
-                "growth": 5.9,
-                "potential": 62,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -6008,7 +5981,6 @@ const COUNTRIES = {
                 "rank": 87
             }
         },
-        "gdp_growth_pct": 6.1,
         "unemployment_pct": 4.4,
         "trade_pct_gdp": 93.0,
         "internet_users_pct": 19.7,
@@ -6028,8 +6000,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6044,7 +6016,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.0,
-                "growth": 2.8,
+                "growth": 3.2,
                 "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
@@ -6060,8 +6032,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.1,
-                "growth": 4.0,
-                "potential": 70,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6076,8 +6048,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6092,8 +6064,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6108,7 +6080,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.5,
-                "growth": 2.5,
+                "growth": 2.9,
                 "potential": 68,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -6124,8 +6096,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6140,7 +6112,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 4.3,
+                "growth": 4.7,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -6156,8 +6128,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.1,
-                "potential": 68,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6172,8 +6144,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6188,8 +6160,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -6200,11 +6172,11 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 98
+                "rank": 103
             },
             "education": {
                 "size": 1,
-                "growth": 4.3,
+                "growth": 4.7,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -6219,7 +6191,6 @@ const COUNTRIES = {
                 "rank": 105
             }
         },
-        "gdp_growth_pct": 2.1,
         "inflation_pct": 3.1,
         "unemployment_pct": 19.9,
         "trade_pct_gdp": 93.2,
@@ -6240,8 +6211,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 21.0,
-                "growth": 4.8,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6256,8 +6227,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 43.0,
-                "growth": 2.1,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 78,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -6272,8 +6243,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 29.4,
-                "growth": 3.3,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6288,8 +6259,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 27.4,
-                "growth": 4.2,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6304,8 +6275,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 16.8,
-                "growth": 3.0,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6320,8 +6291,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 39.9,
-                "growth": 1.8,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6336,8 +6307,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 12.6,
-                "growth": 3.0,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6352,8 +6323,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 25.2,
-                "growth": 3.6,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6368,8 +6339,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 16.8,
-                "growth": 2.4,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6384,8 +6355,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 8.4,
-                "growth": 3.0,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6399,9 +6370,9 @@ const COUNTRIES = {
                 "rank": 38
             },
             "tourism": {
-                "size": 2.1,
-                "growth": 4.2,
-                "potential": 77,
+                "size": 8.4,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6412,12 +6383,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 59
+                "rank": 39
             },
             "education": {
                 "size": 13.3,
-                "growth": 3.6,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6431,7 +6402,6 @@ const COUNTRIES = {
                 "rank": 32
             }
         },
-        "gdp_growth_pct": 1.5,
         "inflation_pct": 6.6,
         "unemployment_pct": 9.6,
         "trade_pct_gdp": 36.3,
@@ -6452,8 +6422,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.8,
-                "growth": 5.8,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6468,8 +6438,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 12.7,
-                "growth": 3.1,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 81,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -6484,8 +6454,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.8,
-                "growth": 4.3,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6500,8 +6470,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.3,
-                "growth": 5.2,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6516,8 +6486,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.9,
-                "growth": 4.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6532,8 +6502,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.3,
-                "growth": 2.8,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6548,7 +6518,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.9,
-                "growth": 4.0,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -6564,7 +6534,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.8,
-                "growth": 4.6,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -6580,8 +6550,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.9,
-                "growth": 3.4,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6596,8 +6566,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.9,
-                "growth": 4.0,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6611,9 +6581,9 @@ const COUNTRIES = {
                 "rank": 72
             },
             "tourism": {
-                "size": 1.5,
-                "growth": 5.2,
-                "potential": 83,
+                "size": 1.9,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6624,12 +6594,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 70
+                "rank": 78
             },
             "education": {
                 "size": 3.1,
-                "growth": 4.6,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6643,7 +6613,6 @@ const COUNTRIES = {
                 "rank": 61
             }
         },
-        "gdp_growth_pct": 4.1,
         "inflation_pct": -0.4,
         "unemployment_pct": 6.9,
         "trade_pct_gdp": 69.9,
@@ -6664,8 +6633,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.4,
-                "growth": 4.2,
-                "potential": 79,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6680,8 +6649,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 11.5,
-                "growth": 1.5,
-                "potential": 74,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -6696,8 +6665,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.5,
-                "growth": 2.7,
-                "potential": 76,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6712,8 +6681,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 8.1,
-                "growth": 3.6,
-                "potential": 78,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6728,8 +6697,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.3,
-                "growth": 2.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6744,8 +6713,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.3,
-                "growth": 1.2,
-                "potential": 71,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6760,8 +6729,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.2,
-                "growth": 2.4,
-                "potential": 74,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6776,8 +6745,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 6.4,
-                "growth": 3.0,
-                "potential": 76,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6792,8 +6761,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.3,
-                "growth": 1.8,
-                "potential": 74,
+                "growth": 3.0,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6808,8 +6777,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.1,
-                "growth": 2.4,
-                "potential": 74,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6823,9 +6792,9 @@ const COUNTRIES = {
                 "rank": 69
             },
             "tourism": {
-                "size": 1.2,
-                "growth": 3.6,
-                "potential": 75,
+                "size": 2.1,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6836,12 +6805,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 75
+                "rank": 73
             },
             "education": {
                 "size": 5.4,
-                "growth": 3.0,
-                "potential": 76,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -6855,7 +6824,6 @@ const COUNTRIES = {
                 "rank": 54
             }
         },
-        "gdp_growth_pct": -1.1,
         "unemployment_pct": 1.8,
         "trade_pct_gdp": 124.9,
         "internet_users_pct": 70.5,
@@ -6875,8 +6843,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.0,
-                "growth": 6.8,
-                "potential": 87,
+                "growth": 5.4,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6891,8 +6859,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.0,
-                "growth": 4.1,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 78,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -6907,8 +6875,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.3,
-                "growth": 5.3,
-                "potential": 84,
+                "growth": 3.9,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6923,8 +6891,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.6,
-                "growth": 6.2,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6939,8 +6907,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.7,
-                "growth": 5.0,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6955,8 +6923,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6971,8 +6939,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.5,
-                "growth": 5.0,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -6987,8 +6955,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.4,
-                "growth": 5.6,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7003,8 +6971,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.6,
-                "growth": 4.4,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7019,8 +6987,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7035,8 +7003,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.2,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7047,12 +7015,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 99
+                "rank": 104
             },
             "education": {
                 "size": 1.1,
-                "growth": 5.6,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7066,7 +7034,6 @@ const COUNTRIES = {
                 "rank": 91
             }
         },
-        "gdp_growth_pct": 6.6,
         "inflation_pct": 1.8,
         "unemployment_pct": 4.9,
         "trade_pct_gdp": 194.6,
@@ -7087,8 +7054,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 17.4,
-                "growth": 4.7,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7103,8 +7070,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 75.9,
-                "growth": 2.0,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -7119,8 +7086,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 29.2,
-                "growth": 3.2,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7135,8 +7102,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 23.6,
-                "growth": 4.1,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7151,8 +7118,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 15.3,
-                "growth": 2.9,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7167,8 +7134,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.6,
-                "growth": 1.7,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7183,8 +7150,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 13.5,
-                "growth": 2.9,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7199,8 +7166,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 20.8,
-                "growth": 3.5,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7215,8 +7182,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 13.9,
-                "growth": 2.3,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7231,8 +7198,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 6.9,
-                "growth": 2.9,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7246,9 +7213,9 @@ const COUNTRIES = {
                 "rank": 43
             },
             "tourism": {
-                "size": 5.1,
-                "growth": 4.1,
-                "potential": 82,
+                "size": 9.0,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7259,12 +7226,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 39
+                "rank": 38
             },
             "education": {
                 "size": 8.9,
-                "growth": 3.5,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7278,7 +7245,6 @@ const COUNTRIES = {
                 "rank": 39
             }
         },
-        "gdp_growth_pct": 1.3,
         "inflation_pct": 2.4,
         "unemployment_pct": 2.6,
         "trade_pct_gdp": 131.5,
@@ -7299,8 +7265,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 237.4,
-                "growth": 4.2,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7315,8 +7281,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 944.3,
-                "growth": 1.5,
-                "potential": 84,
+                "growth": 2.7,
+                "potential": 86,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -7331,8 +7297,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 398.9,
-                "growth": 2.7,
-                "potential": 85,
+                "growth": 3.9,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7347,8 +7313,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 466.0,
-                "growth": 3.6,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7363,8 +7329,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 208.9,
-                "growth": 2.4,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7379,8 +7345,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 41.8,
-                "growth": 1.2,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7395,8 +7361,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 185.2,
-                "growth": 2.4,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7411,8 +7377,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 284.9,
-                "growth": 3.0,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7427,8 +7393,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 189.9,
-                "growth": 1.8,
-                "potential": 82,
+                "growth": 3.0,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7443,22 +7409,6 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 95.0,
-                "growth": 2.4,
-                "potential": 83,
-                "oppo": [
-                    "AI/ML 투자 확대",
-                    "클라우드 인프라 성장",
-                    "사이버보안 수요 증가"
-                ],
-                "risk": [
-                    "규제 강화 리스크",
-                    "인재 확보 경쟁",
-                    "기술 패권 경쟁"
-                ],
-                "rank": 4
-            },
-            "tourism": {
-                "size": 75.9,
                 "growth": 3.6,
                 "potential": 85,
                 "oppo": [
@@ -7473,10 +7423,26 @@ const COUNTRIES = {
                 ],
                 "rank": 4
             },
+            "tourism": {
+                "size": 123.5,
+                "growth": 4.8,
+                "potential": 88,
+                "oppo": [
+                    "AI/ML 투자 확대",
+                    "클라우드 인프라 성장",
+                    "사이버보안 수요 증가"
+                ],
+                "risk": [
+                    "규제 강화 리스크",
+                    "인재 확보 경쟁",
+                    "기술 패권 경쟁"
+                ],
+                "rank": 3
+            },
             "education": {
                 "size": 148.7,
-                "growth": 3.0,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7490,7 +7456,6 @@ const COUNTRIES = {
                 "rank": 3
             }
         },
-        "gdp_growth_pct": 0,
         "inflation_pct": 2.3,
         "unemployment_pct": 3.4,
         "trade_pct_gdp": 79.0,
@@ -7511,7 +7476,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 21.7,
-                "growth": 5.7,
+                "growth": 5.4,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7527,8 +7492,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 82.4,
-                "growth": 3.0,
-                "potential": 84,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -7543,38 +7508,6 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 36.4,
-                "growth": 4.2,
-                "potential": 85,
-                "oppo": [
-                    "AI/ML 투자 확대",
-                    "클라우드 인프라 성장",
-                    "사이버보안 수요 증가"
-                ],
-                "risk": [
-                    "규제 강화 리스크",
-                    "인재 확보 경쟁",
-                    "기술 패권 경쟁"
-                ],
-                "rank": 32
-            },
-            "healthcare": {
-                "size": 32.5,
-                "growth": 5.1,
-                "potential": 87,
-                "oppo": [
-                    "AI/ML 투자 확대",
-                    "클라우드 인프라 성장",
-                    "사이버보안 수요 증가"
-                ],
-                "risk": [
-                    "규제 강화 리스크",
-                    "인재 확보 경쟁",
-                    "기술 패권 경쟁"
-                ],
-                "rank": 27
-            },
-            "energy": {
-                "size": 19.1,
                 "growth": 3.9,
                 "potential": 84,
                 "oppo": [
@@ -7589,9 +7522,41 @@ const COUNTRIES = {
                 ],
                 "rank": 32
             },
+            "healthcare": {
+                "size": 32.5,
+                "growth": 4.8,
+                "potential": 86,
+                "oppo": [
+                    "AI/ML 투자 확대",
+                    "클라우드 인프라 성장",
+                    "사이버보안 수요 증가"
+                ],
+                "risk": [
+                    "규제 강화 리스크",
+                    "인재 확보 경쟁",
+                    "기술 패권 경쟁"
+                ],
+                "rank": 27
+            },
+            "energy": {
+                "size": 19.1,
+                "growth": 3.6,
+                "potential": 83,
+                "oppo": [
+                    "AI/ML 투자 확대",
+                    "클라우드 인프라 성장",
+                    "사이버보안 수요 증가"
+                ],
+                "risk": [
+                    "규제 강화 리스크",
+                    "인재 확보 경쟁",
+                    "기술 패권 경쟁"
+                ],
+                "rank": 32
+            },
             "agriculture": {
                 "size": 4.4,
-                "growth": 2.7,
+                "growth": 2.4,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7607,7 +7572,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 16.9,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7623,7 +7588,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 26.0,
-                "growth": 4.5,
+                "growth": 4.2,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7639,7 +7604,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 17.3,
-                "growth": 3.3,
+                "growth": 3.0,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7655,8 +7620,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 8.7,
-                "growth": 3.9,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7670,8 +7635,8 @@ const COUNTRIES = {
                 "rank": 37
             },
             "tourism": {
-                "size": 11.8,
-                "growth": 5.1,
+                "size": 11.3,
+                "growth": 4.8,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -7683,12 +7648,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 23
+                "rank": 30
             },
             "education": {
                 "size": 17.2,
-                "growth": 4.5,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -7702,7 +7667,6 @@ const COUNTRIES = {
                 "rank": 26
             }
         },
-        "gdp_growth_pct": 3.9,
         "inflation_pct": 1.4,
         "unemployment_pct": 5.4,
         "trade_pct_gdp": 129.8,
@@ -7723,8 +7687,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.2,
-                "growth": 6.2,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7739,8 +7703,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 15.5,
-                "growth": 3.5,
-                "potential": 79,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -7755,8 +7719,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 8.7,
-                "growth": 4.7,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7771,8 +7735,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 4.6,
-                "growth": 5.6,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7787,8 +7751,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 5.0,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7803,8 +7767,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.5,
-                "growth": 3.2,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7819,8 +7783,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.7,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7835,8 +7799,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 7.5,
-                "growth": 5.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7851,8 +7815,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 5.0,
-                "growth": 3.8,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7867,8 +7831,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.5,
-                "growth": 4.4,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7882,9 +7846,9 @@ const COUNTRIES = {
                 "rank": 62
             },
             "tourism": {
-                "size": 7.6,
-                "growth": 5.6,
-                "potential": 82,
+                "size": 2.5,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7895,12 +7859,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 31
+                "rank": 63
             },
             "education": {
                 "size": 2.9,
-                "growth": 5.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7914,7 +7878,6 @@ const COUNTRIES = {
                 "rank": 63
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 3.3,
         "unemployment_pct": 5.3,
         "trade_pct_gdp": 51.8,
@@ -7935,8 +7898,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 13.5,
-                "growth": 5.7,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -7951,7 +7914,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 25.5,
-                "growth": 3.0,
+                "growth": 2.7,
                 "potential": 78,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -7967,7 +7930,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 18.9,
-                "growth": 4.2,
+                "growth": 3.9,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -7983,7 +7946,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 9.4,
-                "growth": 5.1,
+                "growth": 4.8,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -7999,8 +7962,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 10.8,
-                "growth": 3.9,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8015,7 +7978,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 37.6,
-                "growth": 2.7,
+                "growth": 2.4,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -8031,8 +7994,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 8.1,
-                "growth": 3.9,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8047,8 +8010,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 16.2,
-                "growth": 4.5,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8063,8 +8026,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 10.8,
-                "growth": 3.3,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8079,8 +8042,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.4,
-                "growth": 3.9,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8094,9 +8057,9 @@ const COUNTRIES = {
                 "rank": 50
             },
             "tourism": {
-                "size": 1.3,
-                "growth": 5.1,
-                "potential": 79,
+                "size": 5.4,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8107,11 +8070,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 72
+                "rank": 51
             },
             "education": {
                 "size": 14.2,
-                "growth": 4.5,
+                "growth": 4.2,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -8126,7 +8089,6 @@ const COUNTRIES = {
                 "rank": 30
             }
         },
-        "gdp_growth_pct": 3.7,
         "inflation_pct": 4.0,
         "unemployment_pct": 11.7,
         "trade_pct_gdp": 40.1,
@@ -8147,8 +8109,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.2,
-                "growth": 4.2,
-                "potential": 79,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8163,8 +8125,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 16.1,
-                "growth": 1.5,
-                "potential": 75,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -8179,8 +8141,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 8.7,
-                "growth": 2.7,
-                "potential": 76,
+                "growth": 3.9,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8195,8 +8157,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 7.5,
-                "growth": 3.6,
-                "potential": 78,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8211,8 +8173,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 5.0,
-                "growth": 2.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8227,8 +8189,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 11.4,
-                "growth": 1.2,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8243,8 +8205,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.7,
-                "growth": 2.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8259,8 +8221,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 7.4,
-                "growth": 3.0,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8275,8 +8237,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 5.0,
-                "growth": 1.8,
-                "potential": 74,
+                "growth": 3.0,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8291,8 +8253,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.5,
-                "growth": 2.4,
-                "potential": 74,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8306,9 +8268,9 @@ const COUNTRIES = {
                 "rank": 63
             },
             "tourism": {
-                "size": 1,
-                "growth": 3.6,
-                "potential": 75,
+                "size": 2.5,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8319,12 +8281,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 100
+                "rank": 64
             },
             "education": {
                 "size": 2.8,
-                "growth": 3.0,
-                "potential": 75,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -8338,7 +8300,6 @@ const COUNTRIES = {
                 "rank": 65
             }
         },
-        "gdp_growth_pct": -1.9,
         "inflation_pct": 1.5,
         "unemployment_pct": 3.5,
         "trade_pct_gdp": 57.4,
@@ -8359,8 +8320,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 19.5,
-                "growth": 5.7,
-                "potential": 77,
+                "growth": 5.9,
+                "potential": 78,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8375,8 +8336,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 54.1,
-                "growth": 3.0,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 74,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -8391,7 +8352,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 27.2,
-                "growth": 4.2,
+                "growth": 4.4,
                 "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -8407,7 +8368,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 15.2,
-                "growth": 5.1,
+                "growth": 5.3,
                 "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -8423,8 +8384,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 15.6,
-                "growth": 3.9,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8439,7 +8400,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 53.4,
-                "growth": 2.7,
+                "growth": 2.9,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -8455,7 +8416,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 11.7,
-                "growth": 3.9,
+                "growth": 4.1,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -8471,8 +8432,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 23.3,
-                "growth": 4.5,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8487,8 +8448,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 15.6,
-                "growth": 3.3,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8503,8 +8464,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 7.8,
-                "growth": 3.9,
-                "potential": 72,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8518,9 +8479,9 @@ const COUNTRIES = {
                 "rank": 40
             },
             "tourism": {
-                "size": 4.9,
-                "growth": 5.1,
-                "potential": 74,
+                "size": 7.8,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -8531,11 +8492,11 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 40
+                "rank": 43
             },
             "education": {
                 "size": 7.8,
-                "growth": 4.5,
+                "growth": 4.7,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -8550,7 +8511,6 @@ const COUNTRIES = {
                 "rank": 45
             }
         },
-        "gdp_growth_pct": 2.4,
         "inflation_pct": 28.3,
         "unemployment_pct": 6.8,
         "trade_pct_gdp": 39.6,
@@ -8571,7 +8531,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 86.5,
-                "growth": 5.7,
+                "growth": 5.4,
                 "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8587,8 +8547,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 205.6,
-                "growth": 3.0,
-                "potential": 85,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -8603,8 +8563,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 145.3,
-                "growth": 4.2,
-                "potential": 87,
+                "growth": 3.9,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8619,8 +8579,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 127.6,
-                "growth": 5.1,
-                "potential": 89,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8635,7 +8595,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 76.1,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8651,7 +8611,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 46.1,
-                "growth": 2.7,
+                "growth": 2.4,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8667,7 +8627,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 67.5,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8683,8 +8643,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 103.8,
-                "growth": 4.5,
-                "potential": 87,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8699,7 +8659,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 69.2,
-                "growth": 3.3,
+                "growth": 3.0,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8715,7 +8675,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 34.6,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8731,7 +8691,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 45.0,
-                "growth": 5.1,
+                "growth": 4.8,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -8743,12 +8703,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 7
+                "rank": 11
             },
             "education": {
                 "size": 46.9,
-                "growth": 4.5,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8762,7 +8722,6 @@ const COUNTRIES = {
                 "rank": 14
             }
         },
-        "gdp_growth_pct": 3.7,
         "inflation_pct": 2.8,
         "unemployment_pct": 11.4,
         "trade_pct_gdp": 70.1,
@@ -8783,8 +8742,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.2,
-                "growth": 4.2,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8799,8 +8758,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.3,
-                "growth": 1.5,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 80,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -8815,8 +8774,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.6,
-                "growth": 2.7,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8831,8 +8790,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.7,
-                "growth": 3.6,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8847,8 +8806,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.9,
-                "growth": 2.4,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8863,8 +8822,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 1.2,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8879,8 +8838,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.7,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8895,8 +8854,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.6,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8911,8 +8870,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.7,
-                "growth": 1.8,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8927,8 +8886,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8943,8 +8902,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1.1,
-                "growth": 3.6,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8955,12 +8914,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 78
+                "rank": 91
             },
             "education": {
                 "size": 1.5,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -8974,7 +8933,6 @@ const COUNTRIES = {
                 "rank": 83
             }
         },
-        "gdp_growth_pct": 0.1,
         "inflation_pct": 3.5,
         "unemployment_pct": 7.6,
         "trade_pct_gdp": 151.4,
@@ -8995,8 +8953,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 7.5,
-                "growth": 7.7,
-                "potential": 68,
+                "growth": 5.9,
+                "potential": 64,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9011,8 +8969,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.6,
-                "growth": 5.0,
-                "potential": 62,
+                "growth": 3.2,
+                "potential": 59,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -9027,8 +8985,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 10.5,
-                "growth": 6.2,
-                "potential": 65,
+                "growth": 4.4,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9043,8 +9001,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.4,
-                "growth": 7.1,
-                "potential": 66,
+                "growth": 5.3,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9059,8 +9017,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 6.0,
-                "growth": 5.9,
-                "potential": 64,
+                "growth": 4.1,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9075,8 +9033,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 52.1,
-                "growth": 4.7,
-                "potential": 65,
+                "growth": 2.9,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9091,8 +9049,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 4.5,
-                "growth": 5.9,
-                "potential": 64,
+                "growth": 4.1,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9107,8 +9065,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 9.0,
-                "growth": 6.5,
-                "potential": 66,
+                "growth": 4.7,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9123,8 +9081,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 6.0,
-                "growth": 5.3,
-                "potential": 63,
+                "growth": 3.5,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9139,8 +9097,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 3.0,
-                "growth": 5.9,
-                "potential": 63,
+                "growth": 4.1,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9154,9 +9112,9 @@ const COUNTRIES = {
                 "rank": 59
             },
             "tourism": {
-                "size": 2.3,
-                "growth": 7.1,
-                "potential": 65,
+                "size": 3.0,
+                "growth": 5.3,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9167,12 +9125,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 56
+                "rank": 62
             },
             "education": {
                 "size": 2.1,
-                "growth": 6.5,
-                "potential": 64,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -9186,7 +9144,6 @@ const COUNTRIES = {
                 "rank": 74
             }
         },
-        "gdp_growth_pct": 7.6,
         "inflation_pct": 21.0,
         "unemployment_pct": 3.4,
         "trade_pct_gdp": 17.4,
@@ -9207,8 +9164,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 14.9,
-                "growth": 4.6,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9223,8 +9180,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 46.7,
-                "growth": 1.9,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -9239,8 +9196,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 25.1,
-                "growth": 3.1,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9255,8 +9212,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 25.0,
-                "growth": 4.0,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9271,8 +9228,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 13.2,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9287,8 +9244,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 7.7,
-                "growth": 1.6,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9303,8 +9260,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 11.7,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9319,8 +9276,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 17.9,
-                "growth": 3.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9335,8 +9292,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 12.0,
-                "growth": 2.2,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9351,8 +9308,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 6.0,
-                "growth": 2.8,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9366,9 +9323,9 @@ const COUNTRIES = {
                 "rank": 47
             },
             "tourism": {
-                "size": 2.3,
-                "growth": 4.0,
-                "potential": 81,
+                "size": 7.8,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9379,12 +9336,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 57
+                "rank": 44
             },
             "education": {
                 "size": 12.1,
-                "growth": 3.4,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9398,7 +9355,6 @@ const COUNTRIES = {
                 "rank": 33
             }
         },
-        "gdp_growth_pct": 1.0,
         "inflation_pct": 1.6,
         "unemployment_pct": 8.4,
         "trade_pct_gdp": 83.1,
@@ -9419,8 +9375,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 158.9,
-                "growth": 4.8,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9435,8 +9391,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 355.1,
-                "growth": 2.1,
-                "potential": 84,
+                "growth": 2.7,
+                "potential": 85,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -9451,8 +9407,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 266.9,
-                "growth": 3.3,
-                "potential": 86,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9467,8 +9423,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 293.2,
-                "growth": 4.2,
-                "potential": 88,
+                "growth": 4.8,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9483,8 +9439,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 139.8,
-                "growth": 3.0,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9499,8 +9455,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 40.1,
-                "growth": 1.8,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9515,8 +9471,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 123.9,
-                "growth": 3.0,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9531,8 +9487,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 190.6,
-                "growth": 3.6,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9547,8 +9503,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 127.1,
-                "growth": 2.4,
-                "potential": 83,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9563,8 +9519,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 63.5,
-                "growth": 3.0,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9578,9 +9534,9 @@ const COUNTRIES = {
                 "rank": 7
             },
             "tourism": {
-                "size": 46.7,
-                "growth": 4.2,
-                "potential": 85,
+                "size": 82.6,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9591,12 +9547,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 5
+                "rank": 6
             },
             "education": {
                 "size": 100.3,
-                "growth": 3.6,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9610,7 +9566,6 @@ const COUNTRIES = {
                 "rank": 6
             }
         },
-        "gdp_growth_pct": 1.5,
         "inflation_pct": 2.0,
         "unemployment_pct": 7.4,
         "trade_pct_gdp": 68.3,
@@ -9631,7 +9586,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.1,
-                "growth": 5.6,
+                "growth": 5.4,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -9647,8 +9602,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.9,
-                "growth": 2.9,
-                "potential": 76,
+                "growth": 2.7,
+                "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -9663,8 +9618,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.6,
-                "growth": 4.1,
-                "potential": 77,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9679,7 +9634,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.0,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -9695,8 +9650,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9711,8 +9666,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.6,
-                "growth": 2.6,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9727,8 +9682,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9743,7 +9698,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.4,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -9759,7 +9714,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.2,
+                "growth": 3.0,
                 "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -9775,8 +9730,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9791,7 +9746,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.0,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -9803,12 +9758,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 101
+                "rank": 105
             },
             "education": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -9822,7 +9777,6 @@ const COUNTRIES = {
                 "rank": 106
             }
         },
-        "gdp_growth_pct": 3.4,
         "inflation_pct": 1.2,
         "unemployment_pct": 20.1,
         "trade_pct_gdp": 86.1,
@@ -9843,8 +9797,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 185.6,
-                "growth": 4.6,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9859,8 +9813,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 318.8,
-                "growth": 1.9,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 85,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -9875,8 +9829,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 311.9,
-                "growth": 3.1,
-                "potential": 86,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9891,8 +9845,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 330.7,
-                "growth": 4.0,
-                "potential": 88,
+                "growth": 4.8,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9907,8 +9861,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 163.4,
-                "growth": 2.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9923,8 +9877,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 23.9,
-                "growth": 1.6,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9939,8 +9893,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 144.8,
-                "growth": 2.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9955,8 +9909,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 222.8,
-                "growth": 3.4,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9971,8 +9925,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 148.5,
-                "growth": 2.2,
-                "potential": 83,
+                "growth": 3.0,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -9987,8 +9941,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 74.3,
-                "growth": 2.8,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10003,8 +9957,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 96.5,
-                "growth": 4.0,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10015,12 +9969,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 3
+                "rank": 4
             },
             "education": {
                 "size": 119.2,
-                "growth": 3.4,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10034,7 +9988,6 @@ const COUNTRIES = {
                 "rank": 4
             }
         },
-        "gdp_growth_pct": 1.0,
         "inflation_pct": 3.3,
         "unemployment_pct": 4.4,
         "trade_pct_gdp": 61.5,
@@ -10055,8 +10008,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.7,
-                "growth": 8.1,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10071,8 +10024,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.2,
-                "growth": 5.4,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -10087,8 +10040,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.9,
-                "growth": 6.6,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10103,8 +10056,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.9,
-                "growth": 7.5,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10119,8 +10072,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.5,
-                "growth": 6.3,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10135,8 +10088,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.9,
-                "growth": 5.1,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10151,8 +10104,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.3,
-                "growth": 6.3,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10167,8 +10120,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.1,
-                "growth": 6.9,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10183,8 +10136,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.4,
-                "growth": 5.7,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10199,8 +10152,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 6.3,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10215,8 +10168,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 83,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10227,12 +10180,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 102
+                "rank": 106
             },
             "education": {
                 "size": 1,
-                "growth": 6.9,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10246,7 +10199,6 @@ const COUNTRIES = {
                 "rank": 107
             }
         },
-        "gdp_growth_pct": 9.7,
         "inflation_pct": 1.1,
         "unemployment_pct": 11.6,
         "trade_pct_gdp": 103.5,
@@ -10267,8 +10219,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.2,
-                "growth": 7.0,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10283,8 +10235,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 8.8,
-                "growth": 4.3,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -10299,8 +10251,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 5.8,
-                "growth": 5.5,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10315,8 +10267,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.0,
-                "growth": 6.4,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10331,8 +10283,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.3,
-                "growth": 5.2,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10347,8 +10299,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 17.1,
-                "growth": 4.0,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10363,8 +10315,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.5,
-                "growth": 5.2,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10379,8 +10331,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.0,
-                "growth": 5.8,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10395,8 +10347,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.3,
-                "growth": 4.6,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10411,8 +10363,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.7,
-                "growth": 5.2,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10426,9 +10378,9 @@ const COUNTRIES = {
                 "rank": 78
             },
             "tourism": {
-                "size": 1,
-                "growth": 6.4,
-                "potential": 75,
+                "size": 1.7,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10439,12 +10391,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 103
+                "rank": 81
             },
             "education": {
                 "size": 1.2,
-                "growth": 5.8,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10458,7 +10410,6 @@ const COUNTRIES = {
                 "rank": 88
             }
         },
-        "gdp_growth_pct": 5.8,
         "inflation_pct": 22.8,
         "unemployment_pct": 2.8,
         "trade_pct_gdp": 68.9,
@@ -10479,8 +10430,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.9,
-                "growth": 7.3,
-                "potential": 77,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10495,8 +10446,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.7,
-                "growth": 4.6,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 70,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -10511,8 +10462,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.7,
-                "growth": 5.8,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10527,8 +10478,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.1,
-                "growth": 6.7,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10543,8 +10494,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.5,
-                "growth": 5.5,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10559,8 +10510,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 12.1,
-                "growth": 4.3,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10575,8 +10526,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.2,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10591,8 +10542,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.3,
-                "growth": 6.1,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10607,8 +10558,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.5,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10623,8 +10574,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10639,8 +10590,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.7,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10651,12 +10602,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 104
+                "rank": 107
             },
             "education": {
                 "size": 1,
-                "growth": 6.1,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -10670,7 +10621,6 @@ const COUNTRIES = {
                 "rank": 108
             }
         },
-        "gdp_growth_pct": 6.5,
         "inflation_pct": 8.1,
         "unemployment_pct": 5.1,
         "trade_pct_gdp": 48.0,
@@ -10691,8 +10641,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10707,8 +10657,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.4,
-                "growth": 1.7,
-                "potential": 73,
+                "growth": 2.7,
+                "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -10723,8 +10673,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 74,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10739,8 +10689,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10755,8 +10705,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.6,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10771,8 +10721,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 1.4,
-                "potential": 71,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10787,8 +10737,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.6,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10803,8 +10753,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10819,8 +10769,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 2.0,
-                "potential": 72,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10835,8 +10785,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.6,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10851,8 +10801,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10863,12 +10813,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 105
+                "rank": 108
             },
             "education": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -10882,7 +10832,6 @@ const COUNTRIES = {
                 "rank": 109
             }
         },
-        "gdp_growth_pct": 0.4,
         "inflation_pct": 3.2,
         "unemployment_pct": 8.3,
         "trade_pct_gdp": 74.3,
@@ -10903,8 +10852,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 12.8,
-                "growth": 5.0,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10919,8 +10868,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 25.5,
-                "growth": 2.3,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -10935,8 +10884,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 21.5,
-                "growth": 3.5,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10951,7 +10900,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 17.2,
-                "growth": 4.4,
+                "growth": 4.8,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -10967,7 +10916,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 11.3,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -10983,8 +10932,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.6,
-                "growth": 2.0,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -10999,8 +10948,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 10.0,
-                "growth": 3.2,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11015,8 +10964,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 15.4,
-                "growth": 3.8,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11031,8 +10980,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 10.2,
-                "growth": 2.6,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11047,7 +10996,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.1,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -11062,8 +11011,8 @@ const COUNTRIES = {
                 "rank": 51
             },
             "tourism": {
-                "size": 8.1,
-                "growth": 4.4,
+                "size": 6.7,
+                "growth": 4.8,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -11075,12 +11024,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 30
+                "rank": 47
             },
             "education": {
                 "size": 5.1,
-                "growth": 3.8,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11094,7 +11043,6 @@ const COUNTRIES = {
                 "rank": 56
             }
         },
-        "gdp_growth_pct": 2.1,
         "inflation_pct": 2.7,
         "unemployment_pct": 10.0,
         "trade_pct_gdp": 89.8,
@@ -11115,8 +11063,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.7,
-                "growth": 5.7,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11131,8 +11079,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 15.3,
-                "growth": 3.0,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -11147,38 +11095,6 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.9,
-                "growth": 4.2,
-                "potential": 79,
-                "oppo": [
-                    "IT 아웃소싱 성장",
-                    "스타트업 생태계 확대",
-                    "5G 인프라 구축"
-                ],
-                "risk": [
-                    "기술 격차 확대",
-                    "두뇌 유출",
-                    "규제 불확실성"
-                ],
-                "rank": 67
-            },
-            "healthcare": {
-                "size": 6.2,
-                "growth": 5.1,
-                "potential": 81,
-                "oppo": [
-                    "IT 아웃소싱 성장",
-                    "스타트업 생태계 확대",
-                    "5G 인프라 구축"
-                ],
-                "risk": [
-                    "기술 격차 확대",
-                    "두뇌 유출",
-                    "규제 불확실성"
-                ],
-                "rank": 63
-            },
-            "energy": {
-                "size": 4.5,
                 "growth": 3.9,
                 "potential": 78,
                 "oppo": [
@@ -11193,10 +11109,42 @@ const COUNTRIES = {
                 ],
                 "rank": 67
             },
+            "healthcare": {
+                "size": 6.2,
+                "growth": 4.8,
+                "potential": 80,
+                "oppo": [
+                    "IT 아웃소싱 성장",
+                    "스타트업 생태계 확대",
+                    "5G 인프라 구축"
+                ],
+                "risk": [
+                    "기술 격차 확대",
+                    "두뇌 유출",
+                    "규제 불확실성"
+                ],
+                "rank": 63
+            },
+            "energy": {
+                "size": 4.5,
+                "growth": 3.6,
+                "potential": 77,
+                "oppo": [
+                    "IT 아웃소싱 성장",
+                    "스타트업 생태계 확대",
+                    "5G 인프라 구축"
+                ],
+                "risk": [
+                    "기술 격차 확대",
+                    "두뇌 유출",
+                    "규제 불확실성"
+                ],
+                "rank": 67
+            },
             "agriculture": {
                 "size": 10.9,
-                "growth": 2.7,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11211,7 +11159,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.4,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -11227,7 +11175,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 6.8,
-                "growth": 4.5,
+                "growth": 4.2,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -11243,8 +11191,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.5,
-                "growth": 3.3,
-                "potential": 77,
+                "growth": 3.0,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11259,8 +11207,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.3,
-                "growth": 3.9,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11274,9 +11222,9 @@ const COUNTRIES = {
                 "rank": 67
             },
             "tourism": {
-                "size": 1,
-                "growth": 5.1,
-                "potential": 78,
+                "size": 2.3,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11287,12 +11235,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 106
+                "rank": 69
             },
             "education": {
                 "size": 2.1,
-                "growth": 4.5,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -11306,7 +11254,6 @@ const COUNTRIES = {
                 "rank": 75
             }
         },
-        "gdp_growth_pct": 3.7,
         "inflation_pct": 2.9,
         "unemployment_pct": 2.6,
         "trade_pct_gdp": 47.3,
@@ -11327,8 +11274,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.2,
-                "growth": 21.7,
-                "potential": 99,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11343,8 +11290,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 19.0,
-                "potential": 99,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -11359,8 +11306,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.7,
-                "growth": 20.2,
-                "potential": 99,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11375,8 +11322,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 21.1,
-                "potential": 99,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11391,8 +11338,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 19.9,
-                "potential": 99,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11407,8 +11354,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.9,
-                "growth": 18.7,
-                "potential": 99,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11423,8 +11370,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 19.9,
-                "potential": 99,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11439,8 +11386,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.5,
-                "growth": 20.5,
-                "potential": 99,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11455,8 +11402,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 19.3,
-                "potential": 99,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11471,8 +11418,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 19.9,
-                "potential": 99,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11487,8 +11434,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 21.1,
-                "potential": 99,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11499,12 +11446,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 107
+                "rank": 109
             },
             "education": {
                 "size": 1,
-                "growth": 20.5,
-                "potential": 99,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11518,7 +11465,6 @@ const COUNTRIES = {
                 "rank": 110
             }
         },
-        "gdp_growth_pct": 43.8,
         "inflation_pct": 2.9,
         "unemployment_pct": 11.9,
         "internet_users_pct": 83.0,
@@ -11538,7 +11484,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.9,
-                "growth": 6.2,
+                "growth": 5.9,
                 "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11554,7 +11500,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.5,
-                "growth": 3.5,
+                "growth": 3.2,
                 "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
@@ -11570,8 +11516,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.6,
-                "growth": 4.7,
-                "potential": 73,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -11586,7 +11532,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.3,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11602,7 +11548,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.5,
-                "growth": 4.4,
+                "growth": 4.1,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11618,7 +11564,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.2,
-                "growth": 3.2,
+                "growth": 2.9,
                 "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11634,8 +11580,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -11650,8 +11596,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.2,
-                "growth": 5.0,
-                "potential": 73,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -11666,7 +11612,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.5,
-                "growth": 3.8,
+                "growth": 3.5,
                 "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11682,8 +11628,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -11698,7 +11644,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11710,11 +11656,11 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 108
+                "rank": 110
             },
             "education": {
                 "size": 1.3,
-                "growth": 5.0,
+                "growth": 4.7,
                 "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -11729,7 +11675,6 @@ const COUNTRIES = {
                 "rank": 86
             }
         },
-        "gdp_growth_pct": 3.6,
         "inflation_pct": 4.6,
         "unemployment_pct": 4.9,
         "trade_pct_gdp": 91.7,
@@ -11750,8 +11695,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.7,
-                "growth": 5.8,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11766,7 +11711,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 11.9,
-                "growth": 3.1,
+                "growth": 2.7,
                 "potential": 81,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -11782,8 +11727,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.9,
-                "growth": 4.3,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11798,8 +11743,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.4,
-                "growth": 5.2,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11814,8 +11759,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.2,
-                "growth": 4.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11830,8 +11775,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.4,
-                "growth": 2.8,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11846,8 +11791,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.7,
-                "growth": 4.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11862,7 +11807,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.7,
-                "growth": 4.6,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -11878,8 +11823,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.8,
-                "growth": 3.4,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11894,8 +11839,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.9,
-                "growth": 4.0,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11909,9 +11854,9 @@ const COUNTRIES = {
                 "rank": 73
             },
             "tourism": {
-                "size": 7.3,
-                "growth": 5.2,
-                "potential": 85,
+                "size": 2.5,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11922,12 +11867,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 32
+                "rank": 65
             },
             "education": {
                 "size": 2.0,
-                "growth": 4.6,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -11941,7 +11886,6 @@ const COUNTRIES = {
                 "rank": 77
             }
         },
-        "gdp_growth_pct": 3.9,
         "inflation_pct": 3.0,
         "unemployment_pct": 5,
         "trade_pct_gdp": 103.5,
@@ -11962,8 +11906,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.2,
-                "growth": 4.7,
-                "potential": 72,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -11978,8 +11922,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.1,
-                "growth": 2.0,
-                "potential": 68,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -11994,8 +11938,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.7,
-                "growth": 3.2,
-                "potential": 69,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12010,8 +11954,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 70,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12026,8 +11970,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12042,8 +11986,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.0,
-                "growth": 1.7,
-                "potential": 67,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12058,8 +12002,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12074,8 +12018,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.5,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12090,8 +12034,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 2.3,
-                "potential": 67,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12106,8 +12050,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12122,8 +12066,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 70,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12134,12 +12078,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 109
+                "rank": 111
             },
             "education": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 69,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12153,7 +12097,6 @@ const COUNTRIES = {
                 "rank": 111
             }
         },
-        "gdp_growth_pct": -4.2,
         "inflation_pct": 26.9,
         "unemployment_pct": 14.6,
         "trade_pct_gdp": 18.7,
@@ -12174,8 +12117,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 11.1,
-                "growth": 4.5,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12190,8 +12133,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 38.9,
-                "growth": 1.8,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -12206,8 +12149,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 18.7,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12222,8 +12165,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 11.4,
-                "growth": 3.9,
-                "potential": 83,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12238,8 +12181,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 9.8,
-                "growth": 2.7,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12254,8 +12197,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.0,
-                "growth": 1.5,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12270,8 +12213,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 8.7,
-                "growth": 2.7,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12286,8 +12229,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 13.4,
-                "growth": 3.3,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12302,8 +12245,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 8.9,
-                "growth": 2.1,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12318,8 +12261,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 4.5,
-                "growth": 2.7,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12333,9 +12276,9 @@ const COUNTRIES = {
                 "rank": 54
             },
             "tourism": {
-                "size": 5.5,
-                "growth": 3.9,
-                "potential": 82,
+                "size": 5.8,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12346,12 +12289,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 36
+                "rank": 49
             },
             "education": {
                 "size": 5.3,
-                "growth": 3.3,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12365,7 +12308,6 @@ const COUNTRIES = {
                 "rank": 55
             }
         },
-        "gdp_growth_pct": 0.7,
         "inflation_pct": 3.7,
         "unemployment_pct": 4.5,
         "trade_pct_gdp": 147.9,
@@ -12386,8 +12328,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 104.7,
-                "growth": 6.2,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12402,8 +12344,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 424.1,
-                "growth": 3.5,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 81,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -12418,8 +12360,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 97.7,
-                "growth": 4.7,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12434,8 +12376,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 30.2,
-                "growth": 5.6,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12450,8 +12392,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 55.9,
-                "growth": 4.4,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12466,8 +12408,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 176.1,
-                "growth": 3.2,
-                "potential": 81,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12482,8 +12424,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 54.5,
-                "growth": 4.4,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12498,8 +12440,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 83.8,
-                "growth": 5.0,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12514,8 +12456,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 55.9,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12530,8 +12472,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 33.5,
-                "growth": 4.4,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12545,8 +12487,8 @@ const COUNTRIES = {
                 "rank": 16
             },
             "tourism": {
-                "size": 7.0,
-                "growth": 5.6,
+                "size": 27.9,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -12558,12 +12500,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 33
+                "rank": 18
             },
             "education": {
                 "size": 10.6,
-                "growth": 5.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -12577,7 +12519,6 @@ const COUNTRIES = {
                 "rank": 34
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 2.2,
         "unemployment_pct": 3.3,
         "trade_pct_gdp": 42.8,
@@ -12598,8 +12539,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 244.4,
-                "growth": 7.6,
-                "potential": 84,
+                "growth": 5.9,
+                "potential": 81,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12614,8 +12555,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 494.8,
-                "growth": 4.9,
-                "potential": 80,
+                "growth": 3.2,
+                "potential": 76,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -12630,8 +12571,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 263.2,
-                "growth": 6.1,
-                "potential": 81,
+                "growth": 4.4,
+                "potential": 78,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12646,8 +12587,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 100.4,
-                "growth": 7.0,
-                "potential": 82,
+                "growth": 5.3,
+                "potential": 79,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12662,8 +12603,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 150.4,
-                "growth": 5.8,
-                "potential": 80,
+                "growth": 4.1,
+                "potential": 77,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12678,8 +12619,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1186.9,
-                "growth": 4.6,
-                "potential": 80,
+                "growth": 2.9,
+                "potential": 77,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12694,8 +12635,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 112.8,
-                "growth": 5.8,
-                "potential": 80,
+                "growth": 4.1,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12710,8 +12651,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 293.3,
-                "growth": 6.4,
-                "potential": 82,
+                "growth": 4.7,
+                "potential": 79,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12726,8 +12667,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 150.4,
-                "growth": 5.2,
-                "potential": 79,
+                "growth": 3.5,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12742,8 +12683,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 75.2,
-                "growth": 5.8,
-                "potential": 79,
+                "growth": 4.1,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12757,9 +12698,9 @@ const COUNTRIES = {
                 "rank": 5
             },
             "tourism": {
-                "size": 18.8,
-                "growth": 7.0,
-                "potential": 80,
+                "size": 75.2,
+                "growth": 5.3,
+                "potential": 78,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12770,12 +12711,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 14
+                "rank": 7
             },
             "education": {
                 "size": 113.2,
-                "growth": 6.4,
-                "potential": 81,
+                "growth": 4.7,
+                "potential": 78,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -12789,7 +12730,6 @@ const COUNTRIES = {
                 "rank": 5
             }
         },
-        "gdp_growth_pct": 7.2,
         "inflation_pct": 5.0,
         "unemployment_pct": 4.2,
         "trade_pct_gdp": 45.9,
@@ -12810,8 +12750,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 30.4,
-                "growth": 5.6,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12826,8 +12766,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 195.3,
-                "growth": 2.9,
-                "potential": 85,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -12842,7 +12782,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 51.1,
-                "growth": 4.1,
+                "growth": 3.9,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -12858,8 +12798,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 33.3,
-                "growth": 5.0,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12874,8 +12814,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 26.8,
-                "growth": 3.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12890,8 +12830,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.3,
-                "growth": 2.6,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12906,8 +12846,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 23.7,
-                "growth": 3.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12922,7 +12862,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 36.5,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -12938,8 +12878,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 24.3,
-                "growth": 3.2,
-                "potential": 83,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12954,8 +12894,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 12.2,
-                "growth": 3.8,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12969,9 +12909,9 @@ const COUNTRIES = {
                 "rank": 26
             },
             "tourism": {
-                "size": 5.4,
-                "growth": 5.0,
-                "potential": 84,
+                "size": 15.8,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -12982,12 +12922,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 37
+                "rank": 24
             },
             "education": {
                 "size": 10.6,
-                "growth": 4.4,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13001,7 +12941,6 @@ const COUNTRIES = {
                 "rank": 35
             }
         },
-        "gdp_growth_pct": 3.6,
         "inflation_pct": 2.1,
         "unemployment_pct": 4.3,
         "trade_pct_gdp": 251.8,
@@ -13022,8 +12961,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 23.8,
-                "growth": 5.7,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13038,8 +12977,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 100.7,
-                "growth": 3.0,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -13054,8 +12993,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 33.4,
-                "growth": 4.2,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13070,7 +13009,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 23.0,
-                "growth": 5.1,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -13086,8 +13025,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 19.1,
-                "growth": 3.9,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13102,7 +13041,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 49.7,
-                "growth": 2.7,
+                "growth": 2.4,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -13118,7 +13057,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 14.3,
-                "growth": 3.9,
+                "growth": 3.6,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -13134,7 +13073,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 28.6,
-                "growth": 4.5,
+                "growth": 4.2,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -13150,7 +13089,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 19.1,
-                "growth": 3.3,
+                "growth": 3.0,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -13166,8 +13105,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 9.5,
-                "growth": 3.9,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13181,9 +13120,9 @@ const COUNTRIES = {
                 "rank": 35
             },
             "tourism": {
-                "size": 5.3,
-                "growth": 5.1,
-                "potential": 80,
+                "size": 9.5,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13194,12 +13133,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 38
+                "rank": 34
             },
             "education": {
                 "size": 7.5,
-                "growth": 4.5,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13213,7 +13152,6 @@ const COUNTRIES = {
                 "rank": 49
             }
         },
-        "gdp_growth_pct": 3.7,
         "inflation_pct": 32.5,
         "unemployment_pct": 8.1,
         "trade_pct_gdp": 51.9,
@@ -13234,8 +13172,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 12.8,
-                "growth": 4.2,
-                "potential": 80,
+                "growth": 5.4,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13250,8 +13188,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 11.4,
-                "growth": 1.5,
-                "potential": 74,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -13266,8 +13204,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 17.9,
-                "growth": 2.7,
-                "potential": 77,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13282,8 +13220,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 11.3,
-                "growth": 3.6,
-                "potential": 78,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13298,8 +13236,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 10.2,
-                "growth": 2.4,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13314,8 +13252,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.5,
-                "growth": 1.2,
-                "potential": 73,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13330,8 +13268,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 7.7,
-                "growth": 2.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13346,8 +13284,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 15.3,
-                "growth": 3.0,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13362,8 +13300,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 10.2,
-                "growth": 1.8,
-                "potential": 75,
+                "growth": 3.0,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13378,8 +13316,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.1,
-                "growth": 2.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13393,9 +13331,9 @@ const COUNTRIES = {
                 "rank": 52
             },
             "tourism": {
-                "size": 1.3,
-                "growth": 3.6,
-                "potential": 76,
+                "size": 5.1,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13406,12 +13344,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 73
+                "rank": 53
             },
             "education": {
                 "size": 5.1,
-                "growth": 3.0,
-                "potential": 76,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -13425,7 +13363,6 @@ const COUNTRIES = {
                 "rank": 57
             }
         },
-        "gdp_growth_pct": -1.0,
         "inflation_pct": 2.6,
         "unemployment_pct": 15.3,
         "trade_pct_gdp": 84.4,
@@ -13446,8 +13383,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.7,
-                "growth": 4.2,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13462,8 +13399,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.2,
-                "growth": 1.5,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -13478,8 +13415,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.8,
-                "growth": 2.7,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13494,8 +13431,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.4,
-                "growth": 3.6,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13510,8 +13447,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.5,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13526,8 +13463,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.2,
-                "growth": 1.2,
-                "potential": 75,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13542,8 +13479,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.3,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13558,8 +13495,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.0,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13574,8 +13511,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.3,
-                "growth": 1.8,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13590,8 +13527,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13606,8 +13543,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13618,12 +13555,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 110
+                "rank": 112
             },
             "education": {
                 "size": 1.5,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13637,7 +13574,6 @@ const COUNTRIES = {
                 "rank": 84
             }
         },
-        "gdp_growth_pct": -0.9,
         "inflation_pct": 5.9,
         "unemployment_pct": 3.6,
         "trade_pct_gdp": 86.2,
@@ -13658,8 +13594,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 51.5,
-                "growth": 4.6,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13674,8 +13610,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 61.0,
-                "growth": 1.9,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -13690,8 +13626,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 38.0,
-                "growth": 3.1,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13706,8 +13642,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 30.8,
-                "growth": 4.0,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13722,8 +13658,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 21.7,
-                "growth": 2.8,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13738,8 +13674,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 7.0,
-                "growth": 1.6,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13754,8 +13690,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 16.3,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13770,8 +13706,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 32.5,
-                "growth": 3.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13786,8 +13722,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 21.7,
-                "growth": 2.2,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13802,8 +13738,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 10.8,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13817,9 +13753,9 @@ const COUNTRIES = {
                 "rank": 32
             },
             "tourism": {
-                "size": 2.7,
-                "growth": 4.0,
-                "potential": 81,
+                "size": 10.8,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13830,12 +13766,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 47
+                "rank": 31
             },
             "education": {
                 "size": 19.3,
-                "growth": 3.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13849,7 +13785,6 @@ const COUNTRIES = {
                 "rank": 23
             }
         },
-        "gdp_growth_pct": 1.0,
         "inflation_pct": 3.1,
         "unemployment_pct": 3.6,
         "trade_pct_gdp": 54.6,
@@ -13870,8 +13805,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 119.6,
-                "growth": 4.6,
-                "potential": 87,
+                "growth": 5.4,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13886,8 +13821,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 394.1,
-                "growth": 1.9,
-                "potential": 84,
+                "growth": 2.7,
+                "potential": 85,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -13902,8 +13837,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 201.0,
-                "growth": 3.1,
-                "potential": 85,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13918,8 +13853,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 161.6,
-                "growth": 4.0,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13934,8 +13869,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 105.3,
-                "growth": 2.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13950,8 +13885,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 48.1,
-                "growth": 1.6,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13966,8 +13901,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 93.3,
-                "growth": 2.8,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13982,8 +13917,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 143.6,
-                "growth": 3.4,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -13998,8 +13933,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 95.7,
-                "growth": 2.2,
-                "potential": 82,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14014,8 +13949,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 47.9,
-                "growth": 2.8,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14029,9 +13964,9 @@ const COUNTRIES = {
                 "rank": 8
             },
             "tourism": {
-                "size": 26.6,
-                "growth": 4.0,
-                "potential": 84,
+                "size": 62.2,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14046,8 +13981,8 @@ const COUNTRIES = {
             },
             "education": {
                 "size": 58.3,
-                "growth": 3.4,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14061,7 +13996,6 @@ const COUNTRIES = {
                 "rank": 10
             }
         },
-        "gdp_growth_pct": 1.1,
         "inflation_pct": 1.0,
         "unemployment_pct": 6.5,
         "trade_pct_gdp": 61.6,
@@ -14082,8 +14016,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.1,
-                "growth": 4.2,
-                "potential": 77,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14098,8 +14032,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.7,
-                "growth": 1.5,
-                "potential": 72,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -14114,8 +14048,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.5,
-                "growth": 2.7,
-                "potential": 74,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14130,8 +14064,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.3,
-                "growth": 3.6,
-                "potential": 76,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14146,8 +14080,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14162,8 +14096,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.8,
-                "growth": 1.2,
-                "potential": 71,
+                "growth": 2.4,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14178,8 +14112,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14194,8 +14128,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.3,
-                "growth": 3.0,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14210,8 +14144,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 1.8,
-                "potential": 72,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14226,8 +14160,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.4,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14242,8 +14176,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 75,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14254,12 +14188,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 111
+                "rank": 113
             },
             "education": {
                 "size": 1,
-                "growth": 3.0,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14273,7 +14207,6 @@ const COUNTRIES = {
                 "rank": 112
             }
         },
-        "gdp_growth_pct": -0.5,
         "inflation_pct": 5.4,
         "unemployment_pct": 3.2,
         "internet_users_pct": 90.1,
@@ -14293,7 +14226,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.9,
-                "growth": 5.2,
+                "growth": 5.4,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14309,7 +14242,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 9.9,
-                "growth": 2.5,
+                "growth": 2.7,
                 "potential": 76,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -14325,8 +14258,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 4.1,
-                "growth": 3.7,
-                "potential": 77,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14341,7 +14274,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.6,
-                "growth": 4.6,
+                "growth": 4.8,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14357,7 +14290,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.3,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14373,7 +14306,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.1,
-                "growth": 2.2,
+                "growth": 2.4,
                 "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14389,7 +14322,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.8,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14405,7 +14338,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.5,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14421,7 +14354,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.3,
-                "growth": 2.8,
+                "growth": 3.0,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14437,7 +14370,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.2,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14452,8 +14385,8 @@ const COUNTRIES = {
                 "rank": 87
             },
             "tourism": {
-                "size": 1.7,
-                "growth": 4.6,
+                "size": 1.2,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14465,11 +14398,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 66
+                "rank": 87
             },
             "education": {
                 "size": 1,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14484,7 +14417,6 @@ const COUNTRIES = {
                 "rank": 113
             }
         },
-        "gdp_growth_pct": 2.6,
         "inflation_pct": 1.6,
         "unemployment_pct": 16.7,
         "internet_users_pct": 95.6,
@@ -14504,8 +14436,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 314.3,
-                "growth": 4.2,
-                "potential": 88,
+                "growth": 5.4,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14520,8 +14452,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1261.5,
-                "growth": 1.5,
-                "potential": 84,
+                "growth": 2.7,
+                "potential": 87,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -14536,8 +14468,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 293.3,
-                "growth": 2.7,
-                "potential": 85,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14552,8 +14484,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 360.0,
-                "growth": 3.6,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14568,8 +14500,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 167.6,
-                "growth": 2.4,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14584,8 +14516,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 40.2,
-                "growth": 1.2,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14600,8 +14532,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 163.4,
-                "growth": 2.4,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14616,8 +14548,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 251.4,
-                "growth": 3.0,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14632,8 +14564,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 167.6,
-                "growth": 1.8,
-                "potential": 82,
+                "growth": 3.0,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14648,8 +14580,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 100.6,
-                "growth": 2.4,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14663,9 +14595,9 @@ const COUNTRIES = {
                 "rank": 3
             },
             "tourism": {
-                "size": 20.9,
-                "growth": 3.6,
-                "potential": 83,
+                "size": 83.8,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14676,12 +14608,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 11
+                "rank": 5
             },
             "education": {
                 "size": 76.0,
-                "growth": 3.0,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -14695,7 +14627,6 @@ const COUNTRIES = {
                 "rank": 7
             }
         },
-        "gdp_growth_pct": -0.2,
         "inflation_pct": 2.7,
         "unemployment_pct": 2.5,
         "trade_pct_gdp": 44.9,
@@ -14716,8 +14647,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 14.6,
-                "growth": 6.2,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14732,8 +14663,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 39.7,
-                "growth": 3.5,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 78,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -14748,8 +14679,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 24.5,
-                "growth": 4.7,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14764,8 +14695,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 8.8,
-                "growth": 5.6,
-                "potential": 82,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14780,8 +14711,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 12.8,
-                "growth": 4.4,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14796,8 +14727,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 11.3,
-                "growth": 3.2,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14812,8 +14743,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 11.4,
-                "growth": 4.4,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14828,8 +14759,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 17.5,
-                "growth": 5.0,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14844,8 +14775,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 11.7,
-                "growth": 3.8,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14860,8 +14791,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.8,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14875,8 +14806,8 @@ const COUNTRIES = {
                 "rank": 48
             },
             "tourism": {
-                "size": 1.9,
-                "growth": 5.6,
+                "size": 7.6,
+                "growth": 4.8,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -14888,12 +14819,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 60
+                "rank": 45
             },
             "education": {
                 "size": 8.6,
-                "growth": 5.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -14907,7 +14838,6 @@ const COUNTRIES = {
                 "rank": 41
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 8.7,
         "unemployment_pct": 4.8,
         "trade_pct_gdp": 56.9,
@@ -14928,8 +14858,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.0,
-                "growth": 6.6,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -14944,8 +14874,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 8.8,
-                "growth": 3.9,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -14960,8 +14890,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 8.4,
-                "growth": 5.1,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -14976,8 +14906,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 4.2,
-                "growth": 6.0,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -14992,8 +14922,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.8,
-                "growth": 4.8,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15008,8 +14938,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 27.0,
-                "growth": 3.6,
-                "potential": 73,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15024,8 +14954,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.6,
-                "growth": 4.8,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15040,8 +14970,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 7.2,
-                "growth": 5.4,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15056,8 +14986,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.8,
-                "growth": 4.2,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15072,8 +15002,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.4,
-                "growth": 4.8,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15087,9 +15017,9 @@ const COUNTRIES = {
                 "rank": 64
             },
             "tourism": {
-                "size": 1.8,
-                "growth": 6.0,
-                "potential": 75,
+                "size": 2.4,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15100,12 +15030,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 62
+                "rank": 66
             },
             "education": {
                 "size": 2.9,
-                "growth": 5.4,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15119,7 +15049,6 @@ const COUNTRIES = {
                 "rank": 64
             }
         },
-        "gdp_growth_pct": 4.7,
         "inflation_pct": 4.5,
         "unemployment_pct": 5.5,
         "trade_pct_gdp": 40.0,
@@ -15140,8 +15069,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 9.3,
-                "potential": 81,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15156,8 +15085,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.5,
-                "growth": 6.6,
-                "potential": 76,
+                "growth": 3.2,
+                "potential": 70,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -15172,8 +15101,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.5,
-                "growth": 7.8,
-                "potential": 78,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15188,8 +15117,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 8.7,
-                "potential": 79,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15204,8 +15133,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 77,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15220,8 +15149,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.6,
-                "growth": 6.3,
-                "potential": 75,
+                "growth": 2.9,
+                "potential": 68,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15236,8 +15165,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 77,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15252,8 +15181,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.1,
-                "growth": 8.1,
-                "potential": 78,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15268,8 +15197,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 6.9,
-                "potential": 76,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15284,8 +15213,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 77,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15300,8 +15229,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 8.7,
-                "potential": 79,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15312,12 +15241,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 112
+                "rank": 114
             },
             "education": {
                 "size": 1,
-                "growth": 8.1,
-                "potential": 78,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15331,7 +15260,6 @@ const COUNTRIES = {
                 "rank": 114
             }
         },
-        "gdp_growth_pct": 11.5,
         "inflation_pct": 5.0,
         "unemployment_pct": 3.5,
         "trade_pct_gdp": 130.1,
@@ -15352,8 +15280,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 3.5,
-                "growth": 7.1,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15368,8 +15296,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 20.6,
-                "growth": 4.4,
-                "potential": 75,
+                "growth": 3.2,
+                "potential": 72,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -15384,8 +15312,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.2,
-                "growth": 5.6,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15400,8 +15328,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.7,
-                "growth": 6.5,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15416,8 +15344,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.9,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15432,8 +15360,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 7.7,
-                "growth": 4.1,
-                "potential": 73,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15448,8 +15376,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.8,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15464,8 +15392,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.8,
-                "growth": 5.9,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15480,8 +15408,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.9,
-                "growth": 4.7,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15496,8 +15424,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.1,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15511,9 +15439,9 @@ const COUNTRIES = {
                 "rank": 90
             },
             "tourism": {
-                "size": 1.1,
-                "growth": 6.5,
-                "potential": 75,
+                "size": 1,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15524,12 +15452,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 79
+                "rank": 115
             },
             "education": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -15543,7 +15471,6 @@ const COUNTRIES = {
                 "rank": 115
             }
         },
-        "gdp_growth_pct": 6.0,
         "inflation_pct": 0.8,
         "unemployment_pct": 0.3,
         "trade_pct_gdp": 128.8,
@@ -15564,8 +15491,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 209.2,
-                "growth": 5.1,
-                "potential": 89,
+                "growth": 5.4,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15580,7 +15507,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 803.7,
-                "growth": 2.4,
+                "growth": 2.7,
                 "potential": 86,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -15596,7 +15523,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 131.7,
-                "growth": 3.6,
+                "growth": 3.9,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -15612,8 +15539,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 130.6,
-                "growth": 4.5,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15628,8 +15555,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 75.2,
-                "growth": 3.3,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15644,8 +15571,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 26.8,
-                "growth": 2.1,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15660,8 +15587,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 73.4,
-                "growth": 3.3,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15676,8 +15603,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 112.8,
-                "growth": 3.9,
-                "potential": 86,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15692,8 +15619,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 75.2,
-                "growth": 2.7,
-                "potential": 83,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15708,7 +15635,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 45.1,
-                "growth": 3.3,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -15723,9 +15650,9 @@ const COUNTRIES = {
                 "rank": 10
             },
             "tourism": {
-                "size": 11.8,
-                "growth": 4.5,
-                "potential": 84,
+                "size": 37.6,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15736,12 +15663,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 24
+                "rank": 13
             },
             "education": {
                 "size": 51.9,
-                "growth": 3.9,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15755,7 +15682,6 @@ const COUNTRIES = {
                 "rank": 13
             }
         },
-        "gdp_growth_pct": 2.2,
         "inflation_pct": 2.3,
         "unemployment_pct": 2.8,
         "trade_pct_gdp": 85.1,
@@ -15776,8 +15702,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 8.0,
-                "growth": 4.2,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15792,8 +15718,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 12.8,
-                "growth": 1.5,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 81,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -15808,8 +15734,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 11.3,
-                "growth": 2.7,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15824,8 +15750,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 6.4,
-                "growth": 3.6,
-                "potential": 82,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15840,8 +15766,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 6.4,
-                "growth": 2.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15856,8 +15782,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 1.2,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15872,8 +15798,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 4.8,
-                "growth": 2.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15888,8 +15814,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 9.7,
-                "growth": 3.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15904,8 +15830,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 6.4,
-                "growth": 1.8,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15920,8 +15846,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 3.2,
-                "growth": 2.4,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15935,9 +15861,9 @@ const COUNTRIES = {
                 "rank": 57
             },
             "tourism": {
-                "size": 1,
-                "growth": 3.6,
-                "potential": 79,
+                "size": 3.2,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15948,12 +15874,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 113
+                "rank": 59
             },
             "education": {
                 "size": 6.1,
-                "growth": 3.0,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -15967,7 +15893,6 @@ const COUNTRIES = {
                 "rank": 51
             }
         },
-        "gdp_growth_pct": -1.5,
         "inflation_pct": 2.9,
         "unemployment_pct": 2.2,
         "trade_pct_gdp": 94.0,
@@ -15988,8 +15913,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.2,
-                "growth": 6.4,
-                "potential": 75,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16004,8 +15929,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.4,
-                "growth": 3.7,
-                "potential": 71,
+                "growth": 3.2,
+                "potential": 70,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -16020,8 +15945,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.2,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16036,8 +15961,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 74,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16052,8 +15977,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16068,8 +15993,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.8,
-                "growth": 3.4,
-                "potential": 70,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16084,8 +16009,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16100,8 +16025,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16116,8 +16041,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 70,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16132,8 +16057,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16148,8 +16073,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 74,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16160,12 +16085,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 114
+                "rank": 116
             },
             "education": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16179,7 +16104,6 @@ const COUNTRIES = {
                 "rank": 116
             }
         },
-        "gdp_growth_pct": 4.1,
         "inflation_pct": 23.1,
         "unemployment_pct": 1.2,
         "internet_users_pct": 65.6,
@@ -16199,8 +16123,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.5,
-                "growth": 4.7,
-                "potential": 72,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16215,8 +16139,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 2.0,
-                "potential": 66,
+                "growth": 3.2,
+                "potential": 68,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -16231,8 +16155,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.1,
-                "growth": 3.2,
-                "potential": 69,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16247,8 +16171,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.4,
-                "growth": 4.1,
-                "potential": 71,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16263,8 +16187,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.2,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16279,8 +16203,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.3,
-                "growth": 1.7,
-                "potential": 66,
+                "growth": 2.9,
+                "potential": 68,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16295,8 +16219,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16311,8 +16235,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.8,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16327,8 +16251,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.2,
-                "growth": 2.3,
-                "potential": 67,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16343,8 +16267,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 68,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16358,9 +16282,9 @@ const COUNTRIES = {
                 "rank": 115
             },
             "tourism": {
-                "size": 2.4,
-                "growth": 4.1,
-                "potential": 71,
+                "size": 1,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16371,12 +16295,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 52
+                "rank": 117
             },
             "education": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 69,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -16390,7 +16314,6 @@ const COUNTRIES = {
                 "rank": 117
             }
         },
-        "gdp_growth_pct": -5.2,
         "inflation_pct": 45.2,
         "unemployment_pct": 11.0,
         "trade_pct_gdp": 87.9,
@@ -16411,8 +16334,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.5,
-                "growth": 5.9,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16427,8 +16350,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.9,
-                "growth": 3.2,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 76,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -16443,8 +16366,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.5,
-                "growth": 4.4,
-                "potential": 78,
+                "growth": 3.9,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16459,8 +16382,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.1,
-                "growth": 5.3,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16475,8 +16398,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.0,
-                "growth": 4.1,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16491,8 +16414,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16507,8 +16430,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.5,
-                "growth": 4.1,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16523,8 +16446,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.0,
-                "growth": 4.7,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16539,8 +16462,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.0,
-                "growth": 3.5,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16555,8 +16478,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16571,8 +16494,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16583,12 +16506,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 115
+                "rank": 118
             },
             "education": {
                 "size": 1,
-                "growth": 4.7,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16602,7 +16525,6 @@ const COUNTRIES = {
                 "rank": 118
             }
         },
-        "gdp_growth_pct": 4.2,
         "inflation_pct": 2.1,
         "unemployment_pct": 19.1,
         "trade_pct_gdp": 139.0,
@@ -16623,8 +16545,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.5,
-                "growth": 6.2,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16639,8 +16561,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 17.4,
-                "growth": 3.5,
-                "potential": 79,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -16655,8 +16577,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.0,
-                "growth": 4.7,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16671,8 +16593,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.9,
-                "growth": 5.6,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16687,8 +16609,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.0,
-                "growth": 4.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16703,8 +16625,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 15.0,
-                "growth": 3.2,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16719,8 +16641,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.0,
-                "growth": 4.4,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16735,8 +16657,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 7.8,
-                "growth": 5.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16751,8 +16673,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.0,
-                "growth": 3.8,
-                "potential": 77,
+                "growth": 3.0,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16767,8 +16689,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.0,
-                "growth": 4.4,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16782,8 +16704,8 @@ const COUNTRIES = {
                 "rank": 71
             },
             "tourism": {
-                "size": 1.1,
-                "growth": 5.6,
+                "size": 2.0,
+                "growth": 4.8,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -16795,12 +16717,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 80
+                "rank": 76
             },
             "education": {
                 "size": 1.2,
-                "growth": 5.0,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -16814,7 +16736,6 @@ const COUNTRIES = {
                 "rank": 89
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": -0.4,
         "unemployment_pct": 4.2,
         "trade_pct_gdp": 42.1,
@@ -17007,7 +16928,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 58
+                "rank": 71
             },
             "education": {
                 "size": 2.4,
@@ -17026,7 +16947,6 @@ const COUNTRIES = {
                 "rank": 68
             }
         },
-        "gdp_growth_pct": 3.0,
         "inflation_pct": 0.7,
         "unemployment_pct": 6.9,
         "trade_pct_gdp": 140.9,
@@ -17047,8 +16967,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.7,
-                "growth": 4.3,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17063,8 +16983,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.1,
-                "growth": 1.6,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -17079,8 +16999,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.8,
-                "growth": 2.8,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17095,8 +17015,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 4.4,
-                "growth": 3.7,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17111,8 +17031,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.1,
-                "growth": 2.5,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17127,8 +17047,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 1.3,
-                "potential": 75,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17143,8 +17063,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.6,
-                "growth": 2.5,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17159,8 +17079,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.6,
-                "growth": 3.1,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17175,8 +17095,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.7,
-                "growth": 1.9,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17191,8 +17111,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.9,
-                "growth": 2.5,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17206,9 +17126,9 @@ const COUNTRIES = {
                 "rank": 74
             },
             "tourism": {
-                "size": 5.8,
-                "growth": 3.7,
-                "potential": 82,
+                "size": 2.4,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17219,12 +17139,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 35
+                "rank": 67
             },
             "education": {
                 "size": 2.2,
-                "growth": 3.1,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17238,7 +17158,6 @@ const COUNTRIES = {
                 "rank": 72
             }
         },
-        "gdp_growth_pct": 0.4,
         "inflation_pct": 2.1,
         "unemployment_pct": 6.4,
         "trade_pct_gdp": 351.3,
@@ -17259,8 +17178,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.2,
-                "growth": 4.4,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17275,8 +17194,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.0,
-                "growth": 1.7,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -17291,8 +17210,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.7,
-                "growth": 2.9,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17307,8 +17226,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.6,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17323,8 +17242,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.0,
-                "growth": 2.6,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17339,8 +17258,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.1,
-                "growth": 1.4,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17355,8 +17274,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.7,
-                "growth": 2.6,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17371,8 +17290,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.7,
-                "growth": 3.2,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17387,8 +17306,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.8,
-                "growth": 2.0,
-                "potential": 77,
+                "growth": 3.0,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17403,8 +17322,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.6,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17419,8 +17338,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1.2,
-                "growth": 3.8,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17431,12 +17350,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 76
+                "rank": 88
             },
             "education": {
                 "size": 1.2,
-                "growth": 3.2,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -17450,7 +17369,6 @@ const COUNTRIES = {
                 "rank": 90
             }
         },
-        "gdp_growth_pct": 0.5,
         "inflation_pct": 1.3,
         "unemployment_pct": 6.9,
         "trade_pct_gdp": 127.0,
@@ -17471,8 +17389,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 8.1,
-                "growth": 6.4,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 77,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17487,8 +17405,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 24.8,
-                "growth": 3.7,
-                "potential": 74,
+                "growth": 3.2,
+                "potential": 73,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -17503,8 +17421,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 11.4,
-                "growth": 4.9,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17519,8 +17437,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 7.9,
-                "growth": 5.8,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17535,8 +17453,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 6.5,
-                "growth": 4.6,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17551,8 +17469,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 17.3,
-                "growth": 3.4,
-                "potential": 73,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17567,8 +17485,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 4.9,
-                "growth": 4.6,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17583,8 +17501,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 9.7,
-                "growth": 5.2,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17599,8 +17517,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 6.5,
-                "growth": 4.0,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17615,8 +17533,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 3.2,
-                "growth": 4.6,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17630,9 +17548,9 @@ const COUNTRIES = {
                 "rank": 58
             },
             "tourism": {
-                "size": 4.5,
-                "growth": 5.8,
-                "potential": 76,
+                "size": 3.2,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17643,12 +17561,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 41
+                "rank": 60
             },
             "education": {
                 "size": 5.6,
-                "growth": 5.2,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -17662,7 +17580,6 @@ const COUNTRIES = {
                 "rank": 53
             }
         },
-        "gdp_growth_pct": 4.4,
         "inflation_pct": 1.0,
         "unemployment_pct": 9.1,
         "trade_pct_gdp": 91.3,
@@ -17683,8 +17600,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17699,8 +17616,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.5,
-                "growth": 1.6,
-                "potential": 72,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -17715,8 +17632,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.5,
-                "growth": 2.8,
-                "potential": 74,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17731,8 +17648,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 75,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17747,8 +17664,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.5,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17763,8 +17680,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.3,
-                "growth": 1.3,
-                "potential": 71,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17779,8 +17696,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.5,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17795,8 +17712,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.1,
-                "growth": 3.1,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17811,8 +17728,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 1.9,
-                "potential": 72,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17827,8 +17744,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.5,
-                "potential": 73,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17843,8 +17760,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 75,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17855,12 +17772,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 116
+                "rank": 119
             },
             "education": {
                 "size": 1,
-                "growth": 3.1,
-                "potential": 74,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -17874,7 +17791,6 @@ const COUNTRIES = {
                 "rank": 119
             }
         },
-        "gdp_growth_pct": 0.3,
         "inflation_pct": 4.7,
         "unemployment_pct": 1.4,
         "trade_pct_gdp": 88.9,
@@ -17895,8 +17811,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.4,
-                "potential": 63,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -17911,8 +17827,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.3,
-                "growth": 3.7,
-                "potential": 58,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -17927,8 +17843,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.2,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -17943,8 +17859,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -17959,8 +17875,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -17975,8 +17891,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.9,
-                "growth": 3.4,
-                "potential": 59,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -17991,8 +17907,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18007,8 +17923,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.1,
-                "growth": 5.2,
-                "potential": 61,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18023,8 +17939,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 58,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18039,8 +17955,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18055,8 +17971,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18067,12 +17983,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 117
+                "rank": 120
             },
             "education": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18086,7 +18002,6 @@ const COUNTRIES = {
                 "rank": 120
             }
         },
-        "gdp_growth_pct": 4.3,
         "inflation_pct": 7.6,
         "unemployment_pct": 3.1,
         "trade_pct_gdp": 57.5,
@@ -18107,8 +18022,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 91.7,
-                "growth": 4.8,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18123,8 +18038,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 368.9,
-                "growth": 2.1,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 81,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -18139,8 +18054,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 128.4,
-                "growth": 3.3,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18155,8 +18070,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 80.8,
-                "growth": 4.2,
-                "potential": 82,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18171,8 +18086,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 73.4,
-                "growth": 3.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18187,8 +18102,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 71.0,
-                "growth": 1.8,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18203,8 +18118,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 55.0,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18219,8 +18134,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 110.1,
-                "growth": 3.6,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18235,8 +18150,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 73.4,
-                "growth": 2.4,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18251,8 +18166,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 36.7,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18266,9 +18181,9 @@ const COUNTRIES = {
                 "rank": 14
             },
             "tourism": {
-                "size": 11.4,
-                "growth": 4.2,
-                "potential": 80,
+                "size": 36.7,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18279,12 +18194,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 25
+                "rank": 14
             },
             "education": {
                 "size": 44.7,
-                "growth": 3.6,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18298,7 +18213,6 @@ const COUNTRIES = {
                 "rank": 15
             }
         },
-        "gdp_growth_pct": 1.5,
         "inflation_pct": 4.7,
         "unemployment_pct": 2.7,
         "trade_pct_gdp": 75.9,
@@ -18319,7 +18233,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.7,
+                "growth": 5.4,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18335,7 +18249,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.4,
-                "growth": 3.0,
+                "growth": 2.7,
                 "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -18351,8 +18265,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.5,
-                "growth": 4.2,
-                "potential": 77,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18367,7 +18281,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.1,
-                "growth": 5.1,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18383,8 +18297,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.9,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18399,7 +18313,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.7,
+                "growth": 2.4,
                 "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18415,8 +18329,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.9,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18431,7 +18345,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.1,
-                "growth": 4.5,
+                "growth": 4.2,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18447,8 +18361,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.3,
-                "potential": 75,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18463,8 +18377,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.9,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18479,7 +18393,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.1,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18491,12 +18405,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 118
+                "rank": 121
             },
             "education": {
                 "size": 1,
-                "growth": 4.5,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -18510,7 +18424,6 @@ const COUNTRIES = {
                 "rank": 121
             }
         },
-        "gdp_growth_pct": 3.8,
         "inflation_pct": 3.5,
         "unemployment_pct": 12.3,
         "trade_pct_gdp": 136.1,
@@ -18531,8 +18444,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.3,
-                "growth": 6.7,
-                "potential": 64,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18547,8 +18460,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.9,
-                "growth": 4.0,
-                "potential": 59,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -18563,8 +18476,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.9,
-                "growth": 5.2,
-                "potential": 61,
+                "growth": 4.4,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18579,8 +18492,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 6.1,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18595,8 +18508,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.1,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18611,8 +18524,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 8.7,
-                "growth": 3.7,
-                "potential": 60,
+                "growth": 2.9,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18627,8 +18540,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18643,8 +18556,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.6,
-                "growth": 5.5,
-                "potential": 62,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18659,8 +18572,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.1,
-                "growth": 4.3,
-                "potential": 59,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18675,8 +18588,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18691,8 +18604,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.1,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18703,12 +18616,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 119
+                "rank": 122
             },
             "education": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 61,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -18722,7 +18635,6 @@ const COUNTRIES = {
                 "rank": 122
             }
         },
-        "gdp_growth_pct": 5.0,
         "inflation_pct": 3.2,
         "unemployment_pct": 2.9,
         "trade_pct_gdp": 49.9,
@@ -18743,8 +18655,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.8,
-                "growth": 4.7,
-                "potential": 74,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18759,8 +18671,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 30.9,
-                "growth": 2.0,
-                "potential": 70,
+                "growth": 3.2,
+                "potential": 73,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -18775,8 +18687,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 5.4,
-                "growth": 3.2,
-                "potential": 71,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18791,8 +18703,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.7,
-                "growth": 4.1,
-                "potential": 71,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18807,8 +18719,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.1,
-                "growth": 2.9,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18823,8 +18735,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 19.4,
-                "growth": 1.7,
-                "potential": 69,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18839,8 +18751,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.0,
-                "growth": 2.9,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18855,8 +18767,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.6,
-                "growth": 3.5,
-                "potential": 71,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18871,8 +18783,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.1,
-                "growth": 2.3,
-                "potential": 68,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18887,8 +18799,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.8,
-                "growth": 2.9,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18902,9 +18814,9 @@ const COUNTRIES = {
                 "rank": 75
             },
             "tourism": {
-                "size": 2.5,
-                "growth": 4.1,
-                "potential": 71,
+                "size": 1.5,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18915,12 +18827,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 50
+                "rank": 86
             },
             "education": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 69,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -18934,7 +18846,6 @@ const COUNTRIES = {
                 "rank": 123
             }
         },
-        "gdp_growth_pct": -1.0,
         "inflation_pct": 8.8,
         "unemployment_pct": 2.9,
         "internet_users_pct": 45.4,
@@ -18954,7 +18865,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.5,
+                "growth": 5.4,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -18970,8 +18881,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 2.8,
-                "potential": 74,
+                "growth": 2.7,
+                "potential": 73,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -18986,7 +18897,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 4.0,
+                "growth": 3.9,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19002,7 +18913,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19018,7 +18929,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19034,7 +18945,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19050,7 +18961,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19066,8 +18977,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19082,7 +18993,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19098,7 +19009,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19114,7 +19025,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -19126,12 +19037,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 120
+                "rank": 123
             },
             "education": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19145,7 +19056,6 @@ const COUNTRIES = {
                 "rank": 124
             }
         },
-        "gdp_growth_pct": 3.2,
         "inflation_pct": 3.3,
         "unemployment_pct": 13.2,
         "trade_pct_gdp": 109.9,
@@ -19166,8 +19076,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.8,
-                "growth": 6.2,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19182,8 +19092,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.1,
-                "growth": 3.5,
-                "potential": 76,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -19198,8 +19108,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.7,
-                "growth": 4.7,
-                "potential": 78,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19214,8 +19124,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.2,
-                "growth": 5.6,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19230,8 +19140,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19246,8 +19156,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.7,
-                "growth": 3.2,
-                "potential": 75,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19262,8 +19172,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19278,8 +19188,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.4,
-                "growth": 5.0,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19294,8 +19204,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19310,8 +19220,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19326,8 +19236,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.6,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19338,12 +19248,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 121
+                "rank": 124
             },
             "education": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19357,7 +19267,6 @@ const COUNTRIES = {
                 "rank": 125
             }
         },
-        "gdp_growth_pct": 5.1,
         "inflation_pct": 6.2,
         "unemployment_pct": 5.2,
         "trade_pct_gdp": 138.4,
@@ -19378,8 +19287,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.1,
-                "growth": 5.6,
-                "potential": 61,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19394,8 +19303,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.5,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -19410,7 +19319,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.6,
-                "growth": 4.1,
+                "growth": 4.4,
                 "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19426,7 +19335,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.6,
-                "growth": 5.0,
+                "growth": 5.3,
                 "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19442,7 +19351,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.8,
+                "growth": 4.1,
                 "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19458,8 +19367,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.7,
-                "growth": 2.6,
-                "potential": 57,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19474,7 +19383,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.8,
+                "growth": 4.1,
                 "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19490,8 +19399,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.4,
-                "growth": 4.4,
-                "potential": 59,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19506,8 +19415,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 56,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19522,7 +19431,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.8,
+                "growth": 4.1,
                 "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19538,8 +19447,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 60,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -19550,11 +19459,11 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 122
+                "rank": 125
             },
             "education": {
                 "size": 1,
-                "growth": 4.4,
+                "growth": 4.7,
                 "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -19569,7 +19478,6 @@ const COUNTRIES = {
                 "rank": 126
             }
         },
-        "gdp_growth_pct": 2.2,
         "inflation_pct": 4.1,
         "unemployment_pct": 6.7,
         "trade_pct_gdp": 93.9,
@@ -19590,8 +19498,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 7.1,
-                "potential": 76,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19606,8 +19514,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 3.2,
+                "potential": 68,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -19622,8 +19530,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 5.6,
-                "potential": 73,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19638,8 +19546,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 6.5,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19654,8 +19562,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19670,8 +19578,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.1,
-                "growth": 4.1,
-                "potential": 71,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19686,8 +19594,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19702,8 +19610,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19718,8 +19626,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.7,
-                "potential": 71,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19734,8 +19642,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19750,8 +19658,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.5,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19762,12 +19670,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 123
+                "rank": 126
             },
             "education": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -19781,7 +19689,6 @@ const COUNTRIES = {
                 "rank": 127
             }
         },
-        "gdp_growth_pct": 5.9,
         "inflation_pct": 2.5,
         "unemployment_pct": 10.3,
         "trade_pct_gdp": 92.4,
@@ -19802,8 +19709,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 80,
+                "growth": 5.4,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19818,8 +19725,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.7,
-                "growth": 3.2,
-                "potential": 75,
+                "growth": 2.7,
+                "potential": 74,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -19834,8 +19741,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.1,
-                "growth": 4.4,
-                "potential": 77,
+                "growth": 3.9,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19850,8 +19757,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19866,8 +19773,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19882,8 +19789,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19898,8 +19805,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19914,8 +19821,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 4.7,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19930,8 +19837,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 75,
+                "growth": 3.0,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19946,8 +19853,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19962,8 +19869,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.3,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19974,12 +19881,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 124
+                "rank": 127
             },
             "education": {
                 "size": 1,
-                "growth": 4.7,
-                "potential": 77,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -19993,7 +19900,6 @@ const COUNTRIES = {
                 "rank": 128
             }
         },
-        "gdp_growth_pct": 4.2,
         "inflation_pct": 3.6,
         "unemployment_pct": 5.5,
         "trade_pct_gdp": 138.9,
@@ -20014,8 +19920,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 5.4,
-                "potential": 61,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20030,8 +19936,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.2,
-                "growth": 2.7,
-                "potential": 56,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -20046,8 +19952,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 3.9,
-                "potential": 58,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20062,8 +19968,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20078,8 +19984,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20094,8 +20000,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.6,
-                "growth": 2.4,
-                "potential": 56,
+                "growth": 2.9,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20110,8 +20016,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20126,8 +20032,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20142,8 +20048,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.0,
-                "potential": 56,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20158,8 +20064,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20174,8 +20080,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20186,12 +20092,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 125
+                "rank": 128
             },
             "education": {
                 "size": 1,
-                "growth": 4.2,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20205,7 +20111,6 @@ const COUNTRIES = {
                 "rank": 129
             }
         },
-        "gdp_growth_pct": 1.7,
         "inflation_pct": 32.2,
         "unemployment_pct": 5.1,
         "trade_pct_gdp": 47.9,
@@ -20226,8 +20131,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 31.7,
-                "growth": 6.3,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20242,8 +20147,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 152.0,
-                "growth": 3.6,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 80,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -20258,8 +20163,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 29.6,
-                "growth": 4.8,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20274,8 +20179,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 13.4,
-                "growth": 5.7,
-                "potential": 83,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20290,8 +20195,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 16.9,
-                "growth": 4.5,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20306,8 +20211,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 34.4,
-                "growth": 3.3,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20322,8 +20227,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 16.5,
-                "growth": 4.5,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20338,8 +20243,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 25.3,
-                "growth": 5.1,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20354,8 +20259,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 16.9,
-                "growth": 3.9,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20370,8 +20275,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 10.1,
-                "growth": 4.5,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20385,9 +20290,9 @@ const COUNTRIES = {
                 "rank": 33
             },
             "tourism": {
-                "size": 3.4,
-                "growth": 5.7,
-                "potential": 81,
+                "size": 8.4,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20398,12 +20303,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 42
+                "rank": 40
             },
             "education": {
                 "size": 9.2,
-                "growth": 5.1,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -20417,7 +20322,6 @@ const COUNTRIES = {
                 "rank": 38
             }
         },
-        "gdp_growth_pct": 5.2,
         "inflation_pct": 1.8,
         "unemployment_pct": 3.8,
         "trade_pct_gdp": 137.8,
@@ -20438,7 +20342,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.2,
+                "growth": 5.9,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20454,7 +20358,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.4,
-                "growth": 3.5,
+                "growth": 3.2,
                 "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
@@ -20470,7 +20374,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 4.7,
+                "growth": 4.4,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20486,7 +20390,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20502,8 +20406,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20518,7 +20422,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 3.2,
+                "growth": 2.9,
                 "potential": 68,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20534,8 +20438,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20550,8 +20454,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20566,8 +20470,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 70,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20582,8 +20486,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20598,7 +20502,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20610,12 +20514,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 126
+                "rank": 129
             },
             "education": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20629,7 +20533,6 @@ const COUNTRIES = {
                 "rank": 130
             }
         },
-        "gdp_growth_pct": 3.8,
         "inflation_pct": 4.2,
         "unemployment_pct": 19.2,
         "trade_pct_gdp": 108.0,
@@ -20650,8 +20553,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 8.0,
-                "potential": 66,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20666,8 +20569,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.4,
-                "growth": 5.3,
-                "potential": 61,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -20682,8 +20585,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.4,
-                "growth": 6.5,
-                "potential": 63,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20698,8 +20601,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 7.4,
-                "potential": 65,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20714,8 +20617,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 6.2,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20730,8 +20633,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.4,
-                "growth": 5.0,
-                "potential": 63,
+                "growth": 2.9,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20746,8 +20649,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 6.2,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20762,8 +20665,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.2,
-                "growth": 6.8,
-                "potential": 64,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20778,8 +20681,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 5.6,
-                "potential": 61,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20794,8 +20697,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 6.2,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20810,8 +20713,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 7.4,
-                "potential": 65,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20822,12 +20725,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 127
+                "rank": 130
             },
             "education": {
                 "size": 1,
-                "growth": 6.8,
-                "potential": 64,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -20841,7 +20744,6 @@ const COUNTRIES = {
                 "rank": 131
             }
         },
-        "gdp_growth_pct": 8.3,
         "inflation_pct": 9.1,
         "unemployment_pct": 0.4,
         "trade_pct_gdp": 24.4,
@@ -20862,8 +20764,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 12.6,
-                "growth": 6.3,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 77,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20878,8 +20780,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 21.8,
-                "growth": 3.6,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 72,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -20894,7 +20796,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 17.7,
-                "growth": 4.8,
+                "growth": 4.4,
                 "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -20910,8 +20812,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 8.5,
-                "growth": 5.7,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20926,8 +20828,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 10.1,
-                "growth": 4.5,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20942,8 +20844,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 65.3,
-                "growth": 3.3,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20958,8 +20860,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 7.6,
-                "growth": 4.5,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20974,8 +20876,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 15.1,
-                "growth": 5.1,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -20990,8 +20892,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 10.1,
-                "growth": 3.9,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21006,8 +20908,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.0,
-                "growth": 4.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21021,9 +20923,9 @@ const COUNTRIES = {
                 "rank": 53
             },
             "tourism": {
-                "size": 1.3,
-                "growth": 5.7,
-                "potential": 74,
+                "size": 5.0,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21034,12 +20936,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 74
+                "rank": 54
             },
             "education": {
                 "size": 1,
-                "growth": 5.1,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21053,7 +20955,6 @@ const COUNTRIES = {
                 "rank": 132
             }
         },
-        "gdp_growth_pct": 4.1,
         "inflation_pct": 33.2,
         "unemployment_pct": 3.0,
         "internet_users_pct": 41.2,
@@ -21073,7 +20974,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.1,
+                "growth": 5.9,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21089,7 +20990,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.6,
-                "growth": 3.4,
+                "growth": 3.2,
                 "potential": 70,
                 "oppo": [
                     "노동집약적 제조 기회",
@@ -21105,8 +21006,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.4,
-                "growth": 4.6,
-                "potential": 72,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21121,7 +21022,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.3,
-                "growth": 5.5,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21137,8 +21038,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21153,8 +21054,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.9,
-                "growth": 3.1,
-                "potential": 70,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21169,8 +21070,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21185,7 +21086,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.2,
-                "growth": 4.9,
+                "growth": 4.7,
                 "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21201,7 +21102,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.7,
+                "growth": 3.5,
                 "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21217,8 +21118,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21233,7 +21134,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.5,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21245,12 +21146,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 128
+                "rank": 131
             },
             "education": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21264,7 +21165,6 @@ const COUNTRIES = {
                 "rank": 133
             }
         },
-        "gdp_growth_pct": 3.6,
         "inflation_pct": 4.6,
         "unemployment_pct": 5.0,
         "trade_pct_gdp": 99.1,
@@ -21285,8 +21185,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 60.4,
-                "growth": 4.6,
-                "potential": 87,
+                "growth": 5.4,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21301,8 +21201,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 139.2,
-                "growth": 1.9,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -21317,8 +21217,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 101.4,
-                "growth": 3.1,
-                "potential": 84,
+                "growth": 3.9,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21333,8 +21233,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 96.6,
-                "growth": 4.0,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21349,8 +21249,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 53.1,
-                "growth": 2.8,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21365,8 +21265,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 21.2,
-                "growth": 1.6,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21381,8 +21281,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 47.1,
-                "growth": 2.8,
-                "potential": 83,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21397,8 +21297,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 72.4,
-                "growth": 3.4,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21413,8 +21313,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 48.3,
-                "growth": 2.2,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21429,23 +21329,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 24.1,
-                "growth": 2.8,
-                "potential": 82,
-                "oppo": [
-                    "AI/ML 투자 확대",
-                    "클라우드 인프라 성장",
-                    "사이버보안 수요 증가"
-                ],
-                "risk": [
-                    "규제 강화 리스크",
-                    "인재 확보 경쟁",
-                    "기술 패권 경쟁"
-                ],
-                "rank": 19
-            },
-            "tourism": {
-                "size": 14.2,
-                "growth": 4.0,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -21459,10 +21343,26 @@ const COUNTRIES = {
                 ],
                 "rank": 19
             },
+            "tourism": {
+                "size": 31.4,
+                "growth": 4.8,
+                "potential": 86,
+                "oppo": [
+                    "AI/ML 투자 확대",
+                    "클라우드 인프라 성장",
+                    "사이버보안 수요 증가"
+                ],
+                "risk": [
+                    "규제 강화 리스크",
+                    "인재 확보 경쟁",
+                    "기술 패권 경쟁"
+                ],
+                "rank": 17
+            },
             "education": {
                 "size": 37.4,
-                "growth": 3.4,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21476,7 +21376,6 @@ const COUNTRIES = {
                 "rank": 16
             }
         },
-        "gdp_growth_pct": 1.1,
         "inflation_pct": 3.3,
         "unemployment_pct": 3.7,
         "trade_pct_gdp": 156.5,
@@ -21497,8 +21396,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 25.0,
-                "growth": 4.8,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21513,8 +21412,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 31.8,
-                "growth": 2.1,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -21529,8 +21428,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 42.1,
-                "growth": 3.3,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21545,8 +21444,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 37.8,
-                "growth": 4.2,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21561,8 +21460,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 22.0,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21577,8 +21476,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 8.5,
-                "growth": 1.8,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21593,8 +21492,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 19.5,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21609,8 +21508,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 30.1,
-                "growth": 3.6,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21625,8 +21524,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 20.0,
-                "growth": 2.4,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21641,8 +21540,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 10.0,
-                "growth": 3.0,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21656,9 +21555,9 @@ const COUNTRIES = {
                 "rank": 34
             },
             "tourism": {
-                "size": 3.3,
-                "growth": 4.2,
-                "potential": 82,
+                "size": 13.0,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21669,12 +21568,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 43
+                "rank": 26
             },
             "education": {
                 "size": 18.7,
-                "growth": 3.6,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21688,7 +21587,6 @@ const COUNTRIES = {
                 "rank": 24
             }
         },
-        "gdp_growth_pct": 1.4,
         "inflation_pct": 3.2,
         "unemployment_pct": 4,
         "trade_pct_gdp": 79.6,
@@ -21709,8 +21607,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.8,
-                "growth": 6.2,
-                "potential": 76,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21725,8 +21623,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.2,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 3.2,
+                "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -21741,8 +21639,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.0,
-                "growth": 4.7,
-                "potential": 73,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21757,7 +21655,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21773,7 +21671,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.7,
-                "growth": 4.4,
+                "growth": 4.1,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21789,8 +21687,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 16.9,
-                "growth": 3.2,
-                "potential": 72,
+                "growth": 2.9,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21805,7 +21703,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.3,
-                "growth": 4.4,
+                "growth": 4.1,
                 "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21821,8 +21719,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.4,
-                "growth": 5.0,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21837,7 +21735,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.7,
-                "growth": 3.8,
+                "growth": 3.5,
                 "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21853,8 +21751,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21869,7 +21767,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -21881,12 +21779,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 129
+                "rank": 132
             },
             "education": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -21900,7 +21798,6 @@ const COUNTRIES = {
                 "rank": 134
             }
         },
-        "gdp_growth_pct": 3.7,
         "unemployment_pct": 10.5,
         "trade_pct_gdp": 40.2,
         "internet_users_pct": 46.3,
@@ -21920,8 +21817,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 19.6,
-                "growth": 4.2,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21936,8 +21833,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 34.6,
-                "growth": 1.5,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -21952,8 +21849,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 18.3,
-                "growth": 2.7,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21968,8 +21865,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 21.0,
-                "growth": 3.6,
-                "potential": 83,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -21984,8 +21881,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 10.5,
-                "growth": 2.4,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22000,8 +21897,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 10.5,
-                "growth": 1.2,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22016,8 +21913,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 10.2,
-                "growth": 2.4,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22032,8 +21929,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 15.7,
-                "growth": 3.0,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22048,8 +21945,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 10.5,
-                "growth": 1.8,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22064,8 +21961,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 6.3,
-                "growth": 2.4,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22079,9 +21976,9 @@ const COUNTRIES = {
                 "rank": 45
             },
             "tourism": {
-                "size": 11.0,
-                "growth": 3.6,
-                "potential": 82,
+                "size": 5.2,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22092,12 +21989,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 26
+                "rank": 52
             },
             "education": {
                 "size": 8.8,
-                "growth": 3.0,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22111,7 +22008,6 @@ const COUNTRIES = {
                 "rank": 40
             }
         },
-        "gdp_growth_pct": -0.9,
         "inflation_pct": 2.9,
         "unemployment_pct": 4.7,
         "trade_pct_gdp": 50.7,
@@ -22132,8 +22028,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 5.4,
-                "growth": 4.8,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22148,8 +22044,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 10.7,
-                "growth": 2.1,
-                "potential": 79,
+                "growth": 2.7,
+                "potential": 80,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -22164,8 +22060,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.5,
-                "growth": 3.3,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22180,8 +22076,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.0,
-                "growth": 4.2,
-                "potential": 82,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22196,8 +22092,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.3,
-                "growth": 3.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22212,8 +22108,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.8,
-                "growth": 1.8,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22228,8 +22124,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.2,
-                "growth": 3.0,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22244,8 +22140,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 6.4,
-                "growth": 3.6,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22260,8 +22156,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.3,
-                "growth": 2.4,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22276,8 +22172,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.1,
-                "growth": 3.0,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22291,9 +22187,9 @@ const COUNTRIES = {
                 "rank": 70
             },
             "tourism": {
-                "size": 1,
-                "growth": 4.2,
-                "potential": 80,
+                "size": 2.1,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22304,12 +22200,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 130
+                "rank": 74
             },
             "education": {
                 "size": 2.8,
-                "growth": 3.6,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22323,7 +22219,6 @@ const COUNTRIES = {
                 "rank": 66
             }
         },
-        "gdp_growth_pct": 1.6,
         "inflation_pct": 0.6,
         "unemployment_pct": 3.2,
         "trade_pct_gdp": 114.7,
@@ -22503,9 +22398,9 @@ const COUNTRIES = {
                 "rank": 42
             },
             "tourism": {
-                "size": 1.9,
+                "size": 7.5,
                 "growth": 5.3,
-                "potential": 73,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -22516,7 +22411,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 61
+                "rank": 46
             },
             "education": {
                 "size": 4.1,
@@ -22535,7 +22430,6 @@ const COUNTRIES = {
                 "rank": 59
             }
         },
-        "gdp_growth_pct": 3.1,
         "inflation_pct": 12.6,
         "unemployment_pct": 5.5,
         "trade_pct_gdp": 27.5,
@@ -22556,7 +22450,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.3,
-                "growth": 5.3,
+                "growth": 5.4,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22572,7 +22466,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.3,
-                "growth": 2.6,
+                "growth": 2.7,
                 "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -22588,7 +22482,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.1,
-                "growth": 3.8,
+                "growth": 3.9,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22604,7 +22498,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.8,
-                "growth": 4.7,
+                "growth": 4.8,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22620,7 +22514,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.5,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22636,7 +22530,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.4,
-                "growth": 2.3,
+                "growth": 2.4,
                 "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22652,7 +22546,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.6,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22668,8 +22562,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.2,
-                "growth": 4.1,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22684,8 +22578,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.5,
-                "growth": 2.9,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -22700,7 +22594,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.7,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22715,8 +22609,8 @@ const COUNTRIES = {
                 "rank": 80
             },
             "tourism": {
-                "size": 1.8,
-                "growth": 4.7,
+                "size": 1.7,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22728,11 +22622,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 63
+                "rank": 82
             },
             "education": {
                 "size": 1.6,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -22747,7 +22641,6 @@ const COUNTRIES = {
                 "rank": 81
             }
         },
-        "gdp_growth_pct": 2.8,
         "inflation_pct": 0.7,
         "unemployment_pct": 8.5,
         "trade_pct_gdp": 83.9,
@@ -22768,8 +22661,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 14.6,
-                "growth": 5.6,
-                "potential": 83,
+                "growth": 5.4,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22784,7 +22677,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 35.7,
-                "growth": 2.9,
+                "growth": 2.7,
                 "potential": 78,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -22800,7 +22693,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 20.4,
-                "growth": 4.1,
+                "growth": 3.9,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -22816,7 +22709,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 13.2,
-                "growth": 5.0,
+                "growth": 4.8,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -22832,8 +22725,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 11.7,
-                "growth": 3.8,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22848,7 +22741,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 21.8,
-                "growth": 2.6,
+                "growth": 2.4,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -22864,7 +22757,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 8.8,
-                "growth": 3.8,
+                "growth": 3.6,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -22880,8 +22773,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 17.5,
-                "growth": 4.4,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22896,8 +22789,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 11.7,
-                "growth": 3.2,
-                "potential": 78,
+                "growth": 3.0,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22912,8 +22805,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 5.8,
-                "growth": 3.8,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22927,9 +22820,9 @@ const COUNTRIES = {
                 "rank": 49
             },
             "tourism": {
-                "size": 1.5,
-                "growth": 5.0,
-                "potential": 79,
+                "size": 5.8,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22940,11 +22833,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 71
+                "rank": 50
             },
             "education": {
                 "size": 7.6,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -22959,7 +22852,6 @@ const COUNTRIES = {
                 "rank": 48
             }
         },
-        "gdp_growth_pct": 3.5,
         "inflation_pct": 2.0,
         "unemployment_pct": 5.2,
         "trade_pct_gdp": 51.7,
@@ -22980,8 +22872,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 34.6,
-                "growth": 6.5,
-                "potential": 86,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -22996,8 +22888,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 115.8,
-                "growth": 3.8,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 80,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -23012,8 +22904,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 32.3,
-                "growth": 5.0,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23028,8 +22920,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 18.8,
-                "growth": 5.9,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23044,8 +22936,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 18.5,
-                "growth": 4.7,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23060,8 +22952,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 42.0,
-                "growth": 3.5,
-                "potential": 80,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23076,8 +22968,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 18.0,
-                "growth": 4.7,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23092,8 +22984,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 27.7,
-                "growth": 5.3,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23108,8 +23000,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 18.5,
-                "growth": 4.1,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23124,8 +23016,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 11.1,
-                "growth": 4.7,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23139,9 +23031,9 @@ const COUNTRIES = {
                 "rank": 30
             },
             "tourism": {
-                "size": 2.8,
-                "growth": 5.9,
-                "potential": 81,
+                "size": 9.2,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23152,12 +23044,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 46
+                "rank": 36
             },
             "education": {
                 "size": 10.0,
-                "growth": 5.3,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23171,7 +23063,6 @@ const COUNTRIES = {
                 "rank": 37
             }
         },
-        "gdp_growth_pct": 5.7,
         "inflation_pct": 3.2,
         "unemployment_pct": 2.2,
         "trade_pct_gdp": 65.9,
@@ -23192,8 +23083,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.3,
-                "growth": 6.3,
-                "potential": 76,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23208,8 +23099,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 69,
+                "growth": 3.2,
+                "potential": 68,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -23224,8 +23115,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.2,
-                "growth": 4.8,
-                "potential": 73,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23240,7 +23131,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.7,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -23256,8 +23147,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.2,
-                "growth": 4.5,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23272,8 +23163,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.2,
-                "growth": 3.3,
-                "potential": 71,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23288,8 +23179,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.2,
-                "growth": 4.5,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23304,8 +23195,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.8,
-                "growth": 5.1,
-                "potential": 73,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23320,8 +23211,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.2,
-                "growth": 3.9,
-                "potential": 70,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23336,8 +23227,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.5,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23352,7 +23243,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.7,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -23364,12 +23255,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 131
+                "rank": 133
             },
             "education": {
                 "size": 1,
-                "growth": 5.1,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -23383,7 +23274,6 @@ const COUNTRIES = {
                 "rank": 135
             }
         },
-        "gdp_growth_pct": 3.9,
         "inflation_pct": 0.6,
         "unemployment_pct": 2.6,
         "internet_users_pct": 18.8,
@@ -23403,7 +23293,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 46.1,
-                "growth": 5.5,
+                "growth": 5.4,
                 "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23419,7 +23309,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 156.1,
-                "growth": 2.8,
+                "growth": 2.7,
                 "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -23435,8 +23325,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 77.4,
-                "growth": 4.0,
-                "potential": 86,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23451,7 +23341,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 59.5,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23467,7 +23357,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 40.6,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23483,7 +23373,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 23.5,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23499,7 +23389,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 36.0,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23515,7 +23405,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 55.3,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23531,7 +23421,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 36.9,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23547,7 +23437,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 18.4,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23562,9 +23452,9 @@ const COUNTRIES = {
                 "rank": 21
             },
             "tourism": {
-                "size": 10.9,
-                "growth": 4.9,
-                "potential": 85,
+                "size": 24.0,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23575,11 +23465,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 28
+                "rank": 21
             },
             "education": {
                 "size": 25.1,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23594,7 +23484,6 @@ const COUNTRIES = {
                 "rank": 22
             }
         },
-        "gdp_growth_pct": 3.2,
         "inflation_pct": 3.8,
         "unemployment_pct": 2.8,
         "trade_pct_gdp": 100.0,
@@ -23615,7 +23504,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 15.8,
-                "growth": 5.3,
+                "growth": 5.4,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23631,7 +23520,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 40.3,
-                "growth": 2.6,
+                "growth": 2.7,
                 "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -23647,7 +23536,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 26.5,
-                "growth": 3.8,
+                "growth": 3.9,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23663,7 +23552,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 25.8,
-                "growth": 4.7,
+                "growth": 4.8,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23679,8 +23568,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 13.9,
-                "growth": 3.5,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23695,7 +23584,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.3,
-                "growth": 2.3,
+                "growth": 2.4,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23711,7 +23600,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 12.3,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23727,7 +23616,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 18.9,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23743,7 +23632,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 12.6,
-                "growth": 2.9,
+                "growth": 3.0,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23759,8 +23648,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 6.3,
-                "growth": 3.5,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23774,9 +23663,9 @@ const COUNTRIES = {
                 "rank": 46
             },
             "tourism": {
-                "size": 13.7,
-                "growth": 4.7,
-                "potential": 85,
+                "size": 8.2,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -23787,11 +23676,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 21
+                "rank": 42
             },
             "education": {
                 "size": 8.5,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -23806,7 +23695,6 @@ const COUNTRIES = {
                 "rank": 42
             }
         },
-        "gdp_growth_pct": 2.7,
         "inflation_pct": 2.4,
         "unemployment_pct": 6.5,
         "trade_pct_gdp": 89.3,
@@ -23827,8 +23715,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.2,
-                "growth": 6.1,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23843,8 +23731,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 8.6,
-                "growth": 3.4,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 76,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -23859,8 +23747,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.1,
-                "growth": 4.6,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23875,8 +23763,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.0,
-                "growth": 5.5,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23891,8 +23779,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.8,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23907,8 +23795,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.0,
-                "growth": 3.1,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23923,8 +23811,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.3,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23939,8 +23827,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.7,
-                "growth": 4.9,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23955,8 +23843,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.8,
-                "growth": 3.7,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23971,8 +23859,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23987,8 +23875,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 79,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -23999,12 +23887,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 132
+                "rank": 134
             },
             "education": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -24018,7 +23906,6 @@ const COUNTRIES = {
                 "rank": 136
             }
         },
-        "gdp_growth_pct": 4.7,
         "inflation_pct": 3.8,
         "unemployment_pct": 5.7,
         "trade_pct_gdp": 77.1,
@@ -24198,9 +24085,9 @@ const COUNTRIES = {
                 "rank": 55
             },
             "tourism": {
-                "size": 14.3,
+                "size": 4.4,
                 "growth": 4.8,
-                "potential": 85,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24211,7 +24098,7 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 18
+                "rank": 56
             },
             "education": {
                 "size": 2.8,
@@ -24230,7 +24117,6 @@ const COUNTRIES = {
                 "rank": 67
             }
         },
-        "gdp_growth_pct": 2.9,
         "inflation_pct": 1.3,
         "unemployment_pct": 0.1,
         "trade_pct_gdp": 99.3,
@@ -24251,8 +24137,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 19.2,
-                "growth": 4.6,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24267,8 +24153,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 58.4,
-                "growth": 1.9,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -24283,8 +24169,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 32.3,
-                "growth": 3.1,
-                "potential": 83,
+                "growth": 3.9,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24299,8 +24185,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 17.6,
-                "growth": 4.0,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24315,8 +24201,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 16.9,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24331,8 +24217,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.9,
-                "growth": 1.6,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24347,8 +24233,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 15.0,
-                "growth": 2.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24363,8 +24249,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 23.1,
-                "growth": 3.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24379,8 +24265,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 15.4,
-                "growth": 2.2,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24395,8 +24281,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 7.7,
-                "growth": 2.8,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24410,9 +24296,9 @@ const COUNTRIES = {
                 "rank": 41
             },
             "tourism": {
-                "size": 2.5,
-                "growth": 4.0,
-                "potential": 81,
+                "size": 10.0,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24423,12 +24309,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 51
+                "rank": 33
             },
             "education": {
                 "size": 7.8,
-                "growth": 3.4,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24442,7 +24328,6 @@ const COUNTRIES = {
                 "rank": 46
             }
         },
-        "gdp_growth_pct": 1.1,
         "inflation_pct": 5.7,
         "unemployment_pct": 5.4,
         "trade_pct_gdp": 76.8,
@@ -24463,8 +24348,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 109.3,
-                "growth": 6.2,
-                "potential": 91,
+                "growth": 5.4,
+                "potential": 89,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24479,8 +24364,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 319.0,
-                "growth": 3.5,
-                "potential": 87,
+                "growth": 2.7,
+                "potential": 85,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -24495,8 +24380,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 183.7,
-                "growth": 4.7,
-                "potential": 88,
+                "growth": 3.9,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24511,8 +24396,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 123.2,
-                "growth": 5.6,
-                "potential": 89,
+                "growth": 4.8,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24527,8 +24412,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 96.2,
-                "growth": 4.4,
-                "potential": 87,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24543,8 +24428,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 63.5,
-                "growth": 3.2,
-                "potential": 84,
+                "growth": 2.4,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24559,8 +24444,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 85.3,
-                "growth": 4.4,
-                "potential": 87,
+                "growth": 3.6,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24575,8 +24460,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 131.2,
-                "growth": 5.0,
-                "potential": 88,
+                "growth": 4.2,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24591,8 +24476,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 87.5,
-                "growth": 3.8,
-                "potential": 85,
+                "growth": 3.0,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24607,8 +24492,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 43.7,
-                "growth": 4.4,
-                "potential": 86,
+                "growth": 3.6,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24622,8 +24507,8 @@ const COUNTRIES = {
                 "rank": 12
             },
             "tourism": {
-                "size": 14.2,
-                "growth": 5.6,
+                "size": 56.8,
+                "growth": 4.8,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24635,12 +24520,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 20
+                "rank": 9
             },
             "education": {
                 "size": 54.0,
-                "growth": 5.0,
-                "potential": 87,
+                "growth": 4.2,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24654,7 +24539,6 @@ const COUNTRIES = {
                 "rank": 11
             }
         },
-        "gdp_growth_pct": 4.9,
         "inflation_pct": 8.4,
         "unemployment_pct": 2.4,
         "trade_pct_gdp": 39.4,
@@ -24675,8 +24559,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 7.6,
-                "potential": 65,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24691,8 +24575,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.2,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -24707,8 +24591,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.1,
-                "growth": 6.1,
-                "potential": 62,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24723,8 +24607,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 7.0,
-                "potential": 64,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24739,8 +24623,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24755,8 +24639,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.1,
-                "growth": 4.6,
-                "potential": 61,
+                "growth": 2.9,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24771,8 +24655,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24787,8 +24671,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 6.4,
-                "potential": 63,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24803,8 +24687,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 60,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24819,8 +24703,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24835,8 +24719,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 7.0,
-                "potential": 64,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24847,12 +24731,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 133
+                "rank": 135
             },
             "education": {
                 "size": 1,
-                "growth": 6.4,
-                "potential": 63,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -24866,7 +24750,6 @@ const COUNTRIES = {
                 "rank": 137
             }
         },
-        "gdp_growth_pct": 7.2,
         "inflation_pct": 1.8,
         "unemployment_pct": 11.3,
         "trade_pct_gdp": 71.7,
@@ -24887,7 +24770,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 62.7,
-                "growth": 5.3,
+                "growth": 5.4,
                 "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24903,7 +24786,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 202.0,
-                "growth": 2.6,
+                "growth": 2.7,
                 "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -24919,8 +24802,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 87.8,
-                "growth": 3.8,
-                "potential": 85,
+                "growth": 3.9,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -24935,7 +24818,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 57.1,
-                "growth": 4.7,
+                "growth": 4.8,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24951,7 +24834,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 50.2,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24967,7 +24850,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 31.4,
-                "growth": 2.3,
+                "growth": 2.4,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24983,7 +24866,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 37.6,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -24999,7 +24882,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 75.2,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -25015,7 +24898,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 50.2,
-                "growth": 2.9,
+                "growth": 3.0,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -25031,7 +24914,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 25.1,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -25046,9 +24929,9 @@ const COUNTRIES = {
                 "rank": 18
             },
             "tourism": {
-                "size": 6.3,
-                "growth": 4.7,
-                "potential": 84,
+                "size": 25.1,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25059,11 +24942,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 34
+                "rank": 20
             },
             "education": {
                 "size": 33.7,
-                "growth": 4.1,
+                "growth": 4.2,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -25078,7 +24961,6 @@ const COUNTRIES = {
                 "rank": 17
             }
         },
-        "gdp_growth_pct": 2.6,
         "inflation_pct": 1.5,
         "unemployment_pct": 3.5,
         "trade_pct_gdp": 56.4,
@@ -25099,8 +24981,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.5,
-                "growth": 4.7,
-                "potential": 61,
+                "growth": 5.9,
+                "potential": 63,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25115,8 +24997,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.0,
-                "growth": 2.0,
-                "potential": 56,
+                "growth": 3.2,
+                "potential": 59,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -25131,8 +25013,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.5,
-                "growth": 3.2,
-                "potential": 58,
+                "growth": 4.4,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25147,8 +25029,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.1,
-                "growth": 4.1,
-                "potential": 58,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25163,8 +25045,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.0,
-                "growth": 2.9,
-                "potential": 57,
+                "growth": 4.1,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25179,8 +25061,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 11.0,
-                "growth": 1.7,
-                "potential": 57,
+                "growth": 2.9,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25195,8 +25077,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.5,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25211,8 +25093,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.0,
-                "growth": 3.5,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25227,8 +25109,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.0,
-                "growth": 2.3,
-                "potential": 56,
+                "growth": 3.5,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25243,8 +25125,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25259,8 +25141,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 58,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25271,12 +25153,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 134
+                "rank": 136
             },
             "education": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 57,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25290,7 +25172,6 @@ const COUNTRIES = {
                 "rank": 138
             }
         },
-        "gdp_growth_pct": -14.0,
         "inflation_pct": 138.8,
         "unemployment_pct": 7.5,
         "trade_pct_gdp": 2.0,
@@ -25310,8 +25191,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.9,
-                "growth": 7.2,
-                "potential": 77,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25326,8 +25207,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.3,
-                "growth": 4.5,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 70,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -25342,8 +25223,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.6,
-                "growth": 5.7,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25358,8 +25239,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.3,
-                "growth": 6.6,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25374,8 +25255,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.5,
-                "growth": 5.4,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25390,8 +25271,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.6,
-                "growth": 4.2,
-                "potential": 73,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25406,8 +25287,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.1,
-                "growth": 5.4,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25422,8 +25303,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.2,
-                "growth": 6.0,
-                "potential": 75,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25438,8 +25319,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.5,
-                "growth": 4.8,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25454,8 +25335,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.4,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25470,8 +25351,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.6,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25482,12 +25363,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 135
+                "rank": 137
             },
             "education": {
                 "size": 1.4,
-                "growth": 6.0,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -25501,7 +25382,6 @@ const COUNTRIES = {
                 "rank": 85
             }
         },
-        "gdp_growth_pct": 6.3,
         "inflation_pct": 0.8,
         "unemployment_pct": 2.8,
         "trade_pct_gdp": 60.8,
@@ -25522,8 +25402,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 43.0,
-                "growth": 6.3,
-                "potential": 90,
+                "growth": 5.4,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25538,8 +25418,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 149.0,
-                "growth": 3.6,
-                "potential": 86,
+                "growth": 2.7,
+                "potential": 84,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -25554,8 +25434,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 40.1,
-                "growth": 4.8,
-                "potential": 86,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25570,8 +25450,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 20.6,
-                "growth": 5.7,
-                "potential": 87,
+                "growth": 4.8,
+                "potential": 86,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25586,8 +25466,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 22.9,
-                "growth": 4.5,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25602,8 +25482,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 3.3,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25618,8 +25498,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 22.3,
-                "growth": 4.5,
-                "potential": 85,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25634,8 +25514,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 34.4,
-                "growth": 5.1,
-                "potential": 87,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25650,8 +25530,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 22.9,
-                "growth": 3.9,
-                "potential": 84,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25666,8 +25546,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 13.7,
-                "growth": 4.5,
-                "potential": 84,
+                "growth": 3.6,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25681,9 +25561,9 @@ const COUNTRIES = {
                 "rank": 22
             },
             "tourism": {
-                "size": 20.4,
-                "growth": 5.7,
-                "potential": 87,
+                "size": 11.5,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25694,12 +25574,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 12
+                "rank": 29
             },
             "education": {
                 "size": 8.0,
-                "growth": 5.1,
-                "potential": 85,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -25713,7 +25593,6 @@ const COUNTRIES = {
                 "rank": 44
             }
         },
-        "gdp_growth_pct": 5.3,
         "inflation_pct": 2.4,
         "unemployment_pct": 2.7,
         "trade_pct_gdp": 313.3,
@@ -25734,8 +25613,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.4,
-                "potential": 63,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25750,8 +25629,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1,
-                "growth": 3.7,
-                "potential": 57,
+                "growth": 3.2,
+                "potential": 56,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -25766,8 +25645,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25782,8 +25661,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25798,8 +25677,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25814,8 +25693,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.0,
-                "growth": 3.4,
-                "potential": 58,
+                "growth": 2.9,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25830,8 +25709,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25846,8 +25725,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25862,8 +25741,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 58,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25878,8 +25757,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25894,8 +25773,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25906,12 +25785,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 136
+                "rank": 138
             },
             "education": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -25925,7 +25804,6 @@ const COUNTRIES = {
                 "rank": 139
             }
         },
-        "gdp_growth_pct": 4.3,
         "inflation_pct": 28.6,
         "unemployment_pct": 3.1,
         "trade_pct_gdp": 40.5,
@@ -25946,7 +25824,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.7,
-                "growth": 5.2,
+                "growth": 5.4,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -25962,7 +25840,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 4.5,
-                "growth": 2.5,
+                "growth": 2.7,
                 "potential": 75,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -25978,7 +25856,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.4,
-                "growth": 3.7,
+                "growth": 3.9,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -25994,8 +25872,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.6,
-                "growth": 4.6,
-                "potential": 78,
+                "growth": 4.8,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26010,8 +25888,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.4,
-                "growth": 3.4,
-                "potential": 75,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26026,7 +25904,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.6,
-                "growth": 2.2,
+                "growth": 2.4,
                 "potential": 73,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26042,7 +25920,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26058,7 +25936,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.1,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26074,7 +25952,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.4,
-                "growth": 2.8,
+                "growth": 3.0,
                 "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26090,7 +25968,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26106,8 +25984,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 77,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26118,11 +25996,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 137
+                "rank": 139
             },
             "education": {
                 "size": 1,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26137,7 +26015,6 @@ const COUNTRIES = {
                 "rank": 140
             }
         },
-        "gdp_growth_pct": 2.6,
         "inflation_pct": 0.9,
         "unemployment_pct": 3.3,
         "trade_pct_gdp": 85.7,
@@ -26158,8 +26035,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.3,
-                "potential": 63,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26174,8 +26051,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.5,
-                "growth": 3.6,
-                "potential": 58,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -26190,8 +26067,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 60,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26206,7 +26083,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.7,
+                "growth": 5.3,
                 "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -26222,8 +26099,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.5,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26238,8 +26115,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 3.3,
-                "potential": 57,
+                "growth": 2.9,
+                "potential": 56,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26254,8 +26131,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.5,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26270,8 +26147,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 5.1,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26286,8 +26163,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.9,
-                "potential": 58,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26302,8 +26179,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.5,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26318,7 +26195,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.7,
+                "growth": 5.3,
                 "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
@@ -26330,12 +26207,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 138
+                "rank": 140
             },
             "education": {
                 "size": 1,
-                "growth": 5.1,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -26349,7 +26226,6 @@ const COUNTRIES = {
                 "rank": 141
             }
         },
-        "gdp_growth_pct": 4.0,
         "unemployment_pct": 18.9,
         "trade_pct_gdp": 94.4,
         "internet_users_pct": 27.9,
@@ -26369,8 +26245,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.5,
-                "growth": 5.8,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26385,8 +26261,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 12.6,
-                "growth": 3.1,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -26401,8 +26277,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 7.6,
-                "growth": 4.3,
-                "potential": 79,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26417,8 +26293,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.8,
-                "growth": 5.2,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26433,8 +26309,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.0,
-                "growth": 4.0,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26449,8 +26325,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.9,
-                "growth": 2.8,
-                "potential": 75,
+                "growth": 2.4,
+                "potential": 74,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26465,8 +26341,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.5,
-                "growth": 4.0,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26481,7 +26357,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.4,
-                "growth": 4.6,
+                "growth": 4.2,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26497,7 +26373,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.6,
-                "growth": 3.4,
+                "growth": 3.0,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26513,8 +26389,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.8,
-                "growth": 4.0,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26528,8 +26404,8 @@ const COUNTRIES = {
                 "rank": 76
             },
             "tourism": {
-                "size": 1.8,
-                "growth": 5.2,
+                "size": 2.3,
+                "growth": 4.8,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -26541,12 +26417,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 64
+                "rank": 70
             },
             "education": {
                 "size": 1.9,
-                "growth": 4.6,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -26560,7 +26436,6 @@ const COUNTRIES = {
                 "rank": 79
             }
         },
-        "gdp_growth_pct": 4.0,
         "inflation_pct": 4.7,
         "unemployment_pct": 7.2,
         "trade_pct_gdp": 111.6,
@@ -26581,7 +26456,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 7.0,
-                "growth": 5.0,
+                "growth": 5.4,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26597,8 +26472,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 25.3,
-                "growth": 2.3,
-                "potential": 81,
+                "growth": 2.7,
+                "potential": 82,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -26613,8 +26488,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 11.8,
-                "growth": 3.5,
-                "potential": 82,
+                "growth": 3.9,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26629,7 +26504,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 8.3,
-                "growth": 4.4,
+                "growth": 4.8,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26645,8 +26520,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 6.2,
-                "growth": 3.2,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26661,8 +26536,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.2,
-                "growth": 2.0,
-                "potential": 77,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26677,7 +26552,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 5.5,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26693,8 +26568,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 8.5,
-                "growth": 3.8,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26709,8 +26584,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 5.6,
-                "growth": 2.6,
-                "potential": 79,
+                "growth": 3.0,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26725,8 +26600,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.8,
-                "growth": 3.2,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26740,9 +26615,9 @@ const COUNTRIES = {
                 "rank": 60
             },
             "tourism": {
-                "size": 1.7,
-                "growth": 4.4,
-                "potential": 81,
+                "size": 3.7,
+                "growth": 4.8,
+                "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26753,12 +26628,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 67
+                "rank": 57
             },
             "education": {
                 "size": 4.2,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26772,7 +26647,6 @@ const COUNTRIES = {
                 "rank": 58
             }
         },
-        "gdp_growth_pct": 1.9,
         "inflation_pct": 2.8,
         "unemployment_pct": 5.3,
         "trade_pct_gdp": 171.2,
@@ -26793,8 +26667,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 3.7,
-                "growth": 5.0,
-                "potential": 84,
+                "growth": 5.4,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26809,8 +26683,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 15.5,
-                "growth": 2.3,
-                "potential": 80,
+                "growth": 2.7,
+                "potential": 81,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -26825,8 +26699,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 6.1,
-                "growth": 3.5,
-                "potential": 81,
+                "growth": 3.9,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26841,8 +26715,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.8,
-                "growth": 4.4,
-                "potential": 83,
+                "growth": 4.8,
+                "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26857,8 +26731,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.2,
-                "growth": 3.2,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26873,8 +26747,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1.1,
-                "growth": 2.0,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26889,8 +26763,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.8,
-                "growth": 3.2,
-                "potential": 80,
+                "growth": 3.6,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26905,7 +26779,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.4,
-                "growth": 3.8,
+                "growth": 4.2,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26921,7 +26795,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.9,
-                "growth": 2.6,
+                "growth": 3.0,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26937,8 +26811,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.5,
-                "growth": 3.2,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -26952,8 +26826,8 @@ const COUNTRIES = {
                 "rank": 86
             },
             "tourism": {
-                "size": 1.8,
-                "growth": 4.4,
+                "size": 1.9,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26965,11 +26839,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 65
+                "rank": 79
             },
             "education": {
                 "size": 2.2,
-                "growth": 3.8,
+                "growth": 4.2,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -26984,7 +26858,6 @@ const COUNTRIES = {
                 "rank": 73
             }
         },
-        "gdp_growth_pct": 2.0,
         "inflation_pct": 2.0,
         "unemployment_pct": 3.7,
         "trade_pct_gdp": 155.3,
@@ -27005,7 +26878,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 33.3,
-                "growth": 5.0,
+                "growth": 5.4,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -27021,8 +26894,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 85.1,
-                "growth": 2.3,
-                "potential": 82,
+                "growth": 2.7,
+                "potential": 83,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -27037,8 +26910,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 51.2,
-                "growth": 3.5,
-                "potential": 84,
+                "growth": 3.9,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27053,8 +26926,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 54.7,
-                "growth": 4.4,
-                "potential": 86,
+                "growth": 4.8,
+                "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27069,7 +26942,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 26.8,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -27085,8 +26958,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 8.2,
-                "growth": 2.0,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27101,7 +26974,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 23.8,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -27117,8 +26990,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 36.6,
-                "growth": 3.8,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27133,8 +27006,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 24.4,
-                "growth": 2.6,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27149,7 +27022,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 12.2,
-                "growth": 3.2,
+                "growth": 3.6,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -27165,8 +27038,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 15.9,
-                "growth": 4.4,
-                "potential": 84,
+                "growth": 4.8,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27177,12 +27050,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 16
+                "rank": 23
             },
             "education": {
                 "size": 26.8,
-                "growth": 3.8,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -27196,7 +27069,6 @@ const COUNTRIES = {
                 "rank": 20
             }
         },
-        "gdp_growth_pct": 2.0,
         "inflation_pct": 2.8,
         "unemployment_pct": 8.4,
         "trade_pct_gdp": 104.8,
@@ -27389,7 +27261,7 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 139
+                "rank": 141
             },
             "education": {
                 "size": 1,
@@ -27408,7 +27280,6 @@ const COUNTRIES = {
                 "rank": 142
             }
         },
-        "gdp_growth_pct": 3.0,
         "inflation_pct": 2.6,
         "unemployment_pct": 34.6,
         "trade_pct_gdp": 105.3,
@@ -27429,8 +27300,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.2,
-                "growth": 4.7,
-                "potential": 60,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27445,8 +27316,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.8,
-                "growth": 2.0,
-                "potential": 55,
+                "growth": 3.2,
+                "potential": 58,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -27461,8 +27332,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.7,
-                "growth": 3.2,
-                "potential": 57,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27477,8 +27348,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 58,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27493,8 +27364,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27509,8 +27380,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 9.9,
-                "growth": 1.7,
-                "potential": 56,
+                "growth": 2.9,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27525,8 +27396,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27541,8 +27412,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.4,
-                "growth": 3.5,
-                "potential": 57,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27557,8 +27428,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 2.3,
-                "potential": 55,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27573,8 +27444,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 2.9,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27589,8 +27460,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.1,
-                "potential": 58,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27601,12 +27472,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 140
+                "rank": 142
             },
             "education": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 57,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27620,7 +27491,6 @@ const COUNTRIES = {
                 "rank": 143
             }
         },
-        "gdp_growth_pct": -0.2,
         "inflation_pct": 13.4,
         "unemployment_pct": 13.4,
         "trade_pct_gdp": 35.4,
@@ -27641,8 +27511,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 6.4,
-                "potential": 63,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27657,8 +27527,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.5,
-                "growth": 3.7,
-                "potential": 58,
+                "growth": 3.2,
+                "potential": 57,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -27673,8 +27543,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.4,
-                "growth": 4.9,
-                "potential": 60,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27689,8 +27559,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27705,8 +27575,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27721,8 +27591,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 7.4,
-                "growth": 3.4,
-                "potential": 59,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27737,8 +27607,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27753,8 +27623,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.2,
-                "growth": 5.2,
-                "potential": 61,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27769,8 +27639,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.0,
-                "potential": 58,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27785,8 +27655,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 59,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27801,8 +27671,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 62,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27813,12 +27683,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 141
+                "rank": 143
             },
             "education": {
                 "size": 1,
-                "growth": 5.2,
-                "potential": 60,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -27832,7 +27702,6 @@ const COUNTRIES = {
                 "rank": 144
             }
         },
-        "gdp_growth_pct": 4.2,
         "inflation_pct": 8.9,
         "unemployment_pct": 1.1,
         "trade_pct_gdp": 45.0,
@@ -27853,8 +27722,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 7.3,
-                "potential": 77,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27869,8 +27738,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 1.2,
-                "growth": 4.6,
-                "potential": 71,
+                "growth": 3.2,
+                "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -27885,8 +27754,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1,
-                "growth": 5.8,
-                "potential": 74,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27901,8 +27770,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 6.7,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27917,8 +27786,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27933,8 +27802,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 2.3,
-                "growth": 4.3,
-                "potential": 72,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27949,8 +27818,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27965,8 +27834,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 6.1,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27981,8 +27850,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 72,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -27997,8 +27866,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 5.5,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28013,8 +27882,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 6.7,
-                "potential": 75,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28025,12 +27894,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 142
+                "rank": 144
             },
             "education": {
                 "size": 1,
-                "growth": 6.1,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28044,7 +27913,6 @@ const COUNTRIES = {
                 "rank": 145
             }
         },
-        "gdp_growth_pct": 6.5,
         "inflation_pct": 2.9,
         "unemployment_pct": 1.9,
         "trade_pct_gdp": 60.3,
@@ -28224,7 +28092,7 @@ const COUNTRIES = {
                 "rank": 25
             },
             "tourism": {
-                "size": 15.4,
+                "size": 10.6,
                 "growth": 4.8,
                 "potential": 81,
                 "oppo": [
@@ -28237,7 +28105,7 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 17
+                "rank": 32
             },
             "education": {
                 "size": 7.8,
@@ -28256,7 +28124,6 @@ const COUNTRIES = {
                 "rank": 47
             }
         },
-        "gdp_growth_pct": 2.9,
         "inflation_pct": 0.4,
         "unemployment_pct": 0.8,
         "trade_pct_gdp": 135.7,
@@ -28277,8 +28144,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1,
-                "growth": 8.1,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28293,8 +28160,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.1,
-                "growth": 5.4,
-                "potential": 74,
+                "growth": 3.2,
+                "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -28309,8 +28176,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.2,
-                "growth": 6.6,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28325,8 +28192,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 77,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28341,8 +28208,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 6.3,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28357,8 +28224,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.3,
-                "growth": 5.1,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28373,8 +28240,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 6.3,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28389,8 +28256,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1,
-                "growth": 6.9,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28405,8 +28272,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 5.7,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28421,8 +28288,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 6.3,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28437,8 +28304,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 7.5,
-                "potential": 77,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28449,12 +28316,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 143
+                "rank": 145
             },
             "education": {
                 "size": 1,
-                "growth": 6.9,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28468,7 +28335,6 @@ const COUNTRIES = {
                 "rank": 146
             }
         },
-        "gdp_growth_pct": 8.4,
         "inflation_pct": 3.5,
         "unemployment_pct": 7.0,
         "trade_pct_gdp": 59.1,
@@ -28489,8 +28355,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.2,
-                "growth": 6.7,
-                "potential": 82,
+                "growth": 5.4,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28505,8 +28371,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.8,
-                "growth": 4.0,
-                "potential": 78,
+                "growth": 2.7,
+                "potential": 76,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -28521,8 +28387,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.7,
-                "growth": 5.2,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28537,8 +28403,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.9,
-                "growth": 6.1,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28553,8 +28419,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.9,
-                "growth": 4.9,
-                "potential": 79,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28569,8 +28435,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.4,
-                "growth": 3.7,
-                "potential": 78,
+                "growth": 2.4,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28585,8 +28451,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.7,
-                "growth": 4.9,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28601,8 +28467,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.7,
-                "growth": 5.5,
-                "potential": 80,
+                "growth": 4.2,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28617,8 +28483,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.8,
-                "growth": 4.3,
-                "potential": 77,
+                "growth": 3.0,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28633,8 +28499,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.9,
-                "potential": 78,
+                "growth": 3.6,
+                "potential": 75,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28649,8 +28515,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1.1,
-                "growth": 6.1,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28661,12 +28527,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 81
+                "rank": 92
             },
             "education": {
                 "size": 1.1,
-                "growth": 5.5,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -28680,7 +28546,6 @@ const COUNTRIES = {
                 "rank": 92
             }
         },
-        "gdp_growth_pct": 6.3,
         "unemployment_pct": 4.0,
         "trade_pct_gdp": 28.7,
         "renewable_energy_pct": 0.1
@@ -28699,7 +28564,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.3,
-                "growth": 5.2,
+                "growth": 5.4,
                 "potential": 83,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28715,7 +28580,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 3.7,
-                "growth": 2.5,
+                "growth": 2.7,
                 "potential": 79,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -28731,8 +28596,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.8,
-                "growth": 3.7,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -28747,7 +28612,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.6,
-                "growth": 4.6,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28763,7 +28628,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28779,8 +28644,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 2.2,
-                "potential": 76,
+                "growth": 2.4,
+                "potential": 77,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -28795,7 +28660,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28811,7 +28676,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.6,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28827,7 +28692,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 2.8,
+                "growth": 3.0,
                 "potential": 78,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28843,7 +28708,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.4,
+                "growth": 3.6,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28859,8 +28724,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.6,
-                "potential": 81,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -28871,11 +28736,11 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 144
+                "rank": 146
             },
             "education": {
                 "size": 1,
-                "growth": 4.0,
+                "growth": 4.2,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -28890,7 +28755,6 @@ const COUNTRIES = {
                 "rank": 147
             }
         },
-        "gdp_growth_pct": 2.6,
         "inflation_pct": 0.5,
         "unemployment_pct": 3.3,
         "internet_users_pct": 82.2,
@@ -28910,8 +28774,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.6,
-                "growth": 5.3,
-                "potential": 74,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28926,8 +28790,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 7.5,
-                "growth": 2.6,
-                "potential": 70,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -28942,8 +28806,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.6,
-                "growth": 3.8,
-                "potential": 71,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28958,8 +28822,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.3,
-                "growth": 4.7,
-                "potential": 73,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28974,8 +28838,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.1,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -28990,8 +28854,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 4.9,
-                "growth": 2.3,
-                "potential": 69,
+                "growth": 2.9,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29006,8 +28870,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.5,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29022,8 +28886,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.1,
-                "growth": 4.1,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29038,8 +28902,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.1,
-                "growth": 2.9,
-                "potential": 69,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29054,8 +28918,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.5,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29070,8 +28934,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.7,
-                "potential": 71,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29082,12 +28946,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 145
+                "rank": 147
             },
             "education": {
                 "size": 2.1,
-                "growth": 4.1,
-                "potential": 71,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29101,7 +28965,6 @@ const COUNTRIES = {
                 "rank": 76
             }
         },
-        "gdp_growth_pct": 1.6,
         "inflation_pct": 7.2,
         "unemployment_pct": 15.3,
         "trade_pct_gdp": 106.3,
@@ -29122,8 +28985,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 68.1,
-                "growth": 5.6,
-                "potential": 85,
+                "growth": 5.4,
+                "potential": 84,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29138,7 +29001,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 252.7,
-                "growth": 2.9,
+                "growth": 2.7,
                 "potential": 81,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -29154,7 +29017,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 114.4,
-                "growth": 4.1,
+                "growth": 3.9,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29170,7 +29033,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 46.6,
-                "growth": 5.0,
+                "growth": 4.8,
                 "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29186,7 +29049,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 59.9,
-                "growth": 3.8,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29202,8 +29065,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 79.1,
-                "growth": 2.6,
-                "potential": 79,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29218,8 +29081,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 53.1,
-                "growth": 3.8,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29234,8 +29097,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 81.7,
-                "growth": 4.4,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29250,8 +29113,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 54.5,
-                "growth": 3.2,
-                "potential": 80,
+                "growth": 3.0,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29266,7 +29129,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 27.2,
-                "growth": 3.8,
+                "growth": 3.6,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29281,8 +29144,8 @@ const COUNTRIES = {
                 "rank": 17
             },
             "tourism": {
-                "size": 17.9,
-                "growth": 5.0,
+                "size": 35.4,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29298,7 +29161,7 @@ const COUNTRIES = {
             },
             "education": {
                 "size": 28.5,
-                "growth": 4.4,
+                "growth": 4.2,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29313,7 +29176,6 @@ const COUNTRIES = {
                 "rank": 19
             }
         },
-        "gdp_growth_pct": 3.5,
         "inflation_pct": 58.5,
         "unemployment_pct": 8.8,
         "trade_pct_gdp": 54.8,
@@ -29334,8 +29196,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.2,
-                "growth": 7.0,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29350,8 +29212,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 5.8,
-                "growth": 4.3,
-                "potential": 73,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -29366,8 +29228,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 5.9,
-                "growth": 5.5,
-                "potential": 75,
+                "growth": 4.4,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29382,8 +29244,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 2.1,
-                "growth": 6.4,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29398,8 +29260,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.4,
-                "growth": 5.2,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29414,8 +29276,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 20.9,
-                "growth": 4.0,
-                "potential": 74,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29430,8 +29292,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.5,
-                "growth": 5.2,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29446,8 +29308,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 5.1,
-                "growth": 5.8,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29462,8 +29324,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.4,
-                "growth": 4.6,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29478,8 +29340,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.7,
-                "growth": 5.2,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29493,9 +29355,9 @@ const COUNTRIES = {
                 "rank": 81
             },
             "tourism": {
-                "size": 2.6,
-                "growth": 6.4,
-                "potential": 76,
+                "size": 1.7,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29506,12 +29368,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 49
+                "rank": 83
             },
             "education": {
                 "size": 1.6,
-                "growth": 5.8,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -29525,7 +29387,6 @@ const COUNTRIES = {
                 "rank": 82
             }
         },
-        "gdp_growth_pct": 5.7,
         "inflation_pct": 3.1,
         "unemployment_pct": 1.6,
         "trade_pct_gdp": 39.1,
@@ -29546,8 +29407,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.7,
-                "growth": 7.1,
-                "potential": 65,
+                "growth": 5.9,
+                "potential": 63,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29562,8 +29423,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 8.1,
-                "growth": 4.4,
-                "potential": 62,
+                "growth": 3.2,
+                "potential": 59,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -29578,8 +29439,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3.8,
-                "growth": 5.6,
-                "potential": 63,
+                "growth": 4.4,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29594,8 +29455,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.8,
-                "growth": 6.5,
-                "potential": 64,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29610,8 +29471,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 2.2,
-                "growth": 5.3,
-                "potential": 62,
+                "growth": 4.1,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29626,8 +29487,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 13.3,
-                "growth": 4.1,
-                "potential": 62,
+                "growth": 2.9,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29642,8 +29503,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.6,
-                "growth": 5.3,
-                "potential": 61,
+                "growth": 4.1,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29658,8 +29519,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 3.2,
-                "growth": 5.9,
-                "potential": 63,
+                "growth": 4.7,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29674,8 +29535,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 2.2,
-                "growth": 4.7,
-                "potential": 60,
+                "growth": 3.5,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29690,8 +29551,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.1,
-                "growth": 5.3,
-                "potential": 61,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29705,9 +29566,9 @@ const COUNTRIES = {
                 "rank": 91
             },
             "tourism": {
-                "size": 1,
-                "growth": 6.5,
-                "potential": 63,
+                "size": 1.1,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29718,12 +29579,12 @@ const COUNTRIES = {
                     "자본 극심한 부족",
                     "교육 시스템 미비"
                 ],
-                "rank": 146
+                "rank": 93
             },
             "education": {
                 "size": 1,
-                "growth": 5.9,
-                "potential": 62,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -29737,7 +29598,6 @@ const COUNTRIES = {
                 "rank": 148
             }
         },
-        "gdp_growth_pct": 6.1,
         "inflation_pct": 3.3,
         "unemployment_pct": 2.7,
         "trade_pct_gdp": 42.7,
@@ -29758,7 +29618,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 9.5,
-                "growth": 5.5,
+                "growth": 5.4,
                 "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29774,7 +29634,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 17.7,
-                "growth": 2.8,
+                "growth": 2.7,
                 "potential": 77,
                 "oppo": [
                     "글로벌 공급망 편입",
@@ -29790,8 +29650,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 16.0,
-                "growth": 4.0,
-                "potential": 80,
+                "growth": 3.9,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29806,7 +29666,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 12.5,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29822,7 +29682,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 8.4,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29838,7 +29698,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 13.9,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29854,7 +29714,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 7.4,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29870,7 +29730,7 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 11.4,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29886,7 +29746,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 7.6,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29902,7 +29762,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 3.8,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 77,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29917,9 +29777,9 @@ const COUNTRIES = {
                 "rank": 56
             },
             "tourism": {
-                "size": 1.2,
-                "growth": 4.9,
-                "potential": 78,
+                "size": 5.0,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -29930,11 +29790,11 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 77
+                "rank": 55
             },
             "education": {
                 "size": 5.9,
-                "growth": 4.3,
+                "growth": 4.2,
                 "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
@@ -29949,7 +29809,6 @@ const COUNTRIES = {
                 "rank": 52
             }
         },
-        "gdp_growth_pct": 3.2,
         "inflation_pct": 6.5,
         "unemployment_pct": 9.8,
         "trade_pct_gdp": 79.7,
@@ -29970,7 +29829,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 4.1,
-                "growth": 5.5,
+                "growth": 5.4,
                 "potential": 85,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -29986,7 +29845,7 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 8.2,
-                "growth": 2.8,
+                "growth": 2.7,
                 "potential": 80,
                 "oppo": [
                     "스마트팩토리 전환",
@@ -30002,7 +29861,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 5.8,
-                "growth": 4.0,
+                "growth": 3.9,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30018,7 +29877,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 5.9,
-                "growth": 4.9,
+                "growth": 4.8,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30034,7 +29893,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 3.3,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30050,7 +29909,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 5.3,
-                "growth": 2.5,
+                "growth": 2.4,
                 "potential": 79,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30066,8 +29925,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 2.5,
-                "growth": 3.7,
-                "potential": 81,
+                "growth": 3.6,
+                "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30082,8 +29941,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 4.9,
-                "growth": 4.3,
-                "potential": 83,
+                "growth": 4.2,
+                "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30098,7 +29957,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 3.3,
-                "growth": 3.1,
+                "growth": 3.0,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30114,7 +29973,7 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1.6,
-                "growth": 3.7,
+                "growth": 3.6,
                 "potential": 80,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30129,8 +29988,8 @@ const COUNTRIES = {
                 "rank": 83
             },
             "tourism": {
-                "size": 1.1,
-                "growth": 4.9,
+                "size": 1.6,
+                "growth": 4.8,
                 "potential": 82,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30142,12 +30001,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 82
+                "rank": 84
             },
             "education": {
                 "size": 2.3,
-                "growth": 4.3,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30161,7 +30020,6 @@ const COUNTRIES = {
                 "rank": 70
             }
         },
-        "gdp_growth_pct": 3.3,
         "inflation_pct": 4.8,
         "unemployment_pct": 8.2,
         "trade_pct_gdp": 51.5,
@@ -30182,7 +30040,7 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2718.0,
-                "growth": 5.3,
+                "growth": 5.4,
                 "potential": 93,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30198,8 +30056,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2606.0,
-                "growth": 2.6,
-                "potential": 87,
+                "growth": 2.7,
+                "potential": 88,
                 "oppo": [
                     "스마트팩토리 전환",
                     "친환경 제조 전환",
@@ -30214,7 +30072,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 3076.3,
-                "growth": 3.8,
+                "growth": 3.9,
                 "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30230,7 +30088,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 6260.5,
-                "growth": 4.7,
+                "growth": 4.8,
                 "potential": 93,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30246,7 +30104,7 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1171.9,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30262,7 +30120,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 275.8,
-                "growth": 2.3,
+                "growth": 2.4,
                 "potential": 84,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30278,7 +30136,7 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 878.9,
-                "growth": 3.5,
+                "growth": 3.6,
                 "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30294,8 +30152,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2461.0,
-                "growth": 4.1,
-                "potential": 90,
+                "growth": 4.2,
+                "potential": 91,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30310,7 +30168,7 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1171.9,
-                "growth": 2.9,
+                "growth": 3.0,
                 "potential": 87,
                 "oppo": [
                     "AI/ML 투자 확대",
@@ -30326,8 +30184,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 586.0,
-                "growth": 3.5,
-                "potential": 87,
+                "growth": 3.6,
+                "potential": 88,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30341,9 +30199,9 @@ const COUNTRIES = {
                 "rank": 1
             },
             "tourism": {
-                "size": 146.5,
-                "growth": 4.7,
-                "potential": 88,
+                "size": 586.0,
+                "growth": 4.8,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30354,12 +30212,12 @@ const COUNTRIES = {
                     "인재 확보 경쟁",
                     "기술 패권 경쟁"
                 ],
-                "rank": 2
+                "rank": 1
             },
             "education": {
                 "size": 1220.1,
-                "growth": 4.1,
-                "potential": 89,
+                "growth": 4.2,
+                "potential": 90,
                 "oppo": [
                     "AI/ML 투자 확대",
                     "클라우드 인프라 성장",
@@ -30373,7 +30231,6 @@ const COUNTRIES = {
                 "rank": 1
             }
         },
-        "gdp_growth_pct": 2.8,
         "inflation_pct": 2.9,
         "unemployment_pct": 4.0,
         "trade_pct_gdp": 25.0,
@@ -30394,8 +30251,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.9,
-                "growth": 7.4,
-                "potential": 79,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30410,8 +30267,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 30.2,
-                "growth": 4.7,
-                "potential": 76,
+                "growth": 3.2,
+                "potential": 73,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -30426,8 +30283,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 11.7,
-                "growth": 5.9,
-                "potential": 77,
+                "growth": 4.4,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30442,8 +30299,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 7.5,
-                "growth": 6.8,
-                "potential": 78,
+                "growth": 5.3,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30458,8 +30315,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 6.1,
-                "growth": 5.6,
-                "potential": 76,
+                "growth": 4.1,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30474,8 +30331,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 24.9,
-                "growth": 4.4,
-                "potential": 75,
+                "growth": 2.9,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30490,8 +30347,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 5.4,
-                "growth": 5.6,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30506,8 +30363,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 8.3,
-                "growth": 6.2,
-                "potential": 77,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30522,8 +30379,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 5.5,
-                "growth": 5.0,
-                "potential": 74,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30538,8 +30395,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.8,
-                "growth": 5.6,
-                "potential": 75,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30553,9 +30410,9 @@ const COUNTRIES = {
                 "rank": 61
             },
             "tourism": {
-                "size": 1,
-                "growth": 6.8,
-                "potential": 76,
+                "size": 3.6,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30566,12 +30423,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 147
+                "rank": 58
             },
             "education": {
                 "size": 3.6,
-                "growth": 6.2,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30585,7 +30442,6 @@ const COUNTRIES = {
                 "rank": 60
             }
         },
-        "gdp_growth_pct": 6.7,
         "inflation_pct": 9.6,
         "unemployment_pct": 4.4,
         "trade_pct_gdp": 50.6,
@@ -30606,8 +30462,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 6.0,
-                "growth": 6.9,
-                "potential": 78,
+                "growth": 5.9,
+                "potential": 76,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30622,8 +30478,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 14.5,
-                "growth": 4.2,
-                "potential": 74,
+                "growth": 3.2,
+                "potential": 72,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -30638,8 +30494,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 8.4,
-                "growth": 5.4,
-                "potential": 76,
+                "growth": 4.4,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30654,8 +30510,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 3.6,
-                "growth": 6.3,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30670,8 +30526,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 4.8,
-                "growth": 5.1,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30686,8 +30542,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.6,
-                "growth": 3.9,
-                "potential": 71,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30702,8 +30558,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 3.6,
-                "growth": 5.1,
-                "potential": 74,
+                "growth": 4.1,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30718,8 +30574,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 7.2,
-                "growth": 5.7,
-                "potential": 76,
+                "growth": 4.7,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30734,8 +30590,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 4.8,
-                "growth": 4.5,
-                "potential": 73,
+                "growth": 3.5,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30750,8 +30606,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 2.4,
-                "growth": 5.1,
-                "potential": 73,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30766,8 +30622,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 2.4,
-                "growth": 6.3,
-                "potential": 76,
+                "growth": 5.3,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30778,12 +30634,12 @@ const COUNTRIES = {
                     "자본 부족",
                     "인재 부족"
                 ],
-                "rank": 53
+                "rank": 68
             },
             "education": {
                 "size": 1.1,
-                "growth": 5.7,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -30797,7 +30653,6 @@ const COUNTRIES = {
                 "rank": 93
             }
         },
-        "gdp_growth_pct": 5.5,
         "inflation_pct": 49.3,
         "unemployment_pct": 5.3,
         "trade_pct_gdp": 26.2,
@@ -30818,8 +30673,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 35.7,
-                "growth": 7.0,
-                "potential": 87,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30834,8 +30689,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 185.4,
-                "growth": 4.3,
-                "potential": 83,
+                "growth": 2.7,
+                "potential": 80,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -30850,8 +30705,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 33.3,
-                "growth": 5.5,
-                "potential": 84,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30866,8 +30721,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 17.4,
-                "growth": 6.4,
-                "potential": 85,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30882,8 +30737,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 19.1,
-                "growth": 5.2,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30898,8 +30753,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 57.3,
-                "growth": 4.0,
-                "potential": 81,
+                "growth": 2.4,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30914,8 +30769,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 18.6,
-                "growth": 5.2,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30930,8 +30785,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 28.6,
-                "growth": 5.8,
-                "potential": 84,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30946,8 +30801,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 19.1,
-                "growth": 4.6,
-                "potential": 81,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30962,8 +30817,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 11.4,
-                "growth": 5.2,
-                "potential": 82,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30977,9 +30832,9 @@ const COUNTRIES = {
                 "rank": 29
             },
             "tourism": {
-                "size": 3.2,
-                "growth": 6.4,
-                "potential": 82,
+                "size": 9.5,
+                "growth": 4.8,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -30990,12 +30845,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 45
+                "rank": 35
             },
             "education": {
                 "size": 8.2,
-                "growth": 5.8,
-                "potential": 82,
+                "growth": 4.2,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31009,7 +30864,6 @@ const COUNTRIES = {
                 "rank": 43
             }
         },
-        "gdp_growth_pct": 7.0,
         "inflation_pct": 3.6,
         "unemployment_pct": 1.6,
         "trade_pct_gdp": 174.2,
@@ -31030,8 +30884,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.1,
-                "growth": 5.0,
-                "potential": 60,
+                "growth": 5.9,
+                "potential": 62,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31046,8 +30900,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.6,
-                "growth": 2.3,
-                "potential": 56,
+                "growth": 3.2,
+                "potential": 58,
                 "oppo": [
                     "기초 제조업 도입",
                     "농산물 가공",
@@ -31062,8 +30916,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.5,
-                "growth": 3.5,
-                "potential": 58,
+                "growth": 4.4,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31078,8 +30932,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.7,
-                "growth": 4.4,
-                "potential": 59,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31094,8 +30948,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31110,8 +30964,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 6.2,
-                "growth": 2.0,
-                "potential": 56,
+                "growth": 2.9,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31126,8 +30980,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31142,8 +30996,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.3,
-                "growth": 3.8,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 60,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31158,8 +31012,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 2.6,
-                "potential": 55,
+                "growth": 3.5,
+                "potential": 57,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31174,8 +31028,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.2,
-                "potential": 56,
+                "growth": 4.1,
+                "potential": 58,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31190,8 +31044,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 59,
+                "growth": 5.3,
+                "potential": 61,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31206,8 +31060,8 @@ const COUNTRIES = {
             },
             "education": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 58,
+                "growth": 4.7,
+                "potential": 59,
                 "oppo": [
                     "모바일 뱅킹 보급",
                     "기본 인프라 디지털화",
@@ -31221,7 +31075,6 @@ const COUNTRIES = {
                 "rank": 149
             }
         },
-        "gdp_growth_pct": 0.8,
         "unemployment_pct": 17.0,
         "trade_pct_gdp": 56.1,
         "internet_users_pct": 17.5,
@@ -31241,8 +31094,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 21.0,
-                "growth": 4.4,
-                "potential": 81,
+                "growth": 5.4,
+                "potential": 83,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31257,8 +31110,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 50.3,
-                "growth": 1.7,
-                "potential": 77,
+                "growth": 2.7,
+                "potential": 79,
                 "oppo": [
                     "글로벌 공급망 편입",
                     "FDI 유치 확대",
@@ -31273,8 +31126,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 29.4,
-                "growth": 2.9,
-                "potential": 78,
+                "growth": 3.9,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31289,8 +31142,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 30.0,
-                "growth": 3.8,
-                "potential": 80,
+                "growth": 4.8,
+                "potential": 82,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31305,8 +31158,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 16.8,
-                "growth": 2.6,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31321,8 +31174,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 11.8,
-                "growth": 1.4,
-                "potential": 74,
+                "growth": 2.4,
+                "potential": 76,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31337,8 +31190,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 12.6,
-                "growth": 2.6,
-                "potential": 77,
+                "growth": 3.6,
+                "potential": 79,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31353,8 +31206,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 25.2,
-                "growth": 3.2,
-                "potential": 79,
+                "growth": 4.2,
+                "potential": 81,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31369,8 +31222,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 16.8,
-                "growth": 2.0,
-                "potential": 76,
+                "growth": 3.0,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31385,8 +31238,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 8.4,
-                "growth": 2.6,
-                "potential": 76,
+                "growth": 3.6,
+                "potential": 78,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31400,9 +31253,9 @@ const COUNTRIES = {
                 "rank": 39
             },
             "tourism": {
-                "size": 2.7,
-                "growth": 3.8,
-                "potential": 77,
+                "size": 8.4,
+                "growth": 4.8,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31413,12 +31266,12 @@ const COUNTRIES = {
                     "두뇌 유출",
                     "규제 불확실성"
                 ],
-                "rank": 48
+                "rank": 41
             },
             "education": {
                 "size": 15.2,
-                "growth": 3.2,
-                "potential": 78,
+                "growth": 4.2,
+                "potential": 80,
                 "oppo": [
                     "IT 아웃소싱 성장",
                     "스타트업 생태계 확대",
@@ -31432,7 +31285,6 @@ const COUNTRIES = {
                 "rank": 28
             }
         },
-        "gdp_growth_pct": 0.5,
         "inflation_pct": 4.4,
         "unemployment_pct": 32.3,
         "trade_pct_gdp": 58.6,
@@ -31453,8 +31305,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 1.3,
-                "growth": 6.2,
-                "potential": 75,
+                "growth": 5.9,
+                "potential": 74,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31469,8 +31321,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 2.3,
-                "growth": 3.5,
-                "potential": 70,
+                "growth": 3.2,
+                "potential": 69,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -31485,7 +31337,7 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 1.8,
-                "growth": 4.7,
+                "growth": 4.4,
                 "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -31501,7 +31353,7 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1.2,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -31517,8 +31369,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31533,7 +31385,7 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 1,
-                "growth": 3.2,
+                "growth": 2.9,
                 "potential": 68,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -31549,8 +31401,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31565,8 +31417,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 1.5,
-                "growth": 5.0,
-                "potential": 73,
+                "growth": 4.7,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31581,8 +31433,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1,
-                "growth": 3.8,
-                "potential": 70,
+                "growth": 3.5,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31597,8 +31449,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 4.4,
-                "potential": 71,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31613,7 +31465,7 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 5.6,
+                "growth": 5.3,
                 "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
@@ -31629,8 +31481,8 @@ const COUNTRIES = {
             },
             "education": {
                 "size": 1,
-                "growth": 5.0,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31644,7 +31496,6 @@ const COUNTRIES = {
                 "rank": 150
             }
         },
-        "gdp_growth_pct": 3.8,
         "inflation_pct": 15.0,
         "unemployment_pct": 5.9,
         "trade_pct_gdp": 62.5,
@@ -31665,8 +31516,8 @@ const COUNTRIES = {
         "industries": {
             "tech": {
                 "size": 2.1,
-                "growth": 5.4,
-                "potential": 74,
+                "growth": 5.9,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31681,8 +31532,8 @@ const COUNTRIES = {
             },
             "manufacturing": {
                 "size": 6.5,
-                "growth": 2.7,
-                "potential": 70,
+                "growth": 3.2,
+                "potential": 71,
                 "oppo": [
                     "노동집약적 제조 기회",
                     "산업단지 개발",
@@ -31697,8 +31548,8 @@ const COUNTRIES = {
             },
             "finance": {
                 "size": 2.9,
-                "growth": 3.9,
-                "potential": 71,
+                "growth": 4.4,
+                "potential": 72,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31713,8 +31564,8 @@ const COUNTRIES = {
             },
             "healthcare": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 72,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31729,8 +31580,8 @@ const COUNTRIES = {
             },
             "energy": {
                 "size": 1.7,
-                "growth": 3.6,
-                "potential": 70,
+                "growth": 4.1,
+                "potential": 71,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31745,8 +31596,8 @@ const COUNTRIES = {
             },
             "agriculture": {
                 "size": 3.6,
-                "growth": 2.4,
-                "potential": 68,
+                "growth": 2.9,
+                "potential": 69,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31761,8 +31612,8 @@ const COUNTRIES = {
             },
             "automotive": {
                 "size": 1.2,
-                "growth": 3.6,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31777,8 +31628,8 @@ const COUNTRIES = {
             },
             "retail": {
                 "size": 2.5,
-                "growth": 4.2,
-                "potential": 72,
+                "growth": 4.7,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31793,8 +31644,8 @@ const COUNTRIES = {
             },
             "realestate": {
                 "size": 1.7,
-                "growth": 3.0,
-                "potential": 69,
+                "growth": 3.5,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31809,8 +31660,8 @@ const COUNTRIES = {
             },
             "telecom": {
                 "size": 1,
-                "growth": 3.6,
-                "potential": 69,
+                "growth": 4.1,
+                "potential": 70,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31825,8 +31676,8 @@ const COUNTRIES = {
             },
             "tourism": {
                 "size": 1,
-                "growth": 4.8,
-                "potential": 72,
+                "growth": 5.3,
+                "potential": 73,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31841,8 +31692,8 @@ const COUNTRIES = {
             },
             "education": {
                 "size": 15.0,
-                "growth": 4.2,
-                "potential": 74,
+                "growth": 4.7,
+                "potential": 75,
                 "oppo": [
                     "디지털 경제 도입기",
                     "모바일 서비스 확대",
@@ -31856,7 +31707,6 @@ const COUNTRIES = {
                 "rank": 29
             }
         },
-        "gdp_growth_pct": 1.7,
         "inflation_pct": 104.7,
         "unemployment_pct": 9.4,
         "trade_pct_gdp": 41.5,
@@ -32036,7 +31886,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/KRW",
-        "value": "1,342",
+        "value": "1,333",
         "dir": "neutral"
     },
     {
@@ -32046,12 +31896,12 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/INR",
-        "value": "92.59",
+        "value": "92.50",
         "dir": "neutral"
     },
     {
         "label": "USD/BRL",
-        "value": "5.68",
+        "value": "5.67",
         "dir": "neutral"
     },
     {
@@ -32071,12 +31921,12 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/VND",
-        "value": "26,057",
+        "value": "26,082",
         "dir": "neutral"
     },
     {
         "label": "USD/AUD",
-        "value": "1.55",
+        "value": "1.54",
         "dir": "neutral"
     }
 ];
