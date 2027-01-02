@@ -1,5 +1,5 @@
 // === GLOBAL INDUSTRY INTELLIGENCE DATABASE ===
-// Auto-generated: 2027-01-01 01:50:49
+// Auto-generated: 2027-01-02 01:51:39
 // Sources: World Bank, IMF, Yahoo Finance, ExchangeRate API
 // Countries: 150 | Industries: 12
 
@@ -32046,7 +32046,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/INR",
-        "value": "93.63",
+        "value": "93.67",
         "dir": "neutral"
     },
     {
@@ -32071,7 +32071,7 @@ const TICKER_DATA = [
     },
     {
         "label": "USD/VND",
-        "value": "26,007",
+        "value": "25,987",
         "dir": "neutral"
     },
     {
